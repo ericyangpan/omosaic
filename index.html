@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-zh="OMosaic · 合成马赛克算法库与在线打码">OMosaic · Screenshot text redaction for JavaScript and Python</title>
+  <meta name="description" content="Mask screenshot text locally, compare five pixelation methods and explore agent blind tests. Download OMosaic for JavaScript or Python." data-zh-content="在浏览器里对比传统与合成马赛克，查看五种算法的视觉对比与 Agent 盲测结果，下载 JavaScript 和 Python 版 OMosaic 算法库。">
+  <script defer src="i18n.js"></script>
+  <script defer src="packages/javascript/omosaic.js"></script>
+  <script defer src="landscape.js"></script>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="samples.js"></script>
+  <script defer src="app.js"></script>
+  <link id="comparisonStyle" rel="stylesheet" href="compare/web/style.css" media="print">
+  <script defer src="compare/web/summary.js"></script>
+  <script defer src="compare/web/app.js"></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+  <a class="brand" href="#top"><img src="logo.svg" alt="">OMosaic</a>
+  <nav aria-label="Main navigation" data-zh-aria-label="主导航"><a href="#playground" data-zh="在线体验">Try it</a><a href="#summary" data-zh="算法对比">Compare</a><a href="#benchmark" data-zh="盲测结果">Results</a><a href="#inspect" data-zh="盲测原题">Questions</a><a href="#docs" data-zh="开发文档">Docs</a></nav>
+  <div class="headerActions row">
+    <button id="language" type="button" aria-label="Switch to Simplified Chinese">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" stroke="currentColor" fill="none" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 9h18M3 15h18"/></svg>
+      <span lang="zh-Hans">中文</span>
+    </button>
+    <a class="btn get" href="packages/javascript/omosaic.js" download data-zh="下载 JS 库"><i data-i="download"></i>Download JS</a>
+  </div>
+</div></header>
+<main>
+  <section class="hero">
+    <svg id="landscape" viewBox="0 0 240 84" preserveAspectRatio="none" aria-hidden="true" shape-rendering="crispEdges"></svg>
+    <div class="wrap">
+      <h1 data-zh="让打码的文字">Make text <span data-zh="更难还原">harder to recover</span></h1>
+      <p data-zh="OMosaic 为截图文字打码，区分背景色，用随机色块替代笔画。">Mask screenshot text with random tiles that follow the background colors.</p>
+      <div class="row"><a class="btn primary" href="#playground" data-zh="在线体验">Try it<i data-i="arrow"></i></a>
+        <a class="btn" href="#docs" data-zh="接入代码"><i data-i="code"></i>Get the code</a></div>
+    </div>
+  </section>
+  <div class="wrap">
+  <section id="playground" aria-label="Try it" data-zh-aria-label="在线体验">
+    <div class="intro bar">
+      <div id="sample" class="row" role="group" aria-label="Sample images" data-zh-aria-label="示例图片">
+        <button data-sample="chat" data-zh="聊天记录">
+          <svg viewBox="0 0 36 24" aria-hidden="true">
+            <path fill="#e4e9ef" d="M0 0h36v24H0z"/>
+            <g fill="#f2b354"><rect x="2" y="2" width="5" height="5" rx="1.5"/><rect x="2" y="16" width="5" height="5" rx="1.5"/></g>
+            <rect fill="#477fa9" x="29" y="9" width="5" height="5" rx="1.5"/>
+            <g fill="white"><rect x="9" y="2" width="16" height="5" rx="1.5"/><rect x="9" y="16" width="13" height="5" rx="1.5"/></g>
+            <rect fill="#8ee461" x="12" y="9" width="15" height="5" rx="1.5"/>
+            <path stroke="#65778d" d="M11 4.5h11m-8 7h10m-13 7h8"/>
+          </svg>Chat
+        </button>
+        <button data-sample="digits" data-zh="六位数字">
+          <svg viewBox="0 0 36 24" aria-hidden="true">
+            <path fill="#dae6fa" d="M0 0h36v24H0z"/>
+            <rect x="2" y="3" width="32" height="18" rx="2" fill="white"/>
+            <path stroke="#526988" stroke-width="1.5" d="M5 6.5h10"/>
+            <path fill="#eaf1ff" d="M4 9h28v10H4z"/>
+            <path fill="none" stroke="#203d6a" stroke-width="1.2" d="M5 12l1.5-1v6m2.5-6h3v3H9v3h3.5m1-6h3v6h-3m0-3h3m2-3v3h3.5m-1-3v6m5-6h-3v3h3v3h-3m7.5-6h-3v6h3v-3h-3"/>
+          </svg>6 digits
+        </button>
+        <button data-sample="ticket" data-zh="登机牌">
+          <svg viewBox="0 0 36 24" aria-hidden="true">
+            <path fill="white" d="M0 0h36v24H0z"/>
+            <path fill="#afdcf8" d="M0 0h36v14H0z"/>
+            <circle cx="28" cy="5" r="3.5" fill="#ff7554"/>
+            <path fill="#497ab0" d="M10 14L22 5h2l12 9"/>
+            <path fill="white" d="M16 9.5L22 5h2l6 4.5-6-2 1 2-3-2-3 2 1-1.5z"/>
+            <path fill="#193f65" d="M0 12l9-2 11 3 16-3v4H0zM3 4h9v2H3zM3 16h10v2H3zM23 16h2v6h-2zm3 0h1v6h-1zm2 0h3v6h-3zm4 0h1v6h-1z"/>
+            <path stroke="#869ab5" d="M3 20.5h15"/>
+          </svg>Boarding pass
+        </button>
+      </div>
+      <div class="row actions">
+        <button id="lockPattern" class="plain" aria-pressed="false" title="Keep the pattern seed when changing text" data-zh-title="锁定后，换原文时保留合成图案" data-zh="锁定图案"><i data-i="unlock"></i><i data-i="lock"></i>Lock pattern</button>
+        <button id="reroll" class="plain" title="Change the sample text and synthetic pattern" data-zh-title="更换示例原文和合成图案" data-zh="换个原文"><i data-i="refresh"></i>New text</button>
+        <button id="load" class="blue" data-zh="上传图片"><i data-i="upload"></i>Upload</button>
+        <input id="file" type="file" accept="image/png,image/jpeg,image/webp,image/avif" hidden>
+      </div>
+    </div>
+  <section class="studio" aria-label="Image editor" data-zh-aria-label="图片编辑器">
+    <div class="tools bar">
+      <div class="row">
+        <div class="selection"><button id="selectMode" aria-pressed="true" title="Drag to select" data-zh-title="拖动框选" data-zh="框选"><i data-i="select"></i>Select</button><button id="precise" title="Enter region coordinates" data-zh-title="输入选区坐标" aria-label="Enter region coordinates" data-zh-aria-label="输入选区坐标" aria-haspopup="dialog"><i data-i="down"></i></button></div>
+        <button id="pan" class="icon" title="Pan image" data-zh-title="移动图片" aria-label="Pan image" data-zh-aria-label="移动图片" aria-pressed="false"><i data-i="hand"></i><span data-zh="移动">Pan</span></button>
+        <span class="rule"></span>
+        <button id="undo" class="icon" aria-label="Undo" data-zh-aria-label="撤销" title="Undo (⌘/Ctrl Z)" data-zh-title="撤销 (⌘/Ctrl Z)"><i data-i="undo"></i></button>
+        <button id="redo" class="icon" aria-label="Redo" data-zh-aria-label="重做" title="Redo (⇧ ⌘/Ctrl Z)" data-zh-title="重做 (⇧ ⌘/Ctrl Z)"><i data-i="redo"></i></button>
+        <button id="clear" class="icon" aria-label="Clear regions" data-zh-aria-label="清空选区" title="Clear regions" data-zh-title="清空选区"><i data-i="trash"></i></button>
+      </div>
+      <div class="row options">
+        <label for="block" data-zh="色块大小">Tile size</label>
+        <input type="range" min="2" max="64" value="16" id="block">
+        <output for="block" id="size"></output>
+        <span class="rule"></span>
+        <button id="peek" class="plain" aria-label="Hold to reveal" data-zh-aria-label="按住看原图" title="Hold here or press Space to see the original" data-zh-title="按住查看原图，也可以按住空格"><i data-i="eye"></i><span data-zh="按住看原图">Hold to reveal</span></button>
+      </div>
+    </div>
+    <div class="switch mobileView" role="group" aria-label="Compare images" data-zh-aria-label="图片对比">
+      <button data-view="classic" aria-pressed="false" data-zh="传统">Classic</button>
+      <button data-view="synthetic" aria-pressed="true" data-zh="合成">Synthetic</button>
+      <button data-view="both" aria-pressed="false" data-zh="上下对比">Both</button>
+    </div>
+    <div class="previews" data-viewing="synthetic" tabindex="-1" role="group" aria-label="Compare results. Hold Space to see the original." data-zh-aria-label="打码对比，按住空格看原图">
+      <section>
+        <div class="bar caption"><h2 data-zh="传统马赛克"><i data-i="grid"></i>Classic</h2><button class="plain save" data-index="0" aria-label="Download classic PNG" data-zh-aria-label="下载传统马赛克 PNG" data-zh="下载"><i data-i="download"></i>Download</button></div>
+        <div class="area"><div class="paper"><canvas aria-label="Classic preview. Drag to add a region." data-zh-aria-label="传统马赛克，拖动添加选区"></canvas><div class="outline" hidden></div></div></div>
+      </section>
+      <section>
+        <div class="bar caption">
+          <h2 data-zh="合成马赛克"><i data-i="tiles"></i>Synthetic</h2>
+          <div class="row paletteActions">
+            <button id="palette" class="plain" aria-haspopup="dialog" aria-controls="paletteDialog"><span data-zh="区分底色">Adaptive</span><i data-i="down"></i></button>
+            <button id="shuffle" class="plain" aria-label="Shuffle synthetic pattern" data-zh-aria-label="更换合成马赛克图案" title="Shuffle every synthetic region. You can undo this." data-zh-title="更换所有合成选区的图案，可撤销"><i data-i="shuffle"></i><span data-zh="换个图案">Shuffle</span></button>
+            <button class="plain save" data-index="1" aria-label="Download synthetic PNG" data-zh-aria-label="下载合成马赛克 PNG" data-zh="下载"><i data-i="download"></i>Download</button>
+          </div>
+        </div>
+        <div class="area"><div class="paper"><canvas aria-label="Synthetic preview. Drag to add a region." data-zh-aria-label="合成马赛克，拖动添加选区"></canvas><div class="outline" hidden></div></div></div>
+      </section>
+    </div>
+    <div class="bar summary">
+      <div class="row"><span id="dimensions"></span><span class="dot"></span><button id="count" class="plain" aria-haspopup="dialog" aria-live="polite"></button></div>
+      <button id="openEditor" class="blue" aria-haspopup="dialog" data-zh="全屏编辑"><i data-i="fit"></i>Full screen</button>
+      <div class="row zoom"><button class="icon" id="smaller" aria-label="Zoom out" data-zh-aria-label="缩小"><i data-i="minus"></i></button>
+        <button class="plain" id="scale" title="Reset to fit" data-zh-title="恢复适应窗口"></button>
+        <button class="icon" id="bigger" aria-label="Zoom in" data-zh-aria-label="放大"><i data-i="plus"></i></button>
+        <span class="rule"></span><button class="icon" id="fit" aria-label="Fit to view" data-zh-aria-label="适应窗口" title="Fit to view" data-zh-title="适应窗口"><i data-i="fit"></i></button>
+      </div>
+    </div>
+  </section>
+  <div class="bar footnote">
+      <span class="local" data-zh="仅在本机处理"><i data-i="shield"></i>Processed locally</span>
+      <span id="tip" data-zh="拖动框选，两侧同步打码。按住空格查看原图。">Drag on either image to mask the same area in both. Hold Space to see the original.</span>
+      <button id="help" class="plain" data-zh="使用说明"><i data-i="help"></i>Help</button>
+    </div>
+  </section>
+  <section class="blind bar" id="blind">
+    <div class="row"><span class="terminal"><i data-i="terminal"></i></span>
+      <div><h2 data-zh="Agent 盲测">Agent blind test</h2><p data-zh="让 Agent 只看一张打码图，尝试还原选区内的文字。">Give an agent one masked image and see what text it can recover.</p></div>
+    </div>
+    <div class="row actions">
+      <div class="row records">
+        <button id="records" class="plain" aria-haspopup="dialog" hidden></button>
+        <button id="links" class="plain" hidden></button>
+      </div>
+      <div class="switch" role="group" aria-label="Test image" data-zh-aria-label="盲测图">
+        <button aria-pressed="false" data-zh="传统">Classic</button><button aria-pressed="true" data-zh="合成">Synthetic</button>
+      </div>
+      <button id="create" class="dark" data-zh="生成盲测提示词"><i data-i="prompt"></i>Create prompt</button>
+    </div>
+  </section>
+  <div class="comparison">
+<section class="chapter" id="summary" aria-labelledby="summaryTitle">
+<div class="headline"><h2 id="summaryTitle" data-zh="为什么选择 OMosaic？">Why OMosaic?</h2><a href="#benchmark" data-zh="查看盲测数据 ↓">See results ↓</a></div>
+<div class="intro">
+<p data-zh="分享一张聊天截图，常常只有几个字不方便给别人看。比如下面这段对话，乘机人的姓名和预订编号得藏好，谁在问、谁在答，最好还能一眼看明白。">You want to share a conversation about a flight. The passenger’s name and booking reference need to stay private, but you still want people to follow who said what.</p>
+<p data-zh="用传统马赛克盖住一行黑字，乍看已经认不出写的是什么了。可仔细一看，原来笔画越密的地方，色块往往越深。这些细微的深浅差别，恰好给还原文字留下了线索。">Classic pixelation makes a line of text look unreadable. Look closer and you’ll notice that darker squares tend to appear where the letters had more ink. Those small differences give someone trying to recover the text a clue.</p>
+<p data-zh="我们试了五种打码方法，其中|都把文字藏得很好。要是还想保留截图原来的样子，我们更喜欢|。看看两条消息之间那道窄窄的灰色空隙，就能明白其中的差别。">Of the five methods we tried, <strong data-zh="Sealpixel 和 OMosaic">Sealpixel and OMosaic</strong> both hid the text well. For a screenshot that still looks like the original, we prefer <mark>OMosaic</mark>. Look at the narrow gray gap between the two messages below.</p>
+</div>
+<div class="proof">
+<figure>
+<figcaption data-zh="原图">Original <button id="changeText" data-zh="换原文"><span data-icon="refresh"></span>New text</button></figcaption>
+<div class="proofSelection"><img id="proofText" width="856" height="254" decoding="async" data-src="compare/web/proof/original-0.png" alt="A rectangle spans text in a green bubble and a white bubble" data-zh-alt="绿白两条消息，虚线框同时选中两行文字"><span class="name"></span><span class="number"></span></div>
+</figure>
+<figure>
+<figcaption>Sealpixel <small data-zh="框外取色">Outside colors</small></figcaption>
+<img id="proofSeal" width="856" height="254" decoding="async" data-src="compare/web/proof/sealpixel-0.png" alt="Pale tiles fill the rectangle, erasing the gap between the messages" data-zh-alt="框内铺满浅色马赛克，两个气泡的分界消失">
+</figure>
+<figure>
+<figcaption>OMosaic <small>0.4.0</small><button id="changePattern" data-zh="换图案"><span data-icon="mix"></span>Shuffle</button></figcaption>
+<img id="proofPattern" width="856" height="254" decoding="async" data-src="compare/web/proof/omosaic-0.png" alt="Green and gray-white tiles cover the text while preserving the gap" data-zh-alt="绿色和灰白色马赛克分别覆盖两行文字，中间仍有灰色间隙">
+</figure>
+<p id="proofHint" role="status" data-zh="试着换个名字，再换一次图案，看看哪些地方变了，哪些地方留了下来。">Try changing the name, then shuffle the pattern. Watch what changes and what stays in place.</p>
+</div>
+<div class="intro">
+<p data-zh="的做法很干脆。它只从选框外取色。只要选框位置和框外的像素保持不变，换掉框里的文字，生成的图案也一样。在白底上遮一串号码，这样做很合适。可一个框跨过两条消息，连气泡之间的空隙也一起被填满了。"><strong>Sealpixel</strong>  samples colors outside the rectangle. If the rectangle and the surrounding pixels stay the same, changing the words inside leaves the same pattern. That works well for a number on a white background. Across two messages, though, it fills in the gap between them.</p>
+<p data-zh="会先分清哪一片是绿底，哪一片是白底，再分别生成色块。两条消息依旧一左一右，中间还隔着原来那道空隙。更有意思的是，"><strong>OMosaic</strong>  first separates the green and white backgrounds, then generates tiles for each. The two bubbles still sit on opposite sides of the conversation, with the original gap in between. <mark data-zh="同一个名字可以换出好几种图案，不同的名字也可以藏在同一片色块下。">One name can produce many patterns, and different names can share the same pattern.</mark></p>
+<p data-zh="保留版式也有代价。如果气泡会跟着文字变宽或变窄，单凭它的宽度，有时就能排除一些候选答案。|就是个例子。">Keeping the layout has a cost. When a chat bubble grows with the text, its width alone can rule out some answers. See <a href="#case-083" data-zh="第 083 题">question 083</a>  for an example.</p>
+</div>
+</section>
+<section class="chapter" id="gallery">
+<div class="headline"><div><h2 data-zh="五种算法的视觉效果">Five methods in pictures</h2><p data-zh="同一张原图，同一组选区。点开可放大对比。">Same image, same regions. Open a card to zoom in and compare.</p></div>
+<button id="focus" aria-pressed="false"><span data-icon="focus"></span><b data-zh="聚焦选区">Focus</b></button></div>
+<div class="toolbar"><div class="tabs" id="scenes" role="group" aria-label="Sample scenes" data-zh-aria-label="示例场景"></div>
+<div class="galleryTools"><label data-zh="色块">Tiles<select id="step" aria-label="Tile size" data-zh-aria-label="色块大小"><option value="8">8 px</option><option value="16" selected>16 px</option><option value="24">24 px</option></select></label>
+<button id="galleryShuffle" title="Shuffle patterns. Classic and Sealpixel stay fixed." data-zh-title="切换随机图案，传统和 Sealpixel 图案保持固定" data-zh="换个图案"><span data-icon="mix"></span>Shuffle</button></div></div>
+<div class="grid" id="examples"></div>
+<p id="observation"></p>
+</section>
+<section class="chapter" id="benchmark"><div id="scores">
+<div class="headline"><div><h2 data-zh="五种算法的盲测结果">Blind test results</h2><p data-zh="5 位 Agent 各测一种算法，共用 360 道题。">Five agents, one method each, and the same 360 questions. <strong data-zh="从文字保护看，Agent 越难答对越好。">Lower accuracy means the agent had a harder time identifying the text.</strong></p></div>
+<select id="filter" aria-label="Filter by scene" data-zh-aria-label="按测试场景筛选"></select></div>
+</div>
+<div class="sheet">
+<div id="scoreStatus" role="status" hidden></div>
+<div class="mobileLegend" data-zh="十六选一命中率从低到高排列，越低越好">1 of 16 accuracy, lowest first · Lower is better</div><div class="tablewrap"><table>
+<thead><tr>
+<th scope="col" data-zh="打码算法">Method</th>
+<th scope="col" data-zh="无候选还原率">Free response<span class="direction" data-zh="↓ 越低越好">↓ Lower is better</span></th>
+<th scope="col" aria-sort="ascending" data-zh="十六选一命中率">1 of 16 accuracy <small data-zh="从低到高">Ascending</small><span class="direction" data-zh="↓ 越低越好">↓ Lower is better<span class="baseline" data-zh="虚线为随机猜测 6.25%">Chance 6.25%</span></span></th>
+<th scope="col" data-zh="其中猜中">Correct guesses<span class="direction neutral" data-zh="仅供参考">For context</span></th>
+<th scope="col" data-zh="换原文后图案不变">Same pattern<span class="direction" data-zh="↑ 越高越好">↑ Higher is better</span></th>
+</tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+<div class="notes">
+<p data-zh="不给选项，Agent 完整写对原文的题数占全部无候选题的比例。弃答计入总题数。如果全部弃答，0% 只表示本轮没有给出答案，不能据此判断文字无法还原。"><strong data-zh="无候选还原率">Free response</strong>　 counts exact answers without a list of choices. Skipped questions count toward the total. If an agent skips every question, 0% tells us only that it gave no answers.</p>
+<p data-zh="从 16 个选项中选对原文的比例。纯猜平均能答对 6.25%，单轮略高或略低都可能是运气。|已计入命中数，包括排除部分选项后猜对的题，不能直接扣掉。"><strong data-zh="十六选一命中率">1 of 16 accuracy</strong>　 measures how often the agent picked the right text out of 16 choices. Pure guessing averages 6.25%, with some variation between runs. <strong data-zh="其中猜中">Correct guesses</strong>  include correct answers after narrowing down the options. They already count toward accuracy.</p>
+<p data-zh="固定随机种子，把 16 个候选逐一放回原图打码。如果 16 张结果完全一样，这题就计入。比例越高，越难靠图案区分这些候选。每次换个随机图案仍然可以得到不同外观。"><strong data-zh="换原文后图案不变">Same pattern</strong>　 counts questions where all 16 texts produced identical masked pixels with a fixed seed. Higher values mean fewer clues for distinguishing the choices. A different seed can still give the same text a new look.</p>
+</div>
+</div>
+<div class="reportActions">
+<button id="about" class="plain" data-zh="实验说明"><span data-icon="info"></span>Study details</button>
+<button id="exportScores" class="plain" data-zh="下载盲测数据">Download CSV <i data-i="download"></i></button>
+</div>
+<div class="highlights"><p id="exampleScore" aria-live="polite"></p></div>
+</section>
+<section class="chapter" id="inspect">
+<div class="headline"><h2 data-zh="查看盲测原题">Explore the questions</h2>
+<div class="caseFilters">
+<select id="caseKind" aria-label="Question scene" data-zh-aria-label="原题场景"></select>
+<div id="caseType" role="group" aria-label="Question type" data-zh-aria-label="题型">
+<button data-name="all" data-zh="全部题型">All <span></span></button>
+<button data-name="open" data-zh="无候选">Free <span></span></button>
+<button data-name="choice" data-zh="十六选一">1 of 16 <span></span></button>
+</div></div></div>
+<div class="caseNav">
+<p id="question" aria-live="polite"></p>
+<div class="pager">
+<span id="position" aria-label="Progress in group" data-zh-aria-label="组内进度"></span>
+<button aria-label="Previous question" data-zh-aria-label="上一题" title="Previous question" data-zh-title="上一题" id="prev" data-icon="prev"></button>
+<select id="pick" aria-label="Question" data-zh-aria-label="选择题目"></select>
+<button aria-label="Next question" data-zh-aria-label="下一题" title="Next question" data-zh-title="下一题" id="next" data-icon="next"></button>
+</div></div>
+<div class="grid" id="trial"></div>
+<div class="caseDetails"><div id="options"></div><p id="evidence"></p></div>
+</section>
+<dialog id="zoom" aria-labelledby="which"><div class="bar"><strong id="which"></strong>
+<div class="scale"><button id="zoomOut" aria-label="Zoom out" data-zh-aria-label="缩小">−</button><button id="zoomFit" aria-label="Fit to view" data-zh-aria-label="适应窗口">100%</button><button id="zoomIn" aria-label="Zoom in" data-zh-aria-label="放大">+</button></div>
+<button class="close" aria-label="Close" data-zh-aria-label="关闭">×</button></div>
+<div id="view" tabindex="0" aria-label="Image preview" data-zh-aria-label="图片预览"></div><div id="switch"></div></dialog>
+<dialog id="info"><div class="bar"><strong data-zh="实验说明">Study details</strong><button class="close" aria-label="Close" data-zh-aria-label="关闭">×</button></div>
+<article>
+<h3 data-zh="样图与盲测">Examples and questions</h3>
+<p data-zh="页首使用固定气泡、16 px 色块和相同的矩形选区。两种算法都实际处理了三组原文与三个随机种子的全部组合，相同结果只保存一份。示例使用虚构聊天记录，不计入盲测。">The opening example uses fixed chat bubbles, 16 px tiles and identical rectangles. Both methods ran on all combinations of three texts and three seeds. Identical images are stored once. This fictional chat is separate from the scored questions.</p>
+<p data-zh="五种算法的视觉演示支持三档色块与三组预生成图案。传统马赛克和 Sealpixel 不随图案切换。下方逐题展示实际试卷，含横向渐变、纵向渐变、JPEG 质量 70、定宽气泡、变宽气泡及超大字。">The gallery has three tile sizes and three precomputed patterns. Classic and Sealpixel stay fixed when shuffled. The questions cover horizontal and vertical gradients, JPEG quality 70, fixed and variable chat bubbles, and oversized type.</p>
+<p data-zh="每类 10 道开放题、50 道选择题。气泡题目标是绿色气泡内的六位大写字母，超大字为三位数字，其余为六位数字。选区外保留 32 px 背景，常规色块 16 px，超大字 11 px。JPEG 在打码前压缩，所有结果保存为 PNG。">Each scene has 10 free responses and 50 multiple-choice questions. Find six uppercase letters in the green bubble, three digits in oversized type, or six digits elsewhere. The images retain 32 px of context. Tiles are 16 px, or 11 px for oversized type. JPEG compression happens before masking. All outputs are PNGs.</p>
+<h3 data-zh="Agent 知道什么">What the agents knew</h3>
+<p data-zh="每位 Agent 只收到本组匿名题图、字体与排版重绘代码。选择题另附 16 个候选和对应的色块采样。候选共享参考种子，目标使用独立种子。Agent 可自行编程比对，未提供算法名称、目标种子或答案。各组在独立上下文中工作，使用同一台机器。">Each agent received anonymous images and code to reproduce the type and layout. Multiple-choice questions also included 16 candidates and tile samples. Candidates shared a reference seed independent of the target seed. Agents could write analysis code. They had separate contexts on the same computer, without method names, target seeds or answers.</p>
+<h3 data-zh="算法来源与适用范围">Implementations and limits</h3>
+<p data-zh="传统和 OMosaic 使用 0.4.0 Python 库的 classic 和 text 模式。第三方按固定版本提取核心算法，统一使用不透明矩形，未运行完整应用。">Classic and OMosaic use the Python 0.4.0 library with classic mode and the text palette respectively. The comparison uses pinned versions of third-party algorithms on opaque rectangles. It does not run the full apps.</p>
+<ul>
+<li data-zh="原始 Rust 取色与分区，CPU 复现着色器。浮点舍入可能影响细微色差。"><a href="https://github.com/overpolish/screenwide/blob/ab9afc61d16e862aeca8ec683efef78e766f75ca/src-tauri/crates/annotations/src/redact/palette.rs">Screenwide</a>  uses the original Rust sampling and zones with a CPU version of the shader. Rounding can affect small color differences.</li>
+<li data-zh="原始 Rust mosaic 核心，按整图网格从框外取色。"><a href="https://github.com/9feet/sealpixel/blob/96769401ca0050489c1c37bec69c145f85fc22c8/crates/sealpixel-core/src/kernels/redact.rs#L216-L286">Sealpixel</a>  uses the original Rust mosaic kernel, sampling outside the rectangle on the full-image grid.</li>
+<li data-zh="原始 C++ 调色板与填充循环，以像素缓冲区代替 Qt 绘图，调整缩放以统一色块大小。"><a href="https://github.com/omacom/omasnap/blob/b894dc8f794310247bad223a2f3f36aabf18a65a/src/capture.cpp#L946-L1049">Omasnap</a>  uses the original C++ palette and fill loop with a pixel buffer in place of Qt drawing. Scaling matches the tile size.</li>
+</ul>
+<p data-zh="结果仅反映本轮模拟文字。候选命中率不代表任意图片的还原概率，零命中也不能证明不可恢复。">These results describe this set of synthetic examples. They cannot predict recovery on an arbitrary screenshot or prove that text is unrecoverable.</p>
+</article></dialog>
+  </div>
+  <section id="docs" class="feature chapter">
+    <div class="sectionTitle"><h2 data-zh="接入 OMosaic">Use OMosaic</h2><a id="agentDocs" href="llms.txt" data-zh="Agent 文档">Agent guide <i data-i="arrow"></i></a></div>
+    <p data-zh="下载">Download <a href="packages/javascript/omosaic.js" download data-zh="JavaScript 库">JavaScript</a> · <a href="packages/javascript/omosaic.d.ts" download data-zh="TypeScript 类型声明">TypeScript types</a> · <a href="packages/python/dist/omosaic-0.4.0-py3-none-any.whl" download data-zh="Python 安装包">Python wheel</a></p>
+    <p id="pythonInstall" hidden data-zh="使用 Python 3.9+，在下载目录运行">With Python 3.9+ run this in your download folder  <code>python3 -m pip install ./omosaic-0.4.0-py3-none-any.whl</code></p>
+    <div class="snippet">
+      <div class="bar"><div class="row" role="group" aria-label="Code environment" data-zh-aria-label="代码环境">
+        <button data-code="web" aria-pressed="true" data-zh="浏览器">Browser</button><button data-code="node" aria-pressed="false">Node.js</button><button data-code="python" aria-pressed="false">Python</button>
+      </div><button id="copyCode"><i data-i="copy"></i><span data-zh="复制代码">Copy code</span></button></div>
+      <pre tabindex="0"><code id="snippet"></code></pre>
+    </div>
+    <p id="codeNote"></p>
+    <details><summary data-zh="参数、输入和输出">Parameters, inputs and outputs</summary>
+      <p data-zh="JavaScript 接收包含 width、height 和 data 的 8 位 RGBA 图像，返回对象的 data 为 Uint8ClampedArray。Python 接收 Pillow 图片或 uint8 格式的 RGB、RGBA NumPy 数组。两者均返回同尺寸的新图像，选区外保留原像素，选区内输出不透明色块。">JavaScript accepts width, height and packed RGBA8 data and returns a Uint8ClampedArray in data. Python accepts Pillow images and uint8 RGB or RGBA NumPy arrays. Both return a new image of the same size with opaque tiles inside the regions and original pixels elsewhere.</p>
+      <p data-zh="regions 至少包含一个矩形，按左上角原点提供 x、y、width、height，单位为整像素。重叠时后画的选区覆盖前一个。blockSize（Python 中为 block_size）最小为 2，默认 16。">Provide at least one rectangle in regions using integer x, y, width and height from the top left. Later rectangles overwrite overlaps. The minimum blockSize (block_size in Python) is 2 and the default is 16.</p>
+      <p data-zh="mode 默认 synthetic，classic 可生成传统对照。网页默认使用 palette=&#x27;text&#x27; 区分底色。库默认使用 &#x27;auto&#x27; 整框取色，也可指定 base 和 ink 两个 #rrggbb 颜色。每个选区默认独立随机。复验时可给单个选区指定 seed，值为两个无符号 32 位整数。">The default mode is synthetic. Use classic for comparison. The editor uses palette='text' to separate backgrounds. Both libraries default to 'auto' for one palette per region. You can also set base and ink to #rrggbb colors. Each region gets an independent seed. For repeatable tests, provide two unsigned 32-bit integers as its seed.</p>
+      <a href="tests/v5-vectors.json" download data-zh="下载 v5 测试向量">Download v5 test vectors</a>
+    </details>
+    <details><summary data-zh="适合遮盖哪些内容？">What can I cover?</summary><p data-zh="OMosaic 面向聊天记录、表单等截图中的文字。请框住整行敏感文字并留出边缘。工具不会识别文字或补盖框外笔画，也不评估人脸、照片、二维码等图像信息能否还原。">OMosaic is designed for text in screenshots of chats, forms and similar content. Select the full field with a margin. The tool does not detect text or cover stray strokes outside the rectangle. Faces, photos and QR codes are outside the scope of testing.</p></details>
+    <details><summary data-zh="怎样避免颜色泄漏？">How do I avoid color leakage?</summary><p data-zh="「区分底色」会保留部分布局和颜色线索，「自动取色」会使用整框颜色。敏感内容建议选择与原文无关的固定配色，并检查框外的压缩痕迹和上下文。">Adaptive preserves some layout and color cues. Auto samples colors across the region. For sensitive text, choose fixed colors independent of the text and check the surrounding image for compression artifacts and other clues.</p></details>
+  </section>
+  <footer class="bar"><a href="#top" class="brand"><img src="logo.svg" alt="">OMosaic</a><a href="#top" data-zh="返回顶部 ↑">Back to top ↑</a></footer>
+  </div>
+</main>
+<dialog id="mobileEditor" aria-label="Full-screen editor" data-zh-aria-label="全屏编辑图片">
+  <div class="editHead bar">
+    <span id="editHint" data-zh="单指框选 · 双指缩放或移动">Drag to select · Pinch to zoom or pan</span>
+    <button id="editDone" class="blue" autofocus data-zh="完成">Done</button>
+  </div>
+</dialog>
+<dialog id="regions" aria-labelledby="regionsTitle">
+  <div class="bar"><h2 id="regionsTitle" data-zh="管理选区">Manage regions</h2><button class="icon close" aria-label="Close" data-zh-aria-label="关闭"><i data-i="close"></i></button></div>
+  <div id="regionList"></div>
+</dialog>
+<dialog id="paletteDialog" aria-labelledby="paletteTitle">
+  <div class="bar"><h2 id="paletteTitle" data-zh="合成配色">Synthetic colors</h2><button class="icon close" aria-label="Close" data-zh-aria-label="关闭"><i data-i="close"></i></button></div>
+  <form id="paletteForm">
+    <label class="choice"><input type="radio" name="scheme" value="text" checked><span data-zh="从选区外沿估计渐变，让相邻底色在交界处过渡。分不清时整框取色。"><strong data-zh="区分底色">Adaptive</strong>Estimate gradients from the edges and blend adjacent backgrounds. Fall back to one palette if needed.</span></label>
+    <label class="choice"><input type="radio" name="scheme" value="auto"><span data-zh="每个选区使用一套颜色，覆盖整个矩形。"><strong data-zh="自动取色">Auto</strong>Use one palette from each selected rectangle.</span></label>
+    <label class="choice"><input type="radio" name="scheme" value="fixed"><span data-zh="所有选区使用指定颜色，不从图片取色。"><strong data-zh="固定配色">Fixed</strong>Use the same two colors for every region without sampling the image.</span></label>
+    <div id="colorSettings" hidden>
+      <div class="row presets">
+        <button type="button" data-base="#ffffff" data-ink="#202020" data-zh="浅色">Light</button>
+        <button type="button" data-base="#1d2430" data-ink="#e0e0e0" data-zh="深色">Dark</button>
+        <button type="button" data-base="#a4ec77" data-ink="#202020" data-zh="浅绿">Mint</button>
+      </div>
+      <div class="fields">
+        <label data-zh="底色">Base<input type="color" id="baseColor" value="#ffffff"></label>
+        <label data-zh="文字色">Ink<input type="color" id="inkColor" value="#202020"></label>
+      </div>
+      <div id="tones" aria-label="Preview color steps" data-zh-aria-label="合成色阶预览"></div>
+      <p data-zh="为避免颜色泄露，请用预设或已知的界面颜色，避免从敏感文字取样。">Use a preset or known interface colors. Sampling sensitive text can leak information.</p>
+    </div>
+    <div class="bar"><small data-zh="本页更换图片时保留设置">Applies to the next image too</small><button type="submit" class="blue" data-zh="应用">Apply</button></div>
+  </form>
+</dialog>
+<dialog id="guide" aria-label="Help" data-zh-aria-label="使用说明">
+  <div class="bar"><h2 data-zh="使用说明">Help</h2><button class="icon close" aria-label="Close" data-zh-aria-label="关闭"><i data-i="close"></i></button></div>
+  <h3 data-zh="手机编辑">On mobile</h3><p data-zh="轻点预览图或「全屏编辑」开始打码。上传图片后自动进入编辑。单指拖动框选，双指捏合缩放或平移，也可点「移动」用单指平移。点「完成」返回页面，选区会保留。切换传统或合成预览时，盲测会跟随选择，也可以在盲测区单独指定。">Tap the preview or Full screen to edit. Uploading opens the editor. Drag with one finger to select, or use two fingers to zoom and pan. Tap Pan to move with one finger. Done keeps the regions and returns to the page. Choosing Classic or Synthetic updates the blind test method. You can also set it separately below the editor.</p>
+  <h3 data-zh="选图与框选">Images and regions</h3><p data-zh="上传、拖入或粘贴 PNG、JPEG、WebP、AVIF 图片，最大 1,600 万像素。拖动添加多个矩形，也可点「框选」旁的箭头输入像素坐标。框选时请留出边缘。按住空格查看原图，使用 ⌘ / Ctrl + Z 撤销。放大后可用触控板滚动，用 Shift 拖动或选择移动工具平移。">Upload, drop or paste a PNG, JPEG, WebP or AVIF up to 16 megapixels. Drag to add rectangles, or use the arrow next to Select to enter coordinates. Leave a margin around text. Hold Space for the original, or press ⌘ / Ctrl + Z to undo. Once zoomed in, scroll, Shift-drag or select Pan.</p>
+  <h3 data-zh="比较两种效果">Compare the results</h3><p data-zh="传统马赛克逐格取平均色。合成马赛克默认区分底色，在交界处混合相邻色块。渐变取色依赖选区外沿，请在文字四周留出干净的背景。小选区、细碎纹理或压缩噪声可能使估计失准。点击「区分底色」可改为整框自动取色或固定配色。点击选区数量可修改或删除选区。下载会导出原尺寸、不透明的 PNG。">Classic averages each tile. Synthetic uses Adaptive by default to blend adjacent backgrounds. Leave clean edges around text for gradient estimates. Small regions, textures and compression noise can affect the result. Choose Adaptive to switch to Auto or Fixed. Tap the region count to edit or delete a region. Save exports an opaque PNG at the original size.</p>
+  <p data-zh="「换个原文」默认同时更换示例文字和合成图案。开启「锁定图案」后，换原文时保留图案种子，自动取色仍可能变化。「换个图案」随时可以单独更换图案。两种操作都支持撤销和重做。">New text changes both the sample text and the pattern. Lock pattern keeps the seed, though sampled colors may still change. Shuffle changes just the pattern. You can undo and redo either action.</p>
+  <p data-zh="分区可能透露排版和颜色。框选时需覆盖完整文字，避免沿笔画逐字打码。人脸、照片、二维码等图像隐私不在保护范围内。">Backgrounds can reveal layout and color clues. Cover complete fields. Avoid tracing individual strokes. OMosaic does not address image privacy for faces, photos or QR codes.</p>
+  <h3 data-zh="独立验证">Independent tests</h3><p data-zh="分别生成两份提示词，发给两个全新的 Agent 会话，别提供原图或编辑页。用原图核对答案，区分准确命中、部分命中和猜测。示例的被遮内容每次载入都会随机生成。">Send the two prompts to separate fresh agent sessions. Keep the source image and editor private. Compare each answer with the original and distinguish full matches, partial matches and guesses. Each new sample uses randomized text.</p>
+  <p data-zh="本机链接会把所选打码 PNG 临时存入本机服务内存，持有链接且能访问该服务的程序可读取图片。把链接交给联网 Agent 可能使图片离开设备。">A local link stores the selected masked PNG in server memory. Any program with the link and access to this server can read it. An online agent may send the image off your device.</p>
+</dialog>
+<dialog id="rect" aria-labelledby="rectTitle">
+  <div class="bar"><h2 id="rectTitle" data-zh="添加选区">Add region</h2><button class="icon close" aria-label="Close" data-zh-aria-label="关闭"><i data-i="close"></i></button></div>
+  <p data-zh="以原图左上角为起点，单位为像素。">Enter pixels from the top left of the original.</p>
+  <form id="coords">
+    <div class="fields">
+      <label data-zh="起点 X">X<input type="number" min="0" name="x" value="0" required></label>
+      <label data-zh="起点 Y">Y<input type="number" min="0" name="y" value="0" required></label>
+      <label data-zh="宽度">Width<input type="number" min="1" name="w" required></label>
+      <label data-zh="高度">Height<input type="number" min="1" name="h" required></label>
+    </div>
+    <p role="alert"></p><button class="blue" data-zh="添加选区">Add region</button>
+  </form>
+</dialog>
+<dialog id="recordDialog" aria-labelledby="recordTitle">
+  <div class="bar"><h2 id="recordTitle" data-zh="盲测记录">Test history</h2><button class="icon close" aria-label="Close" data-zh-aria-label="关闭"><i data-i="close"></i></button></div>
+  <p data-zh="只保留本页生成的内置示例，刷新后清空。上传的图片不会加入记录。">Only built-in samples from this page appear here. Reloading clears the history. Uploaded images are excluded.</p>
+  <label data-zh="选择题目">Question<select id="recordSelect"></select></label>
+  <img id="recordImage" alt="Masked image as sent to the agent" data-zh-alt="出题时的打码图片">
+  <div class="bar">
+    <button id="recordDownload" data-zh="下载题图"><i data-i="download"></i>Save image</button>
+    <button id="answer" class="blue" aria-expanded="false" aria-controls="recordAnswer" data-zh="查看答案">Show answer</button>
+  </div>
+  <div id="recordAnswer" hidden></div>
+</dialog>
+<dialog id="linkDialog" aria-label="Manage local links" data-zh-aria-label="管理本机链接">
+  <div class="bar"><h2 data-zh="本页生成的链接">Local links</h2><button class="icon close" aria-label="Close" data-zh-aria-label="关闭"><i data-i="close"></i></button></div>
+  <p data-zh="刷新或离开页面后，链接仍有效至到期时间，但此列表会清空。">Leaving or reloading clears this list. Links keep working until they expire.</p>
+  <div id="linkList"></div>
+</dialog>
+<dialog id="challenge" aria-label="Agent blind test" data-zh-aria-label="Agent 盲测">
+  <div class="bar"><h2 data-zh="Agent 盲测">Agent blind test</h2><button class="icon close" aria-label="Close" data-zh-aria-label="关闭"><i data-i="close"></i></button></div>
+  <p id="testinfo"></p>
+  <div class="switch" role="group" aria-label="Delivery method" data-zh-aria-label="发送方式"><button id="fileTab" data-zh="图片附件">Attachment</button><button id="linkTab" data-zh="本机链接">Local link</button></div>
+  <p id="delivery" role="status"></p>
+  <textarea id="prompt" readonly aria-label="Blind test prompt" data-zh-aria-label="盲测提示词" rows="9" spellcheck="false"></textarea>
+  <p class="warning" data-zh="请使用新会话，每次只提供一种结果。Agent 可能将图片发送到云端，请使用虚构或获授权的图片。">Use a fresh session for each result. Agents may send images to cloud services. Use only fictional or authorized images.</p>
+  <div class="bar"><button id="revoke" class="plain" data-zh="撤销链接">Revoke</button><button id="attach" data-zh="下载盲测图"><i data-i="download"></i>Save PNG</button>
+    <button id="copy" type="button" class="blue" command="--copy" commandfor="prompt" data-zh="复制提示词"><i data-i="copy"></i>Copy prompt</button></div>
+  <div id="feedback" role="status"></div>
+</dialog>
+<div id="drop" hidden data-zh="松开以载入图片">Drop to open</div>
+<div id="toast" role="status"></div>
+</body>
+</html>

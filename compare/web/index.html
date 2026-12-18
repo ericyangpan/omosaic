@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>OMosaic · Comparison</title>
+<a href="../../#summary">Open the OMosaic comparison</a>
+<script>
+if(/^zh/i.test(navigator.language)){
+  document.documentElement.lang='zh-Hans';
+  document.title='OMosaic · 算法对比';
+  document.querySelector('a').textContent='前往 OMosaic 算法对比';
+}
+const local=location.hostname==='127.0.0.1'||location.hostname==='localhost';
+const target=new URL(local&&location.port==='8732'?location.protocol+'//'+location.hostname+':8731/':'../../index.html',location.href);
+const anchor=location.hash.slice(1)||'summary';
+target.hash=['chat','span','digits','ticket','gradient'].includes(anchor)?'gallery-'+anchor:anchor;
+location.replace(target);
+</script>
+</html>
