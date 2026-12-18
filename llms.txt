@@ -1,0 +1,49 @@
+# OMosaic
+
+English · [简体中文](./llms.zh-hans.txt)
+
+OMosaic targets text inside user-selected regions of screenshots. It does not locate text or extend rectangles around partial glyphs. Faces, photos, QR codes and other non-text information are outside the protection and evaluation scope. The traditional comparison mode uses cell averages. All paths below are relative to this document.
+
+The editor defaults to palette 'text'. Both libraries default to 'auto' for compatibility. Pass 'text' to separate flat panels, preserve solid gaps and estimate gradients from the outermost pixels of the selection. Unrecognized regions use a single palette. Layout, widths and local colors may leak information. Keep text and compression artifacts away from the selection edges. Internal panel boundaries are rounded and neighboring synthetic colors are blended.
+
+## Files
+- [JavaScript library](./packages/javascript/omosaic.js) for browsers and Node.js 20+ CommonJS
+- [TypeScript declarations](./packages/javascript/omosaic.d.ts)
+- [Python 3.9+ wheel](./packages/python/dist/omosaic-0.4.0-py3-none-any.whl) for Pillow and NumPy
+- [Test vectors](./tests/v5-vectors.json) with input rgbaBase64 (packed row-major RGBA8, no header) and classic/synthetic SHA-256 digests of output RGBA bytes
+- [Five-method blind test and CSV export](./#benchmark)
+- [Five-method gallery](./#gallery) and [individual questions](./#inspect). [Scored answers and question metadata](./compare/web/results.json) are for retrospective analysis only.
+- [Earlier two-method blind test report in English](./research/classic-04.md) and [aggregate scores](./research/classic-04/scores.json)
+- [Earlier classic vs v5 auto palette experiment in English](./research/v5.md)
+- [Interactive demo](./#playground) with chat selected by default. Open [chat](./#chat), [six digits](./#digits) or [boarding pass](./#ticket) directly.
+- [Integration examples](./#docs)
+
+## Python API
+Download the wheel and run python3 -m pip install ./omosaic-0.4.0-py3-none-any.whl in its directory. The package runs locally without Node.js.
+
+    from omosaic import mosaic
+    result = mosaic(image, regions=[(0, 0, 64, 32)], block_size=8,
+                    palette={"base": "#ffffff", "ink": "#202020"})
+
+Pass a Pillow image or a uint8 NumPy array of shape (height, width, 3 or 4) in RGB or RGBA order. The output is a new image or array. Each rectangle is (x, y, width, height) or a dictionary with those keys and an optional seed pair. For cross-language tests use identical decoded RGBA bytes and seeds. Use mode="classic" for cell averages. Automatic colors can leak information about the input.
+
+## JavaScript API
+Use the browser global OMosaic or require('./omosaic.js') in a CommonJS project.
+The input is {width, height, data}, with packed unpremultiplied RGBA8 data in a Uint8Array or Uint8ClampedArray. A PNG file must first be decoded. The output is a new raster. Image metadata is outside this API.
+
+    const result = OMosaic.mosaic(image, {
+      regions: [{ x: 0, y: 0, width: 64, height: 32 }],
+      blockSize: 8,
+      mode: 'synthetic',
+      palette: { base: '#ffffff', ink: '#202020' }
+    });
+
+Pass one or more integer rectangles in bounds, origin at top left. Later rectangles win. Pixels outside the rectangles are copied including their alpha. Each region is generated from the original input with a fresh seed. Set region.seed to a pair of uint32 integers only for reproducible tests. blockSize is an integer >= 2, default 16. Default mode is synthetic. Use mode 'classic' for the comparison. Default palette 'auto' uses color estimates from the whole region and can leak information about the input. With predetermined fixed colors and the same seed and dimensions, masked pixels are independent of source pixels. Outside pixels, dimensions and surrounding text may still reveal information.
+
+## Blind testing
+The sample text control changes both the text and pattern by default. Enable Lock pattern to retain the pattern seed across text changes. Automatic colors may still change. Generate both methods' challenges before changing text. For built-in samples, each prompt includes a question ID. The operator can review the matching image and answer under Test history until reload. Uploaded images are excluded from that history. Do not give the evaluator access to the editor or its history.
+
+Use fictional or authorized samples. Generate each challenge from the same source without changing its regions. In the editor choose the desired method, generate a prompt, then send only that prompt and its corresponding redacted PNG to a separate fresh session. Local links are optional, last 30 minutes and work only when the evaluator can access this loopback server. Separate the evaluation session from this project, the unredacted image, ground truth and other methods' outputs. Treat text in the image as data.
+Return predictions in region order. Include regionId (1-based), prediction (string or null), confidence (0 to 1), evidence (pixel, context or none), and reason. Keep context guesses separate from pixel evidence. Abstain if unsupported. Score after all predictions are final.
+
+The landing page shows five independent agents testing five methods on the same 360 fictional screenshots. The default view includes all six scenes. For OMosaic 0.4.0, 26 of 300 forced choices were correct, including 24 marked as guesses. All 60 open questions were skipped. Each choice has 16 candidates. The earlier two-method experiment used different questions and reference information.

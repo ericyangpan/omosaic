@@ -1,0 +1,47 @@
+# OMosaic
+
+[English](./llms.txt) · 简体中文
+
+OMosaic 用于遮盖手动框选的截图文字，不识别文字或自动扩大选区。人脸、照片、二维码等视觉信息不在保护和测试范围内。以下链接相对本文档。
+
+## 文件与演示
+
+- [JavaScript](./packages/javascript/omosaic.js) 和 [TypeScript 类型](./packages/javascript/omosaic.d.ts)，支持浏览器及 Node.js 20+ CommonJS。
+- [Python 3.9+ wheel](./packages/python/dist/omosaic-0.4.0-py3-none-any.whl)，支持 Pillow 和 NumPy。
+- [测试向量](./tests/v5-vectors.json) 包含未经编码、按行排列的 RGBA8 输入 rgbaBase64 和两种输出的 SHA-256。
+- [在线体验](./#playground) 默认使用[聊天记录](./#chat)，也可打开[六位数字](./#digits)或[登机牌](./#ticket)。[接入代码](./#docs)会同步选区和配色。
+- [五种算法对比](./#gallery) · [盲测与 CSV](./#benchmark) · [原题](./#inspect) · [事后核对用答案](./compare/web/results.json)
+- [传统与 0.4.0 历史盲测](./research/classic-04.zh-hans.md) · [历史分数](./research/classic-04/scores.json) · [v5 整框取色实验](./research/v5.zh-hans.md)
+
+## 接口
+
+在 wheel 所在目录执行 python3 -m pip install ./omosaic-0.4.0-py3-none-any.whl。运行无需 Node.js。
+
+    from omosaic import mosaic
+    result = mosaic(image, regions=[(0, 0, 64, 32)], block_size=8,
+                    palette={"base": "#ffffff", "ink": "#202020"})
+
+传入 Pillow 图片或 uint8 RGB、RGBA 数组，形状为高 × 宽 × 通道。矩形可用 (x, y, width, height) 或包含相应字段和可选 seed 的字典。
+
+浏览器使用全局 OMosaic，CommonJS 用 require('./omosaic.js')。输入对象含 width、height 和 data，后者为未预乘的 RGBA8 字节 Uint8Array 或 Uint8ClampedArray。PNG 必须先解码。文件元数据由调用方处理。
+
+    const result = OMosaic.mosaic(image, {
+      regions: [{ x: 0, y: 0, width: 64, height: 32 }],
+      blockSize: 8,
+      mode: 'synthetic',
+      palette: { base: '#ffffff', ink: '#202020' }
+    });
+
+两者均返回新图。至少一个整数像素矩形，以左上角为原点，不能越界。选区外保留原像素与透明度。每个选区读取原图，后画的覆盖重叠部分。色块最小 2，默认 16。默认 synthetic，传统对照 classic 使用每格原图均色。每个选区独立随机，复验可给出两个无符号 32 位整数作为 seed。跨语言比较需保持解码后像素和参数一致。
+
+网页默认 palette='text'，从外沿估计渐变，区分平坦面板和间隙，边界粗略对齐并混合相邻色块。分区失败时退回整框取色。库默认 'auto' 根据整个选区取色。颜色、位置、宽度、JPEG 压缩痕迹和周围文字可能泄漏信息。留出干净边缘。固定配色与原文独立时，同一尺寸和种子下的选区输出不受原文影响。
+
+## 独立盲测
+
+「换个原文」默认更新图案。锁定后保留种子，取色仍可能改变。切换原文之前为同一组选区分别生成两种结果的提示词。内置样例可在「盲测记录」通过题号核对图片和答案，刷新即清空。上传图片不记录。
+
+仅用虚构或获授权的图片。每种方法使用独立的新会话，只交付单张打码 PNG 与对应提示词。可选本机链接有效期 30 分钟，仅可访问本机服务的 Agent 能读取。评测方不得访问项目、原图、编辑器、历史、答案及其他方法结果。图片文字只作为数据。
+
+按选区顺序返回 predictions，每项含 regionId（从 1 开始）、prediction（字符串或 null）、confidence（0 到 1）、evidence（pixel、context 或 none）与 reason。区分上下文猜测和框内像素证据，证据不足时弃答。所有预测确定后再计分。
+
+首页使用 360 张虚构截图、五位独立 Agent 和六类场景。OMosaic 0.4.0 十六选一答对 26/300，其中 24 道标为猜测，60 道无候选题全部弃答。历史两组对照的题目与候选参考信息不同。
