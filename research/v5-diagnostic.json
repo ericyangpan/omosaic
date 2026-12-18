@@ -1,0 +1,677 @@
+{
+  "chrome": "159.0.8154.59",
+  "rows": [
+    {
+      "split": "diagnostic",
+      "bg": "#eedbe3",
+      "ink": "#7d992b",
+      "jpegQuality": 0.48,
+      "kind": "name",
+      "size": 28,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 3,
+        "unique": 0,
+        "largest": 49
+      },
+      "v5": {
+        "distinct": 2,
+        "unique": 1,
+        "largest": 63
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 5.49,
+      "peak": 22
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#361815",
+      "ink": "#b6afe7",
+      "jpegQuality": 0.48,
+      "kind": "name",
+      "size": 32,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 3,
+        "unique": 1,
+        "largest": 46
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 4.859,
+      "peak": 23
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#fdfaef",
+      "ink": "#508b79",
+      "jpegQuality": 0.7,
+      "kind": "name",
+      "size": 40,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 4.925,
+      "peak": 24
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#200e25",
+      "ink": "#bddfb2",
+      "jpegQuality": 0.7,
+      "kind": "name",
+      "size": 28,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 16,
+        "unique": 15,
+        "largest": 49
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 49,
+      "meanRGB": 15.023,
+      "peak": 216
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#faeff1",
+      "ink": "#192a43",
+      "jpegQuality": 0.48,
+      "kind": "name",
+      "size": 32,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 2.464,
+      "peak": 5
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#311041",
+      "ink": "#e1a9f5",
+      "jpegQuality": 0.48,
+      "kind": "name",
+      "size": 40,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 2,
+        "unique": 0,
+        "largest": 52
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 4.929,
+      "peak": 27
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#e2ebe0",
+      "ink": "#7a267c",
+      "jpegQuality": 0.7,
+      "kind": "name",
+      "size": 28,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 12.136,
+      "peak": 44
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#313529",
+      "ink": "#a1b6c8",
+      "jpegQuality": 0.7,
+      "kind": "name",
+      "size": 32,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 2,
+        "unique": 0,
+        "largest": 41
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 3.473,
+      "peak": 15
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#ffe5fe",
+      "ink": "#794445",
+      "jpegQuality": 0.48,
+      "kind": "name",
+      "size": 40,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 3.348,
+      "peak": 9
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#3e2d33",
+      "ink": "#a893c0",
+      "jpegQuality": 0.48,
+      "kind": "name",
+      "size": 28,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 3.971,
+      "peak": 18
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#f5d8db",
+      "ink": "#0c583a",
+      "jpegQuality": 0.7,
+      "kind": "name",
+      "size": 32,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 2,
+        "unique": 0,
+        "largest": 36
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 4.358,
+      "peak": 23
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#264010",
+      "ink": "#b5e0e1",
+      "jpegQuality": 0.7,
+      "kind": "name",
+      "size": 40,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 1.562,
+      "peak": 6
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#d9e3fc",
+      "ink": "#39337f",
+      "jpegQuality": 0.48,
+      "kind": "name",
+      "size": 28,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 8.577,
+      "peak": 42
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#180f31",
+      "ink": "#fd7fe5",
+      "jpegQuality": 0.48,
+      "kind": "name",
+      "size": 32,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 2,
+        "unique": 0,
+        "largest": 51
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 4.697,
+      "peak": 19
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#e8fefa",
+      "ink": "#54942f",
+      "jpegQuality": 0.7,
+      "kind": "name",
+      "size": 40,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 4.52,
+      "peak": 12
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#193139",
+      "ink": "#e5f78b",
+      "jpegQuality": 0.7,
+      "kind": "name",
+      "size": 28,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 3,
+        "unique": 0,
+        "largest": 53
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 5.075,
+      "peak": 57
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#f6e5ee",
+      "ink": "#4e838f",
+      "jpegQuality": 0.48,
+      "kind": "name",
+      "size": 32,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 4,
+        "unique": 1,
+        "largest": 36
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 5.78,
+      "peak": 27
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#353814",
+      "ink": "#88a4d6",
+      "jpegQuality": 0.48,
+      "kind": "name",
+      "size": 40,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 6.682,
+      "peak": 20
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#e9fed6",
+      "ink": "#95237b",
+      "jpegQuality": 0.7,
+      "kind": "name",
+      "size": 28,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 6,
+        "unique": 0,
+        "largest": 34
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 5.11,
+      "peak": 24
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#3e1a2a",
+      "ink": "#9cc0b2",
+      "jpegQuality": 0.7,
+      "kind": "name",
+      "size": 32,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 2.984,
+      "peak": 7
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#e6e2d9",
+      "ink": "#80350f",
+      "jpegQuality": 0.48,
+      "kind": "name",
+      "size": 40,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 6.358,
+      "peak": 19
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#201b0b",
+      "ink": "#e19fd2",
+      "jpegQuality": 0.48,
+      "kind": "name",
+      "size": 28,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 2,
+        "unique": 1,
+        "largest": 63
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 8.332,
+      "peak": 29
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#d5e9d7",
+      "ink": "#64534c",
+      "jpegQuality": 0.7,
+      "kind": "name",
+      "size": 32,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 11.404,
+      "peak": 29
+    },
+    {
+      "split": "diagnostic",
+      "bg": "#201e0e",
+      "ink": "#8ec5cd",
+      "jpegQuality": 0.7,
+      "kind": "name",
+      "size": 40,
+      "block": 12,
+      "seed": [
+        31415,
+        92653
+      ],
+      "n": 64,
+      "v4": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "v5": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 64
+      },
+      "same": 0,
+      "layouts": 64,
+      "meanRGB": 6.48,
+      "peak": 18
+    }
+  ]
+}

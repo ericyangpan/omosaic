@@ -1,0 +1,275 @@
+{
+  "seed": 356791,
+  "chrome": "159.0.8154.59",
+  "size": 40,
+  "block": 16,
+  "jpegQuality": 0.85,
+  "totals": [
+    {
+      "jpeg": false,
+      "mode": "classic",
+      "n": 768,
+      "repeat": 768,
+      "shuffled": 0,
+      "patterns": 657,
+      "distinct": 768,
+      "unique": 768,
+      "samePairs": 0,
+      "pairs": 97920
+    },
+    {
+      "jpeg": false,
+      "mode": "v3",
+      "n": 768,
+      "repeat": 768,
+      "shuffled": 768,
+      "patterns": 3,
+      "distinct": 43,
+      "unique": 14,
+      "samePairs": 50309,
+      "pairs": 97920
+    },
+    {
+      "jpeg": true,
+      "mode": "classic",
+      "n": 768,
+      "repeat": 768,
+      "shuffled": 0,
+      "patterns": 694,
+      "distinct": 768,
+      "unique": 768,
+      "samePairs": 0,
+      "pairs": 97920
+    },
+    {
+      "jpeg": true,
+      "mode": "v3",
+      "n": 768,
+      "repeat": 768,
+      "shuffled": 768,
+      "patterns": 3,
+      "distinct": 517,
+      "unique": 407,
+      "samePairs": 730,
+      "pairs": 97920
+    }
+  ],
+  "rows": [
+    {
+      "kind": "digits",
+      "jpeg": false,
+      "classic": {
+        "n": 256,
+        "repeat": 256,
+        "shuffled": 0,
+        "patterns": 228,
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1,
+        "samePairs": 0,
+        "pairs": 32640,
+        "sameExamples": [
+          "555751"
+        ],
+        "differentExample": "474605"
+      },
+      "v3": {
+        "n": 256,
+        "repeat": 256,
+        "shuffled": 256,
+        "patterns": 1,
+        "distinct": 11,
+        "unique": 3,
+        "largest": 198,
+        "samePairs": 19983,
+        "pairs": 32640,
+        "sameExamples": [
+          "989076",
+          "501835",
+          "025741"
+        ],
+        "differentExample": "474605"
+      }
+    },
+    {
+      "kind": "name",
+      "jpeg": false,
+      "classic": {
+        "n": 256,
+        "repeat": 256,
+        "shuffled": 0,
+        "patterns": 203,
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1,
+        "samePairs": 0,
+        "pairs": 32640,
+        "sameExamples": [
+          "王安雪"
+        ],
+        "differentExample": "徐之雪"
+      },
+      "v3": {
+        "n": 256,
+        "repeat": 256,
+        "shuffled": 256,
+        "patterns": 1,
+        "distinct": 21,
+        "unique": 8,
+        "largest": 159,
+        "samePairs": 12955,
+        "pairs": 32640,
+        "sameExamples": [
+          "王安雪",
+          "徐之雪",
+          "陈晓青"
+        ],
+        "differentExample": "杨晨轩"
+      }
+    },
+    {
+      "kind": "mixed",
+      "jpeg": false,
+      "classic": {
+        "n": 256,
+        "repeat": 256,
+        "shuffled": 0,
+        "patterns": 226,
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1,
+        "samePairs": 0,
+        "pairs": 32640,
+        "sameExamples": [
+          "轩NA云45"
+        ],
+        "differentExample": "雪KE晓83"
+      },
+      "v3": {
+        "n": 256,
+        "repeat": 256,
+        "shuffled": 256,
+        "patterns": 1,
+        "distinct": 11,
+        "unique": 3,
+        "largest": 182,
+        "samePairs": 17371,
+        "pairs": 32640,
+        "sameExamples": [
+          "轩NA云45",
+          "雪KE晓83",
+          "川GL川68"
+        ],
+        "differentExample": "晓NC宇45"
+      }
+    },
+    {
+      "kind": "digits",
+      "jpeg": true,
+      "classic": {
+        "n": 256,
+        "repeat": 256,
+        "shuffled": 0,
+        "patterns": 213,
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1,
+        "samePairs": 0,
+        "pairs": 32640,
+        "sameExamples": [
+          "555751"
+        ],
+        "differentExample": "474605"
+      },
+      "v3": {
+        "n": 256,
+        "repeat": 256,
+        "shuffled": 256,
+        "patterns": 1,
+        "distinct": 217,
+        "unique": 187,
+        "largest": 4,
+        "samePairs": 50,
+        "pairs": 32640,
+        "sameExamples": [
+          "397688",
+          "393485",
+          "395765"
+        ],
+        "differentExample": "387336"
+      }
+    },
+    {
+      "kind": "name",
+      "jpeg": true,
+      "classic": {
+        "n": 256,
+        "repeat": 256,
+        "shuffled": 0,
+        "patterns": 253,
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1,
+        "samePairs": 0,
+        "pairs": 32640,
+        "sameExamples": [
+          "王安雪"
+        ],
+        "differentExample": "徐之雪"
+      },
+      "v3": {
+        "n": 256,
+        "repeat": 256,
+        "shuffled": 256,
+        "patterns": 1,
+        "distinct": 186,
+        "unique": 149,
+        "largest": 8,
+        "samePairs": 139,
+        "pairs": 32640,
+        "sameExamples": [
+          "谢白晨",
+          "谢轩安",
+          "谢澄宇"
+        ],
+        "differentExample": "王雪雪"
+      }
+    },
+    {
+      "kind": "mixed",
+      "jpeg": true,
+      "classic": {
+        "n": 256,
+        "repeat": 256,
+        "shuffled": 0,
+        "patterns": 228,
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1,
+        "samePairs": 0,
+        "pairs": 32640,
+        "sameExamples": [
+          "轩NA云45"
+        ],
+        "differentExample": "雪KE晓83"
+      },
+      "v3": {
+        "n": 256,
+        "repeat": 256,
+        "shuffled": 256,
+        "patterns": 1,
+        "distinct": 114,
+        "unique": 71,
+        "largest": 15,
+        "samePairs": 541,
+        "pairs": 32640,
+        "sameExamples": [
+          "雪KE晓83",
+          "夏DP夏03",
+          "晨CE晨53"
+        ],
+        "differentExample": "川PM川14"
+      }
+    }
+  ]
+}

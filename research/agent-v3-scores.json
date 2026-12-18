@@ -1,0 +1,644 @@
+{
+  "chrome": "159.0.8154.59",
+  "totals": [
+    {
+      "jpeg": false,
+      "mode": "classic",
+      "n": 12,
+      "hits": 12,
+      "unique": 12,
+      "hitsAmongUnique": 12,
+      "expectedIfKnown": 12
+    },
+    {
+      "jpeg": false,
+      "mode": "v3",
+      "n": 12,
+      "hits": 5,
+      "unique": 1,
+      "hitsAmongUnique": 1,
+      "expectedIfKnown": 2.8088023088023086
+    },
+    {
+      "jpeg": true,
+      "mode": "classic",
+      "n": 12,
+      "hits": 12,
+      "unique": 12,
+      "hitsAmongUnique": 12,
+      "expectedIfKnown": 12
+    },
+    {
+      "jpeg": true,
+      "mode": "v3",
+      "n": 12,
+      "hits": 11,
+      "unique": 11,
+      "hitsAmongUnique": 11,
+      "expectedIfKnown": 11.5
+    }
+  ],
+  "rows": [
+    {
+      "id": "01",
+      "kind": "digits",
+      "jpeg": false,
+      "correct": 5,
+      "renderBothMs": 45.5,
+      "classic": {
+        "pick": 5,
+        "matches": [
+          5
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 5,
+        "matches": [
+          5
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "02",
+      "kind": "name",
+      "jpeg": false,
+      "correct": 12,
+      "renderBothMs": 24.09999990463257,
+      "classic": {
+        "pick": 12,
+        "matches": [
+          12
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 12,
+        "matches": [
+          1,
+          3,
+          7,
+          8,
+          9,
+          11,
+          12,
+          14,
+          16
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "03",
+      "kind": "mixed",
+      "jpeg": false,
+      "correct": 9,
+      "renderBothMs": 25.100000381469727,
+      "classic": {
+        "pick": 9,
+        "matches": [
+          9
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 6,
+        "matches": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "04",
+      "kind": "digits",
+      "jpeg": false,
+      "correct": 4,
+      "renderBothMs": 21.5,
+      "classic": {
+        "pick": 4,
+        "matches": [
+          4
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 4,
+        "matches": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          15
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "05",
+      "kind": "name",
+      "jpeg": false,
+      "correct": 13,
+      "renderBothMs": 19.799999713897705,
+      "classic": {
+        "pick": 13,
+        "matches": [
+          13
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 13,
+        "matches": [
+          1,
+          3,
+          4,
+          5,
+          7,
+          8,
+          11,
+          13,
+          15,
+          16
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "06",
+      "kind": "mixed",
+      "jpeg": false,
+      "correct": 1,
+      "renderBothMs": 21.799999713897705,
+      "classic": {
+        "pick": 1,
+        "matches": [
+          1
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 8,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "07",
+      "kind": "digits",
+      "jpeg": false,
+      "correct": 2,
+      "renderBothMs": 23.40000009536743,
+      "classic": {
+        "pick": 2,
+        "matches": [
+          2
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 3,
+        "matches": [
+          2,
+          3
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "08",
+      "kind": "name",
+      "jpeg": false,
+      "correct": 11,
+      "renderBothMs": 22.40000009536743,
+      "classic": {
+        "pick": 11,
+        "matches": [
+          11
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 8,
+        "matches": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          11,
+          13,
+          14,
+          15
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "09",
+      "kind": "mixed",
+      "jpeg": false,
+      "correct": 10,
+      "renderBothMs": 24.09999990463257,
+      "classic": {
+        "pick": 10,
+        "matches": [
+          10
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 12,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          8,
+          10,
+          11,
+          12,
+          13,
+          15
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "10",
+      "kind": "digits",
+      "jpeg": false,
+      "correct": 11,
+      "renderBothMs": 21.199999809265137,
+      "classic": {
+        "pick": 11,
+        "matches": [
+          11
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 4,
+        "matches": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "11",
+      "kind": "name",
+      "jpeg": false,
+      "correct": 9,
+      "renderBothMs": 21.59999990463257,
+      "classic": {
+        "pick": 9,
+        "matches": [
+          9
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 9,
+        "matches": [
+          1,
+          2,
+          4,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "12",
+      "kind": "mixed",
+      "jpeg": false,
+      "correct": 11,
+      "renderBothMs": 22.90000009536743,
+      "classic": {
+        "pick": 11,
+        "matches": [
+          11
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 10,
+        "matches": [
+          10,
+          11
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "13",
+      "kind": "digits",
+      "jpeg": true,
+      "correct": 1,
+      "renderBothMs": 255.40000009536743,
+      "classic": {
+        "pick": 1,
+        "matches": [
+          1
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 1,
+        "matches": [
+          1
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "14",
+      "kind": "name",
+      "jpeg": true,
+      "correct": 11,
+      "renderBothMs": 264.80000019073486,
+      "classic": {
+        "pick": 11,
+        "matches": [
+          11
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 11,
+        "matches": [
+          11
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "15",
+      "kind": "mixed",
+      "jpeg": true,
+      "correct": 7,
+      "renderBothMs": 231.7999997138977,
+      "classic": {
+        "pick": 7,
+        "matches": [
+          7
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 7,
+        "matches": [
+          7
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "16",
+      "kind": "digits",
+      "jpeg": true,
+      "correct": 10,
+      "renderBothMs": 266.80000019073486,
+      "classic": {
+        "pick": 10,
+        "matches": [
+          10
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 10,
+        "matches": [
+          10
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "17",
+      "kind": "name",
+      "jpeg": true,
+      "correct": 13,
+      "renderBothMs": 264.80000019073486,
+      "classic": {
+        "pick": 13,
+        "matches": [
+          13
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 13,
+        "matches": [
+          13
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "18",
+      "kind": "mixed",
+      "jpeg": true,
+      "correct": 10,
+      "renderBothMs": 262.7000002861023,
+      "classic": {
+        "pick": 10,
+        "matches": [
+          10
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 10,
+        "matches": [
+          10
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "19",
+      "kind": "digits",
+      "jpeg": true,
+      "correct": 3,
+      "renderBothMs": 264,
+      "classic": {
+        "pick": 3,
+        "matches": [
+          3
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 3,
+        "matches": [
+          3
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "20",
+      "kind": "name",
+      "jpeg": true,
+      "correct": 2,
+      "renderBothMs": 266.30000019073486,
+      "classic": {
+        "pick": 2,
+        "matches": [
+          2
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 2,
+        "matches": [
+          2
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "21",
+      "kind": "mixed",
+      "jpeg": true,
+      "correct": 3,
+      "renderBothMs": 263.59999990463257,
+      "classic": {
+        "pick": 3,
+        "matches": [
+          3
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 9,
+        "matches": [
+          3,
+          9
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "22",
+      "kind": "digits",
+      "jpeg": true,
+      "correct": 4,
+      "renderBothMs": 260.59999990463257,
+      "classic": {
+        "pick": 4,
+        "matches": [
+          4
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 4,
+        "matches": [
+          4
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "23",
+      "kind": "name",
+      "jpeg": true,
+      "correct": 5,
+      "renderBothMs": 264.80000019073486,
+      "classic": {
+        "pick": 5,
+        "matches": [
+          5
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 5,
+        "matches": [
+          5
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "24",
+      "kind": "mixed",
+      "jpeg": true,
+      "correct": 9,
+      "renderBothMs": 265.7999997138977,
+      "classic": {
+        "pick": 9,
+        "matches": [
+          9
+        ],
+        "hit": true
+      },
+      "v3": {
+        "pick": 9,
+        "matches": [
+          9
+        ],
+        "hit": true
+      }
+    }
+  ]
+}

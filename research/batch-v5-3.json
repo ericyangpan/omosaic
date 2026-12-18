@@ -1,0 +1,995 @@
+{
+  "chrome": "159.0.8154.59",
+  "platform": "darwin",
+  "node": "v24.22.3",
+  "seed": 791993,
+  "train": 1024,
+  "test": 256,
+  "alphabets": {
+    "digits": [
+      "0123456789",
+      "0123456789",
+      "0123456789",
+      "0123456789",
+      "0123456789",
+      "0123456789"
+    ],
+    "name": [
+      "陈赵孙周林唐江张杨徐陆秦李王谢叶",
+      "青云白晨轩宇夏澄晓雪岚之川安知然",
+      "青云白晨轩宇夏澄晓雪岚之川安知然"
+    ],
+    "mixed": [
+      "青云白晨轩宇夏澄晓雪岚之川安知然",
+      "ABCDEFGHJKLMNPQR",
+      "ABCDEFGHJKLMNPQR",
+      "青云白晨轩宇夏澄晓雪岚之川安知然",
+      "0123456789",
+      "0123456789"
+    ]
+  },
+  "rows": [
+    {
+      "kind": "digits",
+      "size": 24,
+      "block": 8,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 72,
+        "chars": 1259,
+        "shift": {
+          "whole": 0,
+          "chars": 514
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 165,
+        "shift": {
+          "whole": 0,
+          "chars": 159
+        }
+      }
+    },
+    {
+      "kind": "digits",
+      "size": 24,
+      "block": 16,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 4,
+        "chars": 788,
+        "shift": {
+          "whole": 0,
+          "chars": 491
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 149,
+        "shift": {
+          "whole": 0,
+          "chars": 152
+        }
+      }
+    },
+    {
+      "kind": "digits",
+      "size": 24,
+      "block": 30,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 0,
+        "chars": 398,
+        "shift": {
+          "whole": 0,
+          "chars": 330
+        },
+        "distinct": 254,
+        "unique": 252,
+        "largest": 2
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 152,
+        "shift": {
+          "whole": 0,
+          "chars": 150
+        }
+      }
+    },
+    {
+      "kind": "digits",
+      "size": 24,
+      "block": 48,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 0,
+        "chars": 328,
+        "shift": {
+          "whole": 0,
+          "chars": 263
+        },
+        "distinct": 249,
+        "unique": 242,
+        "largest": 2
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 153,
+        "shift": {
+          "whole": 0,
+          "chars": 162
+        }
+      }
+    },
+    {
+      "kind": "digits",
+      "size": 40,
+      "block": 8,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 214,
+        "chars": 1488,
+        "shift": {
+          "whole": 63,
+          "chars": 1232
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 155,
+        "shift": {
+          "whole": 0,
+          "chars": 159
+        }
+      }
+    },
+    {
+      "kind": "digits",
+      "size": 40,
+      "block": 16,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 37,
+        "chars": 1091,
+        "shift": {
+          "whole": 10,
+          "chars": 796
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 156,
+        "shift": {
+          "whole": 0,
+          "chars": 164
+        }
+      }
+    },
+    {
+      "kind": "digits",
+      "size": 40,
+      "block": 30,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 4,
+        "chars": 740,
+        "shift": {
+          "whole": 1,
+          "chars": 544
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 175,
+        "shift": {
+          "whole": 0,
+          "chars": 142
+        }
+      }
+    },
+    {
+      "kind": "digits",
+      "size": 40,
+      "block": 48,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 0,
+        "chars": 398,
+        "shift": {
+          "whole": 0,
+          "chars": 326
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 156,
+        "shift": {
+          "whole": 0,
+          "chars": 121
+        }
+      }
+    },
+    {
+      "kind": "digits",
+      "size": 64,
+      "block": 8,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 232,
+        "chars": 1511,
+        "shift": {
+          "whole": 221,
+          "chars": 1500
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 151,
+        "shift": {
+          "whole": 0,
+          "chars": 156
+        }
+      }
+    },
+    {
+      "kind": "digits",
+      "size": 64,
+      "block": 16,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 150,
+        "chars": 1401,
+        "shift": {
+          "whole": 117,
+          "chars": 1346
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 147,
+        "shift": {
+          "whole": 0,
+          "chars": 149
+        }
+      }
+    },
+    {
+      "kind": "digits",
+      "size": 64,
+      "block": 30,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 4,
+        "chars": 880,
+        "shift": {
+          "whole": 4,
+          "chars": 774
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 166,
+        "shift": {
+          "whole": 0,
+          "chars": 131
+        }
+      }
+    },
+    {
+      "kind": "digits",
+      "size": 64,
+      "block": 48,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 5,
+        "chars": 723,
+        "shift": {
+          "whole": 1,
+          "chars": 656
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 139,
+        "shift": {
+          "whole": 0,
+          "chars": 143
+        }
+      }
+    },
+    {
+      "kind": "name",
+      "size": 24,
+      "block": 8,
+      "n": 256,
+      "length": 3,
+      "classic": {
+        "whole": 225,
+        "chars": 737,
+        "shift": {
+          "whole": 50,
+          "chars": 447
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 48,
+        "shift": {
+          "whole": 0,
+          "chars": 46
+        }
+      }
+    },
+    {
+      "kind": "name",
+      "size": 24,
+      "block": 16,
+      "n": 256,
+      "length": 3,
+      "classic": {
+        "whole": 49,
+        "chars": 467,
+        "shift": {
+          "whole": 6,
+          "chars": 241
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 52,
+        "shift": {
+          "whole": 0,
+          "chars": 58
+        }
+      }
+    },
+    {
+      "kind": "name",
+      "size": 24,
+      "block": 30,
+      "n": 256,
+      "length": 3,
+      "classic": {
+        "whole": 3,
+        "chars": 209,
+        "shift": {
+          "whole": 1,
+          "chars": 155
+        },
+        "distinct": 250,
+        "unique": 244,
+        "largest": 2
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 51,
+        "shift": {
+          "whole": 0,
+          "chars": 49
+        }
+      }
+    },
+    {
+      "kind": "name",
+      "size": 24,
+      "block": 48,
+      "n": 256,
+      "length": 3,
+      "classic": {
+        "whole": 1,
+        "chars": 127,
+        "shift": {
+          "whole": 0,
+          "chars": 112
+        },
+        "distinct": 218,
+        "unique": 190,
+        "largest": 4
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 36,
+        "shift": {
+          "whole": 0,
+          "chars": 44
+        }
+      }
+    },
+    {
+      "kind": "name",
+      "size": 40,
+      "block": 8,
+      "n": 256,
+      "length": 3,
+      "classic": {
+        "whole": 252,
+        "chars": 764,
+        "shift": {
+          "whole": 179,
+          "chars": 684
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 53,
+        "shift": {
+          "whole": 0,
+          "chars": 46
+        }
+      }
+    },
+    {
+      "kind": "name",
+      "size": 40,
+      "block": 16,
+      "n": 256,
+      "length": 3,
+      "classic": {
+        "whole": 197,
+        "chars": 698,
+        "shift": {
+          "whole": 81,
+          "chars": 539
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 45,
+        "shift": {
+          "whole": 0,
+          "chars": 47
+        }
+      }
+    },
+    {
+      "kind": "name",
+      "size": 40,
+      "block": 30,
+      "n": 256,
+      "length": 3,
+      "classic": {
+        "whole": 67,
+        "chars": 478,
+        "shift": {
+          "whole": 18,
+          "chars": 313
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 54,
+        "shift": {
+          "whole": 0,
+          "chars": 56
+        }
+      }
+    },
+    {
+      "kind": "name",
+      "size": 40,
+      "block": 48,
+      "n": 256,
+      "length": 3,
+      "classic": {
+        "whole": 6,
+        "chars": 203,
+        "shift": {
+          "whole": 3,
+          "chars": 153
+        },
+        "distinct": 255,
+        "unique": 254,
+        "largest": 2
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 44,
+        "shift": {
+          "whole": 0,
+          "chars": 45
+        }
+      }
+    },
+    {
+      "kind": "name",
+      "size": 64,
+      "block": 8,
+      "n": 256,
+      "length": 3,
+      "classic": {
+        "whole": 256,
+        "chars": 768,
+        "shift": {
+          "whole": 256,
+          "chars": 768
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 35,
+        "shift": {
+          "whole": 0,
+          "chars": 44
+        }
+      }
+    },
+    {
+      "kind": "name",
+      "size": 64,
+      "block": 16,
+      "n": 256,
+      "length": 3,
+      "classic": {
+        "whole": 249,
+        "chars": 761,
+        "shift": {
+          "whole": 231,
+          "chars": 742
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 54,
+        "shift": {
+          "whole": 0,
+          "chars": 45
+        }
+      }
+    },
+    {
+      "kind": "name",
+      "size": 64,
+      "block": 30,
+      "n": 256,
+      "length": 3,
+      "classic": {
+        "whole": 159,
+        "chars": 656,
+        "shift": {
+          "whole": 145,
+          "chars": 636
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 43,
+        "shift": {
+          "whole": 0,
+          "chars": 49
+        }
+      }
+    },
+    {
+      "kind": "name",
+      "size": 64,
+      "block": 48,
+      "n": 256,
+      "length": 3,
+      "classic": {
+        "whole": 65,
+        "chars": 471,
+        "shift": {
+          "whole": 31,
+          "chars": 396
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 48,
+        "shift": {
+          "whole": 0,
+          "chars": 56
+        }
+      }
+    },
+    {
+      "kind": "mixed",
+      "size": 24,
+      "block": 8,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 48,
+        "chars": 1215,
+        "shift": {
+          "whole": 0,
+          "chars": 645
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 117,
+        "shift": {
+          "whole": 0,
+          "chars": 113
+        }
+      }
+    },
+    {
+      "kind": "mixed",
+      "size": 24,
+      "block": 16,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 0,
+        "chars": 676,
+        "shift": {
+          "whole": 0,
+          "chars": 405
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 112,
+        "shift": {
+          "whole": 0,
+          "chars": 111
+        }
+      }
+    },
+    {
+      "kind": "mixed",
+      "size": 24,
+      "block": 30,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 0,
+        "chars": 345,
+        "shift": {
+          "whole": 0,
+          "chars": 231
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 123,
+        "shift": {
+          "whole": 0,
+          "chars": 122
+        }
+      }
+    },
+    {
+      "kind": "mixed",
+      "size": 24,
+      "block": 48,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 0,
+        "chars": 254,
+        "shift": {
+          "whole": 0,
+          "chars": 217
+        },
+        "distinct": 255,
+        "unique": 254,
+        "largest": 2
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 113,
+        "shift": {
+          "whole": 0,
+          "chars": 103
+        }
+      }
+    },
+    {
+      "kind": "mixed",
+      "size": 40,
+      "block": 8,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 149,
+        "chars": 1410,
+        "shift": {
+          "whole": 96,
+          "chars": 1329
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 110,
+        "shift": {
+          "whole": 0,
+          "chars": 99
+        }
+      }
+    },
+    {
+      "kind": "mixed",
+      "size": 40,
+      "block": 16,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 12,
+        "chars": 995,
+        "shift": {
+          "whole": 1,
+          "chars": 716
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 107,
+        "shift": {
+          "whole": 0,
+          "chars": 125
+        }
+      }
+    },
+    {
+      "kind": "mixed",
+      "size": 40,
+      "block": 30,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 0,
+        "chars": 633,
+        "shift": {
+          "whole": 0,
+          "chars": 410
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 136,
+        "shift": {
+          "whole": 0,
+          "chars": 113
+        }
+      }
+    },
+    {
+      "kind": "mixed",
+      "size": 40,
+      "block": 48,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 0,
+        "chars": 291,
+        "shift": {
+          "whole": 0,
+          "chars": 231
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 131,
+        "shift": {
+          "whole": 0,
+          "chars": 112
+        }
+      }
+    },
+    {
+      "kind": "mixed",
+      "size": 64,
+      "block": 8,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 223,
+        "chars": 1502,
+        "shift": {
+          "whole": 195,
+          "chars": 1472
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 124,
+        "shift": {
+          "whole": 0,
+          "chars": 109
+        }
+      }
+    },
+    {
+      "kind": "mixed",
+      "size": 64,
+      "block": 16,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 126,
+        "chars": 1357,
+        "shift": {
+          "whole": 98,
+          "chars": 1281
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 110,
+        "shift": {
+          "whole": 0,
+          "chars": 105
+        }
+      }
+    },
+    {
+      "kind": "mixed",
+      "size": 64,
+      "block": 30,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 5,
+        "chars": 876,
+        "shift": {
+          "whole": 0,
+          "chars": 798
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 107,
+        "shift": {
+          "whole": 0,
+          "chars": 113
+        }
+      }
+    },
+    {
+      "kind": "mixed",
+      "size": 64,
+      "block": 48,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 0,
+        "chars": 632,
+        "shift": {
+          "whole": 0,
+          "chars": 521
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 121,
+        "shift": {
+          "whole": 0,
+          "chars": 120
+        }
+      }
+    },
+    {
+      "kind": "digits",
+      "size": 88,
+      "block": 30,
+      "n": 256,
+      "length": 6,
+      "classic": {
+        "whole": 96,
+        "chars": 1305,
+        "shift": {
+          "whole": 55,
+          "chars": 1191
+        },
+        "distinct": 256,
+        "unique": 256,
+        "largest": 1
+      },
+      "synthetic": {
+        "whole": 0,
+        "chars": 164,
+        "shift": {
+          "whole": 0,
+          "chars": 164
+        }
+      }
+    }
+  ]
+}

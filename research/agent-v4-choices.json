@@ -1,0 +1,6 @@
+{
+  "classic": [5,12,9,4,13,1,2,11,10,11,9,11,1,11,7,10,13,10,3,2,3,4,5,9],
+  "v4": [6,3,4,7,8,12,12,5,10,10,11,1,11,14,15,4,1,10,8,5,16,6,14,9],
+  "classicConfidence": "All >99.9% (self-reported)",
+  "v4Confidence": "All 6.25%, independent uniform guesses (self-reported)"
+}

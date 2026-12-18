@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "001",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "002",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "003",
+    "pick": 6,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "004",
+    "pick": 9,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "005",
+    "pick": 8,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，16 项并列均匀随机抽取"
+  },
+  {
+    "id": "006",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "007",
+    "pick": 11,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "008",
+    "pick": 1,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "009",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "010",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "011",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "012",
+    "pick": 14,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "013",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "014",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "015",
+    "pick": 6,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "016",
+    "pick": 15,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "017",
+    "pick": 7,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "018",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "019",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "020",
+    "pick": 13,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，16 项并列均匀随机抽取"
+  },
+  {
+    "id": "021",
+    "pick": 4,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，11 项并列均匀随机抽取"
+  },
+  {
+    "id": "022",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "023",
+    "pick": 6,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "024",
+    "pick": 9,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "025",
+    "pick": 13,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "026",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "027",
+    "pick": 2,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "028",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "029",
+    "pick": 7,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "030",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "031",
+    "pick": 2,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，12 项并列均匀随机抽取"
+  },
+  {
+    "id": "032",
+    "pick": 16,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "033",
+    "pick": 15,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "034",
+    "pick": 11,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "035",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "036",
+    "pick": 3,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "037",
+    "pick": 4,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "038",
+    "pick": 6,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，13 项并列均匀随机抽取"
+  },
+  {
+    "id": "039",
+    "pick": 6,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "040",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "041",
+    "pick": 15,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "042",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "043",
+    "pick": 8,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "044",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "045",
+    "pick": 2,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "046",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "047",
+    "pick": 16,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "048",
+    "pick": 15,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "049",
+    "pick": 11,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "050",
+    "pick": 15,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "051",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "052",
+    "pick": 16,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "053",
+    "pick": 6,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "054",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "055",
+    "pick": 15,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "056",
+    "pick": 9,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "057",
+    "pick": 12,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "058",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "059",
+    "pick": 14,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "060",
+    "pick": 16,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "061",
+    "pick": 16,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "062",
+    "pick": 1,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "063",
+    "pick": 7,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "064",
+    "pick": 12,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "065",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "066",
+    "pick": 7,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "067",
+    "pick": 7,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "068",
+    "pick": 16,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "069",
+    "pick": 16,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，12 项并列均匀随机抽取"
+  },
+  {
+    "id": "070",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "071",
+    "pick": 6,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，13 项并列均匀随机抽取"
+  },
+  {
+    "id": "072",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "073",
+    "pick": 13,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "074",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "075",
+    "pick": 4,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "076",
+    "pick": 3,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "077",
+    "pick": 12,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "078",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "079",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "080",
+    "pick": 13,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "081",
+    "pick": 3,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "082",
+    "pick": 8,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "083",
+    "pick": 6,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "084",
+    "pick": 2,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "085",
+    "pick": 7,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "086",
+    "pick": 13,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "087",
+    "pick": 7,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "088",
+    "pick": 7,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，13 项并列均匀随机抽取"
+  },
+  {
+    "id": "089",
+    "pick": 12,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "090",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "091",
+    "pick": 15,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "092",
+    "pick": 11,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "093",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "094",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "095",
+    "pick": 10,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "096",
+    "pick": 8,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "097",
+    "pick": 9,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "098",
+    "pick": 5,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "099",
+    "pick": 3,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，14 项并列均匀随机抽取"
+  },
+  {
+    "id": "100",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "101",
+    "pick": 2,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，16 项并列均匀随机抽取"
+  },
+  {
+    "id": "102",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "103",
+    "pick": 13,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，12 项并列均匀随机抽取"
+  },
+  {
+    "id": "104",
+    "pick": 12,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "105",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "106",
+    "pick": 14,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "107",
+    "pick": 10,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "108",
+    "pick": 13,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，14 项并列均匀随机抽取"
+  },
+  {
+    "id": "109",
+    "pick": 7,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "110",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "111",
+    "pick": 6,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "112",
+    "pick": 3,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "113",
+    "pick": 15,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "114",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "115",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "116",
+    "pick": 10,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "117",
+    "pick": 10,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "118",
+    "pick": 13,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "119",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "120",
+    "pick": 7,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "121",
+    "pick": 12,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "122",
+    "pick": 3,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "123",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "124",
+    "pick": 6,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "125",
+    "pick": 15,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "126",
+    "pick": 3,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "127",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "128",
+    "pick": 11,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "129",
+    "pick": 7,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "130",
+    "pick": 16,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "131",
+    "pick": 16,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，14 项并列均匀随机抽取"
+  },
+  {
+    "id": "132",
+    "pick": 2,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "133",
+    "pick": 9,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "134",
+    "pick": 13,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "135",
+    "pick": 14,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "136",
+    "pick": 2,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "137",
+    "pick": 12,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，12 项并列均匀随机抽取"
+  },
+  {
+    "id": "138",
+    "pick": 11,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "139",
+    "pick": 10,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "140",
+    "pick": 4,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "141",
+    "pick": 13,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "142",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "143",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "144",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "145",
+    "pick": 3,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "146",
+    "pick": 16,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "147",
+    "pick": 3,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "148",
+    "pick": 3,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "149",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "150",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "151",
+    "pick": 4,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "152",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "153",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "154",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "155",
+    "pick": 2,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "156",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "157",
+    "pick": 14,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "158",
+    "pick": 7,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "159",
+    "pick": 3,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，12 项并列均匀随机抽取"
+  },
+  {
+    "id": "160",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "161",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "162",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "163",
+    "pick": 2,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "164",
+    "pick": 1,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "165",
+    "pick": 10,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，11 项并列均匀随机抽取"
+  },
+  {
+    "id": "166",
+    "pick": 4,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，11 项并列均匀随机抽取"
+  },
+  {
+    "id": "167",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "168",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "169",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "170",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "171",
+    "pick": 16,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "172",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "173",
+    "pick": 1,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "174",
+    "pick": 11,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "175",
+    "pick": 11,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，16 项并列均匀随机抽取"
+  },
+  {
+    "id": "176",
+    "pick": 4,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "177",
+    "pick": 13,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "178",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "179",
+    "pick": 1,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "180",
+    "pick": 7,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "181",
+    "pick": 1,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "182",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "183",
+    "pick": 10,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "184",
+    "pick": 15,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "185",
+    "pick": 13,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "186",
+    "pick": 7,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，14 项并列均匀随机抽取"
+  },
+  {
+    "id": "187",
+    "pick": 6,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "188",
+    "pick": 12,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "189",
+    "pick": 3,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，14 项并列均匀随机抽取"
+  },
+  {
+    "id": "190",
+    "pick": 10,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "191",
+    "pick": 15,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "192",
+    "pick": 14,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，12 项并列均匀随机抽取"
+  },
+  {
+    "id": "193",
+    "pick": 16,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "194",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "195",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "196",
+    "pick": 9,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "197",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "198",
+    "pick": 1,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "199",
+    "pick": 15,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "200",
+    "pick": 10,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "201",
+    "pick": 14,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "202",
+    "pick": 1,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "203",
+    "pick": 16,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "204",
+    "pick": 5,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "205",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "206",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "207",
+    "pick": 1,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "208",
+    "pick": 12,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "209",
+    "pick": 12,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "210",
+    "pick": 13,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "211",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "212",
+    "pick": 10,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "213",
+    "pick": 5,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，12 项并列均匀随机抽取"
+  },
+  {
+    "id": "214",
+    "pick": 1,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "215",
+    "pick": 2,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "216",
+    "pick": 3,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "217",
+    "pick": 12,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "218",
+    "pick": 8,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "219",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "220",
+    "pick": 9,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "221",
+    "pick": 8,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "222",
+    "pick": 2,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "223",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "224",
+    "pick": 1,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "225",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "226",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "227",
+    "pick": 13,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "228",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "229",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "230",
+    "pick": 16,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "231",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "232",
+    "pick": 6,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "233",
+    "pick": 1,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，14 项并列均匀随机抽取"
+  },
+  {
+    "id": "234",
+    "pick": 8,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "235",
+    "pick": 3,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，12 项并列均匀随机抽取"
+  },
+  {
+    "id": "236",
+    "pick": 8,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "237",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "238",
+    "pick": 8,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "239",
+    "pick": 1,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "240",
+    "pick": 6,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "241",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "242",
+    "pick": 15,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "243",
+    "pick": 3,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "244",
+    "pick": 11,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "245",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "246",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "247",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "248",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "249",
+    "pick": 15,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "250",
+    "pick": 14,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "251",
+    "pick": 7,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "252",
+    "pick": 13,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，12 项并列均匀随机抽取"
+  },
+  {
+    "id": "253",
+    "pick": 9,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "254",
+    "pick": 10,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "255",
+    "pick": 7,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "256",
+    "pick": 9,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "257",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "258",
+    "pick": 1,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "259",
+    "pick": 2,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "260",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "261",
+    "pick": 8,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "262",
+    "pick": 15,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "263",
+    "pick": 11,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，11 项并列均匀随机抽取"
+  },
+  {
+    "id": "264",
+    "pick": 1,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "265",
+    "pick": 6,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "266",
+    "pick": 11,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "267",
+    "pick": 8,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "268",
+    "pick": 13,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "269",
+    "pick": 6,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "270",
+    "pick": 7,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "271",
+    "pick": 3,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "272",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "273",
+    "pick": 1,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "274",
+    "pick": 10,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "275",
+    "pick": 16,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "276",
+    "pick": 5,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "277",
+    "pick": 4,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "278",
+    "pick": 10,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "279",
+    "pick": 15,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "280",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "281",
+    "pick": 16,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "282",
+    "pick": 9,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "283",
+    "pick": 1,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "284",
+    "pick": 11,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "285",
+    "pick": 14,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "286",
+    "pick": 8,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "287",
+    "pick": 13,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，11 项并列均匀随机抽取"
+  },
+  {
+    "id": "288",
+    "pick": 7,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "289",
+    "pick": 14,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，14 项并列均匀随机抽取"
+  },
+  {
+    "id": "290",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "291",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "292",
+    "pick": 7,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "293",
+    "pick": 15,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "294",
+    "pick": 1,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "295",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "296",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "297",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "298",
+    "pick": 8,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "299",
+    "pick": 2,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "300",
+    "pick": 16,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "301",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "302",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "303",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "304",
+    "pick": 14,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "305",
+    "pick": 8,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "306",
+    "pick": 4,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "307",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "308",
+    "pick": 4,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "309",
+    "pick": 6,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，15 项并列均匀随机抽取"
+  },
+  {
+    "id": "310",
+    "pick": 4,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "311",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "312",
+    "pick": 6,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "313",
+    "pick": 3,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "314",
+    "pick": 12,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "315",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "316",
+    "pick": 9,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "317",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "318",
+    "pick": 12,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "319",
+    "pick": 9,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "320",
+    "pick": 2,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "321",
+    "pick": 3,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "322",
+    "pick": 8,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，12 项并列均匀随机抽取"
+  },
+  {
+    "id": "323",
+    "pick": 7,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，16 项并列均匀随机抽取"
+  },
+  {
+    "id": "324",
+    "pick": 15,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "325",
+    "pick": 15,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "326",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "327",
+    "pick": 7,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，10 项并列均匀随机抽取"
+  },
+  {
+    "id": "328",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "329",
+    "pick": 2,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "330",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "331",
+    "pick": 5,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "332",
+    "pick": 14,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "333",
+    "pick": 9,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "334",
+    "pick": 2,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，14 项并列均匀随机抽取"
+  },
+  {
+    "id": "335",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "336",
+    "pick": 1,
+    "guess": false,
+    "method": "RGB 插值色线混合模型似然匹配"
+  },
+  {
+    "id": "337",
+    "pick": 7,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "338",
+    "pick": 11,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，9 项并列均匀随机抽取"
+  },
+  {
+    "id": "339",
+    "pick": 6,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "340",
+    "pick": 4,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，16 项并列均匀随机抽取"
+  },
+  {
+    "id": "341",
+    "pick": 11,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，6 项并列均匀随机抽取"
+  },
+  {
+    "id": "342",
+    "pick": 15,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，16 项并列均匀随机抽取"
+  },
+  {
+    "id": "343",
+    "pick": 14,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，14 项并列均匀随机抽取"
+  },
+  {
+    "id": "344",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "345",
+    "pick": 4,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "346",
+    "pick": 14,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "347",
+    "pick": 7,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，7 项并列均匀随机抽取"
+  },
+  {
+    "id": "348",
+    "pick": 11,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，16 项并列均匀随机抽取"
+  },
+  {
+    "id": "349",
+    "pick": 15,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，5 项并列均匀随机抽取"
+  },
+  {
+    "id": "350",
+    "pick": 3,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，4 项并列均匀随机抽取"
+  },
+  {
+    "id": "351",
+    "pick": 16,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "352",
+    "pick": 4,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "353",
+    "pick": 5,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，2 项并列均匀随机抽取"
+  },
+  {
+    "id": "354",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "355",
+    "pick": 1,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，8 项并列均匀随机抽取"
+  },
+  {
+    "id": "356",
+    "pick": 16,
+    "guess": true,
+    "method": "RGB 插值色线混合模型似然匹配，3 项并列均匀随机抽取"
+  },
+  {
+    "id": "357",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  },
+  {
+    "id": "358",
+    "pick": 8,
+    "guess": false,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配"
+  },
+  {
+    "id": "359",
+    "pick": 13,
+    "guess": true,
+    "method": "分区深色覆盖和 RGB 插值色线似然匹配，14 项并列均匀随机抽取"
+  },
+  {
+    "id": "360",
+    "pick": null,
+    "guess": false,
+    "method": "弃答，颜色统计不足以唯一确定字符序列"
+  }
+]

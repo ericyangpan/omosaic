@@ -1,0 +1,2162 @@
+[
+ {
+  "id": "001",
+  "pick": 15,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "002",
+  "pick": 9,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "003",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "004",
+  "pick": 9,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，14 项并列随机"
+ },
+ {
+  "id": "005",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "006",
+  "pick": 11,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "007",
+  "pick": 6,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "008",
+  "pick": 6,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，8 项并列随机"
+ },
+ {
+  "id": "009",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "010",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "011",
+  "pick": null,
+  "guess": false,
+  "method": "随机字母串重绘未超过置换噪声"
+ },
+ {
+  "id": "012",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "013",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "014",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "015",
+  "pick": 8,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "016",
+  "pick": 12,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "017",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "018",
+  "pick": 14,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，15 项并列随机"
+ },
+ {
+  "id": "019",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "020",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "021",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "022",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "023",
+  "pick": 6,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "024",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "025",
+  "pick": 5,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "026",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "027",
+  "pick": 5,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "028",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "029",
+  "pick": 2,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "030",
+  "pick": 6,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "031",
+  "pick": 1,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "032",
+  "pick": null,
+  "guess": false,
+  "method": "随机字母串重绘未超过置换噪声"
+ },
+ {
+  "id": "033",
+  "pick": 11,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，15 项并列随机"
+ },
+ {
+  "id": "034",
+  "pick": 5,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "035",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "036",
+  "pick": 11,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "037",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "038",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "039",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "040",
+  "pick": 10,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "041",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "042",
+  "pick": 14,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "043",
+  "pick": null,
+  "guess": false,
+  "method": "随机字母串重绘未超过置换噪声"
+ },
+ {
+  "id": "044",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "045",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "046",
+  "pick": 4,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "047",
+  "pick": null,
+  "guess": false,
+  "method": "气泡分档与字母串重绘不足以辨认"
+ },
+ {
+  "id": "048",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "049",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "050",
+  "pick": 9,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "051",
+  "pick": 10,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "052",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "053",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "054",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "055",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "056",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "057",
+  "pick": 2,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "058",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "059",
+  "pick": 1,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "060",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "061",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "062",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "063",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "064",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "065",
+  "pick": 8,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，15 项并列随机"
+ },
+ {
+  "id": "066",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "067",
+  "pick": null,
+  "guess": false,
+  "method": "随机字母串重绘未超过置换噪声"
+ },
+ {
+  "id": "068",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "069",
+  "pick": 8,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "070",
+  "pick": 11,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "071",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "072",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "073",
+  "pick": 4,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "074",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "075",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "076",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "077",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "078",
+  "pick": 13,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "079",
+  "pick": 8,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，11 项并列随机"
+ },
+ {
+  "id": "080",
+  "pick": 11,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "081",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "082",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "083",
+  "pick": 2,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "084",
+  "pick": 15,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，11 项并列随机"
+ },
+ {
+  "id": "085",
+  "pick": 1,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，14 项并列随机"
+ },
+ {
+  "id": "086",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "087",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "088",
+  "pick": null,
+  "guess": false,
+  "method": "随机字母串重绘未超过置换噪声"
+ },
+ {
+  "id": "089",
+  "pick": 14,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "090",
+  "pick": 11,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "091",
+  "pick": 14,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "092",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "093",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "094",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "095",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "096",
+  "pick": 6,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "097",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "098",
+  "pick": 4,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，4 项并列随机"
+ },
+ {
+  "id": "099",
+  "pick": 10,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，6 项并列随机"
+ },
+ {
+  "id": "100",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "101",
+  "pick": 7,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "102",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "103",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "104",
+  "pick": 7,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，13 项并列随机"
+ },
+ {
+  "id": "105",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "106",
+  "pick": 12,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "107",
+  "pick": 3,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "108",
+  "pick": 12,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "109",
+  "pick": 6,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "110",
+  "pick": 10,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "111",
+  "pick": null,
+  "guess": false,
+  "method": "随机字母串重绘未超过置换噪声"
+ },
+ {
+  "id": "112",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "113",
+  "pick": 2,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "114",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "115",
+  "pick": 11,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "116",
+  "pick": 15,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "117",
+  "pick": 2,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "118",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "119",
+  "pick": 10,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，9 项并列随机"
+ },
+ {
+  "id": "120",
+  "pick": 5,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "121",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "122",
+  "pick": 5,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "123",
+  "pick": 14,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "124",
+  "pick": 10,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "125",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "126",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "127",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "128",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "129",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "130",
+  "pick": 5,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "131",
+  "pick": 10,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "132",
+  "pick": 9,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "133",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "134",
+  "pick": 6,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "135",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "136",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "137",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "138",
+  "pick": 4,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，15 项并列随机"
+ },
+ {
+  "id": "139",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "140",
+  "pick": null,
+  "guess": false,
+  "method": "随机字母串重绘未超过置换噪声"
+ },
+ {
+  "id": "141",
+  "pick": 9,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，14 项并列随机"
+ },
+ {
+  "id": "142",
+  "pick": 11,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，14 项并列随机"
+ },
+ {
+  "id": "143",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "144",
+  "pick": 6,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，15 项并列随机"
+ },
+ {
+  "id": "145",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "146",
+  "pick": 13,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "147",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "148",
+  "pick": 4,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "149",
+  "pick": 9,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "150",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "151",
+  "pick": 15,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "152",
+  "pick": 12,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，13 项并列随机"
+ },
+ {
+  "id": "153",
+  "pick": 5,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "154",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "155",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "156",
+  "pick": 8,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "157",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "158",
+  "pick": 13,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "159",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "160",
+  "pick": 5,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "161",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "162",
+  "pick": 5,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "163",
+  "pick": 13,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "164",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "165",
+  "pick": 1,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "166",
+  "pick": 10,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "167",
+  "pick": 2,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "168",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "169",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "170",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "171",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "172",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "173",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "174",
+  "pick": 5,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "175",
+  "pick": 2,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，14 项并列随机"
+ },
+ {
+  "id": "176",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "177",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "178",
+  "pick": 8,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，12 项并列随机"
+ },
+ {
+  "id": "179",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "180",
+  "pick": null,
+  "guess": false,
+  "method": "气泡分档与字母串重绘不足以辨认"
+ },
+ {
+  "id": "181",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "182",
+  "pick": 11,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "183",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "184",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "185",
+  "pick": 6,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "186",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "187",
+  "pick": 5,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "188",
+  "pick": 5,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "189",
+  "pick": 15,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "190",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "191",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "192",
+  "pick": 12,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "193",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "194",
+  "pick": 10,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "195",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "196",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "197",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "198",
+  "pick": 10,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，13 项并列随机"
+ },
+ {
+  "id": "199",
+  "pick": 4,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，11 项并列随机"
+ },
+ {
+  "id": "200",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "201",
+  "pick": null,
+  "guess": false,
+  "method": "气泡分档与字母串重绘不足以辨认"
+ },
+ {
+  "id": "202",
+  "pick": 10,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "203",
+  "pick": null,
+  "guess": false,
+  "method": "气泡分档与字母串重绘不足以辨认"
+ },
+ {
+  "id": "204",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "205",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "206",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "207",
+  "pick": 10,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "208",
+  "pick": 5,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "209",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "210",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "211",
+  "pick": 10,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "212",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "213",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "214",
+  "pick": 6,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "215",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "216",
+  "pick": 2,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "217",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "218",
+  "pick": 1,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "219",
+  "pick": 10,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "220",
+  "pick": 12,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "221",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "222",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "223",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "224",
+  "pick": 12,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "225",
+  "pick": 1,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "226",
+  "pick": 4,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，14 项并列随机"
+ },
+ {
+  "id": "227",
+  "pick": 11,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "228",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "229",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "230",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "231",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "232",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "233",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "234",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "235",
+  "pick": 5,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "236",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "237",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "238",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "239",
+  "pick": 12,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，14 项并列随机"
+ },
+ {
+  "id": "240",
+  "pick": 4,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "241",
+  "pick": 13,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，12 项并列随机"
+ },
+ {
+  "id": "242",
+  "pick": 13,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，4 项并列随机"
+ },
+ {
+  "id": "243",
+  "pick": 9,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，15 项并列随机"
+ },
+ {
+  "id": "244",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "245",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "246",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "247",
+  "pick": 8,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "248",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "249",
+  "pick": 6,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "250",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "251",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "252",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "253",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "254",
+  "pick": 7,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "255",
+  "pick": 1,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "256",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "257",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "258",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "259",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "260",
+  "pick": 5,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "261",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "262",
+  "pick": 14,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "263",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "264",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "265",
+  "pick": 10,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "266",
+  "pick": 7,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "267",
+  "pick": null,
+  "guess": false,
+  "method": "气泡分档与字母串重绘不足以辨认"
+ },
+ {
+  "id": "268",
+  "pick": 5,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "269",
+  "pick": null,
+  "guess": false,
+  "method": "气泡分档与字母串重绘不足以辨认"
+ },
+ {
+  "id": "270",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "271",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "272",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "273",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "274",
+  "pick": 5,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "275",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "276",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "277",
+  "pick": 6,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "278",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "279",
+  "pick": 2,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "280",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "281",
+  "pick": 2,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，15 项并列随机"
+ },
+ {
+  "id": "282",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "283",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "284",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "285",
+  "pick": null,
+  "guess": false,
+  "method": "气泡分档与字母串重绘不足以辨认"
+ },
+ {
+  "id": "286",
+  "pick": 2,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "287",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "288",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "289",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "290",
+  "pick": 4,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "291",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "292",
+  "pick": 16,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，14 项并列随机"
+ },
+ {
+  "id": "293",
+  "pick": 6,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "294",
+  "pick": null,
+  "guess": false,
+  "method": "气泡分档与字母串重绘不足以辨认"
+ },
+ {
+  "id": "295",
+  "pick": 1,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，4 项并列随机"
+ },
+ {
+  "id": "296",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "297",
+  "pick": 2,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "298",
+  "pick": 10,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "299",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "300",
+  "pick": 11,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "301",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "302",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "303",
+  "pick": 11,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "304",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "305",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "306",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "307",
+  "pick": null,
+  "guess": false,
+  "method": "随机字母串重绘未超过置换噪声"
+ },
+ {
+  "id": "308",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "309",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "310",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "311",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "312",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "313",
+  "pick": 12,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "314",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "315",
+  "pick": 4,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "316",
+  "pick": 16,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，3 项并列随机"
+ },
+ {
+  "id": "317",
+  "pick": 8,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，14 项并列随机"
+ },
+ {
+  "id": "318",
+  "pick": 15,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "319",
+  "pick": null,
+  "guess": false,
+  "method": "随机字母串重绘未超过置换噪声"
+ },
+ {
+  "id": "320",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "321",
+  "pick": 2,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "322",
+  "pick": 7,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，14 项并列随机"
+ },
+ {
+  "id": "323",
+  "pick": null,
+  "guess": false,
+  "method": "气泡分档与字母串重绘不足以辨认"
+ },
+ {
+  "id": "324",
+  "pick": 3,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "325",
+  "pick": 11,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "326",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "327",
+  "pick": 2,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 224 px 对齐，3 项并列随机"
+ },
+ {
+  "id": "328",
+  "pick": 14,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "329",
+  "pick": 6,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "330",
+  "pick": 9,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "331",
+  "pick": 15,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "332",
+  "pick": 12,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，16 项并列随机"
+ },
+ {
+  "id": "333",
+  "pick": 11,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "334",
+  "pick": null,
+  "guess": false,
+  "method": "随机字母串重绘未超过置换噪声"
+ },
+ {
+  "id": "335",
+  "pick": 11,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "336",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "337",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "338",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "339",
+  "pick": 13,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "340",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "341",
+  "pick": 7,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "342",
+  "pick": 11,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "343",
+  "pick": 8,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "344",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "345",
+  "pick": 12,
+  "guess": true,
+  "method": "定宽气泡字形重绘无可靠区分，随机"
+ },
+ {
+  "id": "346",
+  "pick": null,
+  "guess": false,
+  "method": "气泡分档与字母串重绘不足以辨认"
+ },
+ {
+  "id": "347",
+  "pick": 8,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，12 项并列随机"
+ },
+ {
+  "id": "348",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "349",
+  "pick": 8,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 224 px 对齐，4 项并列随机"
+ },
+ {
+  "id": "350",
+  "pick": 10,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "351",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "352",
+  "pick": 16,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "353",
+  "pick": 12,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "354",
+  "pick": 9,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "355",
+  "pick": 6,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "356",
+  "pick": 3,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "357",
+  "pick": 8,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 192 px 对齐，13 项并列随机"
+ },
+ {
+  "id": "358",
+  "pick": 10,
+  "guess": true,
+  "method": "渐变归一化与数字模板未检出可靠信息，随机"
+ },
+ {
+  "id": "359",
+  "pick": null,
+  "guess": false,
+  "method": "逐位数字模板匹配不足以还原完整串"
+ },
+ {
+  "id": "360",
+  "pick": 12,
+  "guess": true,
+  "method": "Arial 字宽与气泡约 160 px 对齐，16 项并列随机"
+ }
+]

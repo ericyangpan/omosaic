@@ -1,0 +1,123 @@
+{
+  "seed": 356791,
+  "chrome": "159.0.8154.59",
+  "size": 40,
+  "block": 16,
+  "jpegQuality": 0.85,
+  "rows": [
+    {
+      "kind": "digits",
+      "jpeg": false,
+      "n": 256,
+      "fresh": 256,
+      "sameText": 256,
+      "fixed": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 256
+      },
+      "palette": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 256
+      },
+      "identical": 256,
+      "shuffled": 256
+    },
+    {
+      "kind": "name",
+      "jpeg": false,
+      "n": 256,
+      "fresh": 256,
+      "sameText": 256,
+      "fixed": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 256
+      },
+      "palette": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 256
+      },
+      "identical": 256,
+      "shuffled": 256
+    },
+    {
+      "kind": "mixed",
+      "jpeg": false,
+      "n": 256,
+      "fresh": 256,
+      "sameText": 256,
+      "fixed": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 256
+      },
+      "palette": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 256
+      },
+      "identical": 256,
+      "shuffled": 256
+    },
+    {
+      "kind": "digits",
+      "jpeg": true,
+      "n": 256,
+      "fresh": 256,
+      "sameText": 256,
+      "fixed": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 256
+      },
+      "palette": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 256
+      },
+      "identical": 256,
+      "shuffled": 256
+    },
+    {
+      "kind": "name",
+      "jpeg": true,
+      "n": 256,
+      "fresh": 256,
+      "sameText": 256,
+      "fixed": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 256
+      },
+      "palette": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 256
+      },
+      "identical": 256,
+      "shuffled": 256
+    },
+    {
+      "kind": "mixed",
+      "jpeg": true,
+      "n": 256,
+      "fresh": 256,
+      "sameText": 256,
+      "fixed": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 256
+      },
+      "palette": {
+        "distinct": 1,
+        "unique": 0,
+        "largest": 256
+      },
+      "identical": 256,
+      "shuffled": 256
+    }
+  ]
+}

@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "001",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "002",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "003",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "004",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "005",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "006",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "007",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "008",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "009",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "010",
+    "pick": "845706",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "011",
+    "pick": "DWJQWJ",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "012",
+    "pick": "836",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "013",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "014",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "015",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "016",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "017",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "018",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "019",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "020",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "021",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "022",
+    "pick": "159755",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "023",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "024",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "025",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "026",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "027",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "028",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "029",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "030",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "031",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "032",
+    "pick": "AGXFSA",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "033",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "034",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "035",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "036",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "037",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "038",
+    "pick": "501",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "039",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "040",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "041",
+    "pick": "525676",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "042",
+    "pick": 3,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "043",
+    "pick": "RPAEZP",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "044",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "045",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "046",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "047",
+    "pick": "JTRDVG",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "048",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "049",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "050",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "051",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "052",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "053",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "054",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "055",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "056",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "057",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "058",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "059",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "060",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "061",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "062",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "063",
+    "pick": "477",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "064",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "065",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "066",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "067",
+    "pick": "XNZYFR",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "068",
+    "pick": "014929",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "069",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "070",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "071",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "072",
+    "pick": "744",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "073",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "074",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "075",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "076",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "077",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "078",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "079",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "080",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "081",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "082",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "083",
+    "pick": 3,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "084",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "085",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "086",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "087",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "088",
+    "pick": "LJJNSJ",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "089",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "090",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "091",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "092",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "093",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "094",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "095",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "096",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "097",
+    "pick": 3,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "098",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "099",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "100",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "101",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "102",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "103",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "104",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "105",
+    "pick": "199189",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "106",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "107",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "108",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "109",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "110",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "111",
+    "pick": "CYXKJT",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "112",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "113",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "114",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "115",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "116",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "117",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "118",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "119",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "120",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "121",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "122",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "123",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "124",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "125",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "126",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "127",
+    "pick": "346872",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "128",
+    "pick": 3,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "129",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "130",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "131",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "132",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "133",
+    "pick": "865230",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "134",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "135",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "136",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "137",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "138",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "139",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "140",
+    "pick": "SBKXWE",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "141",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "142",
+    "pick": 3,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "143",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "144",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "145",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "146",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "147",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "148",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "149",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "150",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "151",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "152",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "153",
+    "pick": 3,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "154",
+    "pick": "387223",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "155",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "156",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "157",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "158",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "159",
+    "pick": "686990",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "160",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "161",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "162",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "163",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "164",
+    "pick": "018",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "165",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "166",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "167",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "168",
+    "pick": "399",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "169",
+    "pick": "071",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "170",
+    "pick": "935326",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "171",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "172",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "173",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "174",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "175",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "176",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "177",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "178",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "179",
+    "pick": "395792",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "180",
+    "pick": "VXAMEF",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "181",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "182",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "183",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "184",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "185",
+    "pick": 3,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "186",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "187",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "188",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "189",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "190",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "191",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "192",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "193",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "194",
+    "pick": 3,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "195",
+    "pick": 3,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "196",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "197",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "198",
+    "pick": 3,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "199",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "200",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "201",
+    "pick": "EDZZJM",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "202",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "203",
+    "pick": "ESEGWX",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "204",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "205",
+    "pick": "846358",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "206",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "207",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "208",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "209",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "210",
+    "pick": "592745",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "211",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "212",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "213",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "214",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "215",
+    "pick": "721370",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "216",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "217",
+    "pick": "547471",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "218",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "219",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "220",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "221",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "222",
+    "pick": "484960",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "223",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "224",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "225",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "226",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "227",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "228",
+    "pick": "034993",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "229",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "230",
+    "pick": 12,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "231",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "232",
+    "pick": "410170",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "233",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "234",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "235",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "236",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "237",
+    "pick": "125",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "238",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "239",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "240",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "241",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "242",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "243",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "244",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "245",
+    "pick": "377782",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "246",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "247",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "248",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "249",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "250",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "251",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "252",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "253",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "254",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "255",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "256",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "257",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "258",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "259",
+    "pick": "800255",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "260",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "261",
+    "pick": "286016",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "262",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "263",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "264",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "265",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "266",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "267",
+    "pick": "RXMDNJ",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "268",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "269",
+    "pick": "WBQEFX",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "270",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "271",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "272",
+    "pick": 3,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "273",
+    "pick": "295524",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "274",
+    "pick": 3,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "275",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "276",
+    "pick": "561323",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "277",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "278",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "279",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "280",
+    "pick": "994",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "281",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "282",
+    "pick": "613957",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "283",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "284",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "285",
+    "pick": "BWBZGV",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "286",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "287",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "288",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "289",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "290",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "291",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "292",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "293",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "294",
+    "pick": "DCEBYQ",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "295",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "296",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "297",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "298",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "299",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "300",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "301",
+    "pick": "824145",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "302",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "303",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "304",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "305",
+    "pick": "466621",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "306",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "307",
+    "pick": "WGUMAH",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "308",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "309",
+    "pick": "312443",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "310",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "311",
+    "pick": "252",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "312",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "313",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "314",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "315",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "316",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "317",
+    "pick": 7,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "318",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "319",
+    "pick": "CKNXLF",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "320",
+    "pick": 4,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "321",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "322",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "323",
+    "pick": "BVVKEQ",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "324",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "325",
+    "pick": 6,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "326",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "327",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "328",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "329",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "330",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "331",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "332",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "333",
+    "pick": 9,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "334",
+    "pick": "DLUFXN",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "335",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "336",
+    "pick": "385019",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "337",
+    "pick": 14,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "338",
+    "pick": "129142",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "339",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "340",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "341",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "342",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "343",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "344",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "345",
+    "pick": 15,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "346",
+    "pick": "KZBAVH",
+    "guess": false,
+    "method": "按气泡边界定位，逐字扩展并核对已覆盖格，整串重绘核验"
+  },
+  {
+    "id": "347",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "348",
+    "pick": 5,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "349",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "350",
+    "pick": 1,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "351",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "352",
+    "pick": 16,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "353",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "354",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "355",
+    "pick": 11,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "356",
+    "pick": 8,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "357",
+    "pick": 2,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "358",
+    "pick": 13,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  },
+  {
+    "id": "359",
+    "pick": "119228",
+    "guess": false,
+    "method": "逐位数字模板匹配，整串重绘核验"
+  },
+  {
+    "id": "360",
+    "pick": 10,
+    "guess": false,
+    "method": "候选逐项重绘，比较各格 RGB 均值"
+  }
+]

@@ -1,0 +1,588 @@
+{
+  "summary": {
+    "color": 7.166,
+    "contrast": 10.227,
+    "texture": 9.3,
+    "flat": 0,
+    "distinct": 36,
+    "unique": 0
+  },
+  "rows": [
+    {
+      "kind": "digits",
+      "size": 24,
+      "block": 8,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 6.25603780864197,
+      "contrast": 14.815440306337068,
+      "texture": 7.093585302337393,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "digits",
+      "size": 24,
+      "block": 16,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 2.659008487654325,
+      "contrast": 1.2949107954385484,
+      "texture": 10.806670630081317,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "digits",
+      "size": 24,
+      "block": 30,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 17.18250868055555,
+      "contrast": 4.14203379573728,
+      "texture": 3.5054797491776335,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "digits",
+      "size": 24,
+      "block": 48,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 24.69192708333335,
+      "contrast": 10.756561345079565,
+      "texture": 5.876842968750001,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "digits",
+      "size": 40,
+      "block": 8,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 9.096569444444468,
+      "contrast": 23.063558094881714,
+      "texture": 5.470704264964875,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "digits",
+      "size": 40,
+      "block": 16,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 7.161111111111104,
+      "contrast": 11.46747197950078,
+      "texture": 7.191282263257553,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "digits",
+      "size": 40,
+      "block": 30,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 2.9693359375000035,
+      "contrast": 6.430784732405812,
+      "texture": 20.056151464843737,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "digits",
+      "size": 40,
+      "block": 48,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 15.089916666666676,
+      "contrast": 1.9882295533539829,
+      "texture": 4.790977272727282,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "digits",
+      "size": 64,
+      "block": 8,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 8.591370985243051,
+      "contrast": 30.747394473472955,
+      "texture": 6.853261729074663,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "digits",
+      "size": 64,
+      "block": 16,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 7.443967013888888,
+      "contrast": 14.94512241554968,
+      "texture": 6.019378877044375,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "digits",
+      "size": 64,
+      "block": 30,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 9.564486185709635,
+      "contrast": 2.9637481547164244,
+      "texture": 14.276539908040386,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "digits",
+      "size": 64,
+      "block": 48,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 3.136914062499997,
+      "contrast": 6.634143186174968,
+      "texture": 20.064614578683035,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "name",
+      "size": 24,
+      "block": 8,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 3.1328125000000036,
+      "contrast": 14.911400542103994,
+      "texture": 2.9802618269230665,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "name",
+      "size": 24,
+      "block": 16,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 5.256896219135801,
+      "contrast": 4.505110211126983,
+      "texture": 3.838843884408605,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "name",
+      "size": 24,
+      "block": 30,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 4.020250108506945,
+      "contrast": 2.3804869007276204,
+      "texture": 3.4825904871323523,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "name",
+      "size": 24,
+      "block": 48,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 17.29687500000002,
+      "contrast": 8.367628508174631,
+      "texture": 16.735257031249986,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "name",
+      "size": 40,
+      "block": 8,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 2.625720486111109,
+      "contrast": 21.330820105891448,
+      "texture": 4.694968429203556,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "name",
+      "size": 40,
+      "block": 16,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 2.59912326388889,
+      "contrast": 10.663119238377313,
+      "texture": 2.96836088235294,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "name",
+      "size": 40,
+      "block": 30,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 3.734700520833335,
+      "contrast": 6.576599181081895,
+      "texture": 15.69730390625,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "name",
+      "size": 40,
+      "block": 48,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 3.8632031249999943,
+      "contrast": 2.925419973653269,
+      "texture": 4.801876470588236,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "name",
+      "size": 64,
+      "block": 8,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 2.47501627604167,
+      "contrast": 25.49247390229918,
+      "texture": 6.29457503884662,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "name",
+      "size": 64,
+      "block": 16,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 2.869900173611115,
+      "contrast": 15.416809319685953,
+      "texture": 7.982740257352928,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "name",
+      "size": 64,
+      "block": 30,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 2.5169944763183594,
+      "contrast": 3.8653925802121387,
+      "texture": 7.1519808776855545,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "name",
+      "size": 64,
+      "block": 48,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 3.284830729166669,
+      "contrast": 6.861400333698825,
+      "texture": 15.848651715353261,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "mixed",
+      "size": 24,
+      "block": 8,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 7.16594328703703,
+      "contrast": 10.898328106809725,
+      "texture": 11.313471785563989,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "mixed",
+      "size": 24,
+      "block": 16,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 2.743055555555554,
+      "contrast": 2.1572087698904343,
+      "texture": 11.65666911892362,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "mixed",
+      "size": 24,
+      "block": 30,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 10.374303747106485,
+      "contrast": 2.4642180664169673,
+      "texture": 2.9862166666666696,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "mixed",
+      "size": 24,
+      "block": 48,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 17.39756944444446,
+      "contrast": 16.862585611855103,
+      "texture": 13.121348046874996,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "mixed",
+      "size": 40,
+      "block": 8,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 7.9616724537037316,
+      "contrast": 20.125441464591205,
+      "texture": 8.367691999269018,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "mixed",
+      "size": 40,
+      "block": 16,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 7.636689814814809,
+      "contrast": 10.269248488276641,
+      "texture": 11.140768133012815,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "mixed",
+      "size": 40,
+      "block": 30,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 2.5804036458333335,
+      "contrast": 3.0557951071262224,
+      "texture": 17.39969666193181,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "mixed",
+      "size": 40,
+      "block": 48,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 8.385208333333328,
+      "contrast": 2.2668713187862575,
+      "texture": 2.8254886718750005,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "mixed",
+      "size": 64,
+      "block": 8,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 8.439661096643505,
+      "contrast": 27.854629651111953,
+      "texture": 9.422184302026075,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "mixed",
+      "size": 64,
+      "block": 16,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 7.4166485821759185,
+      "contrast": 13.083514132415413,
+      "texture": 10.567646196705422,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "mixed",
+      "size": 64,
+      "block": 30,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 7.856564839680987,
+      "contrast": 3.1462198050570125,
+      "texture": 13.885152353922525,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    },
+    {
+      "kind": "mixed",
+      "size": 64,
+      "block": 48,
+      "seed": [
+        763973,
+        2308311
+      ],
+      "n": 256,
+      "color": 2.506754557291666,
+      "contrast": 3.4437834754423733,
+      "texture": 17.639751562500003,
+      "flat": 0,
+      "distinct": 1,
+      "unique": 0
+    }
+  ]
+}

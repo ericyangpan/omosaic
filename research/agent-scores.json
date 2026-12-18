@@ -1,0 +1,431 @@
+{
+  "chrome": "159.0.8154.59",
+  "results": [
+    {
+      "id": "01",
+      "kind": "digits",
+      "size": 24,
+      "block": 8,
+      "correct": 7,
+      "answer": "155551",
+      "classic": {
+        "selected": 7,
+        "guess": "155551",
+        "confidence": "高",
+        "chars": 6,
+        "matches": [
+          7
+        ]
+      },
+      "synthetic": {
+        "selected": 10,
+        "guess": "339074",
+        "confidence": "低",
+        "chars": 0,
+        "matches": [
+          4,
+          5,
+          7,
+          12,
+          14,
+          16
+        ]
+      }
+    },
+    {
+      "id": "02",
+      "kind": "name",
+      "size": 24,
+      "block": 8,
+      "correct": 14,
+      "answer": "陈青知",
+      "classic": {
+        "selected": 14,
+        "guess": "陈青知",
+        "confidence": "高",
+        "chars": 3,
+        "matches": [
+          14
+        ]
+      },
+      "synthetic": {
+        "selected": 9,
+        "guess": "江之云",
+        "confidence": "低",
+        "chars": 0,
+        "matches": [
+          5,
+          6,
+          14
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "kind": "mixed",
+      "size": 24,
+      "block": 8,
+      "correct": 6,
+      "answer": "云LP岚68",
+      "classic": {
+        "selected": 6,
+        "guess": "云LP岚68",
+        "confidence": "高",
+        "chars": 6,
+        "matches": [
+          6
+        ]
+      },
+      "synthetic": {
+        "selected": 3,
+        "guess": "轩BQ雪02",
+        "confidence": "低",
+        "chars": 0,
+        "matches": [
+          5,
+          6,
+          11
+        ]
+      }
+    },
+    {
+      "id": "04",
+      "kind": "digits",
+      "size": 24,
+      "block": 30,
+      "correct": 8,
+      "answer": "743781",
+      "classic": {
+        "selected": 8,
+        "guess": "743781",
+        "confidence": "高",
+        "chars": 6,
+        "matches": [
+          8
+        ]
+      },
+      "synthetic": {
+        "selected": 11,
+        "guess": "031281",
+        "confidence": "低",
+        "chars": 2,
+        "matches": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "kind": "name",
+      "size": 24,
+      "block": 30,
+      "correct": 1,
+      "answer": "杨云晨",
+      "classic": {
+        "selected": 1,
+        "guess": "杨云晨",
+        "confidence": "高",
+        "chars": 3,
+        "matches": [
+          1
+        ]
+      },
+      "synthetic": {
+        "selected": 3,
+        "guess": "秦之岚",
+        "confidence": "低",
+        "chars": 0,
+        "matches": [
+          1,
+          3,
+          5,
+          6,
+          9,
+          11,
+          13,
+          14,
+          16
+        ]
+      }
+    },
+    {
+      "id": "06",
+      "kind": "mixed",
+      "size": 24,
+      "block": 30,
+      "correct": 12,
+      "answer": "晓FB安61",
+      "classic": {
+        "selected": 12,
+        "guess": "晓FB安61",
+        "confidence": "高",
+        "chars": 6,
+        "matches": [
+          12
+        ]
+      },
+      "synthetic": {
+        "selected": 8,
+        "guess": "澄ER宇49",
+        "confidence": "低",
+        "chars": 0,
+        "matches": [
+          1,
+          3,
+          4,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          16
+        ]
+      }
+    },
+    {
+      "id": "07",
+      "kind": "digits",
+      "size": 40,
+      "block": 16,
+      "correct": 16,
+      "answer": "576917",
+      "classic": {
+        "selected": 16,
+        "guess": "576917",
+        "confidence": "高",
+        "chars": 6,
+        "matches": [
+          16
+        ]
+      },
+      "synthetic": {
+        "selected": 2,
+        "guess": "913932",
+        "confidence": "低",
+        "chars": 1,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "id": "08",
+      "kind": "name",
+      "size": 40,
+      "block": 16,
+      "correct": 15,
+      "answer": "陈之澄",
+      "classic": {
+        "selected": 15,
+        "guess": "陈之澄",
+        "confidence": "高",
+        "chars": 3,
+        "matches": [
+          15
+        ]
+      },
+      "synthetic": {
+        "selected": 7,
+        "guess": "赵夏川",
+        "confidence": "低",
+        "chars": 0,
+        "matches": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          12,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "id": "09",
+      "kind": "mixed",
+      "size": 40,
+      "block": 16,
+      "correct": 7,
+      "answer": "轩KA之04",
+      "classic": {
+        "selected": 7,
+        "guess": "轩KA之04",
+        "confidence": "高",
+        "chars": 6,
+        "matches": [
+          7
+        ]
+      },
+      "synthetic": {
+        "selected": 16,
+        "guess": "澄CC知95",
+        "confidence": "低",
+        "chars": 0,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "kind": "digits",
+      "size": 64,
+      "block": 48,
+      "correct": 7,
+      "answer": "930947",
+      "classic": {
+        "selected": 7,
+        "guess": "930947",
+        "confidence": "高",
+        "chars": 6,
+        "matches": [
+          7
+        ]
+      },
+      "synthetic": {
+        "selected": 5,
+        "guess": "887984",
+        "confidence": "低",
+        "chars": 1,
+        "matches": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "id": "11",
+      "kind": "name",
+      "size": 64,
+      "block": 48,
+      "correct": 3,
+      "answer": "陆然夏",
+      "classic": {
+        "selected": 3,
+        "guess": "陆然夏",
+        "confidence": "高",
+        "chars": 3,
+        "matches": [
+          3
+        ]
+      },
+      "synthetic": {
+        "selected": 2,
+        "guess": "陆白知",
+        "confidence": "低",
+        "chars": 1,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          12,
+          13,
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "id": "12",
+      "kind": "mixed",
+      "size": 64,
+      "block": 48,
+      "correct": 16,
+      "answer": "晨JM安40",
+      "classic": {
+        "selected": 16,
+        "guess": "晨JM安40",
+        "confidence": "高",
+        "chars": 6,
+        "matches": [
+          16
+        ]
+      },
+      "synthetic": {
+        "selected": 1,
+        "guess": "云PN晓13",
+        "confidence": "低",
+        "chars": 0,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    }
+  ]
+}

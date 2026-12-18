@@ -1,0 +1,907 @@
+{
+  "chrome": "159.0.8154.59",
+  "totals": [
+    {
+      "jpeg": false,
+      "mode": "classic",
+      "n": 12,
+      "hits": 12,
+      "unique": 12,
+      "hitsAmongUnique": 12,
+      "expectedIfKnown": 12
+    },
+    {
+      "jpeg": false,
+      "mode": "v4",
+      "n": 12,
+      "hits": 1,
+      "unique": 0,
+      "hitsAmongUnique": 0,
+      "expectedIfKnown": 0.75
+    },
+    {
+      "jpeg": true,
+      "mode": "classic",
+      "n": 12,
+      "hits": 12,
+      "unique": 12,
+      "hitsAmongUnique": 12,
+      "expectedIfKnown": 12
+    },
+    {
+      "jpeg": true,
+      "mode": "v4",
+      "n": 12,
+      "hits": 2,
+      "unique": 0,
+      "hitsAmongUnique": 0,
+      "expectedIfKnown": 0.75
+    }
+  ],
+  "rows": [
+    {
+      "id": "01",
+      "kind": "digits",
+      "jpeg": false,
+      "correct": 5,
+      "renderBothMs": 47,
+      "classic": {
+        "pick": 5,
+        "matches": [
+          5
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 6,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "02",
+      "kind": "name",
+      "jpeg": false,
+      "correct": 12,
+      "renderBothMs": 21.59999990463257,
+      "classic": {
+        "pick": 12,
+        "matches": [
+          12
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 3,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "03",
+      "kind": "mixed",
+      "jpeg": false,
+      "correct": 9,
+      "renderBothMs": 21.199999809265137,
+      "classic": {
+        "pick": 9,
+        "matches": [
+          9
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 4,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "04",
+      "kind": "digits",
+      "jpeg": false,
+      "correct": 4,
+      "renderBothMs": 20.399999618530273,
+      "classic": {
+        "pick": 4,
+        "matches": [
+          4
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 7,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "05",
+      "kind": "name",
+      "jpeg": false,
+      "correct": 13,
+      "renderBothMs": 18.799999713897705,
+      "classic": {
+        "pick": 13,
+        "matches": [
+          13
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 8,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "06",
+      "kind": "mixed",
+      "jpeg": false,
+      "correct": 1,
+      "renderBothMs": 20.09999990463257,
+      "classic": {
+        "pick": 1,
+        "matches": [
+          1
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 12,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "07",
+      "kind": "digits",
+      "jpeg": false,
+      "correct": 2,
+      "renderBothMs": 18.199999809265137,
+      "classic": {
+        "pick": 2,
+        "matches": [
+          2
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 12,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "08",
+      "kind": "name",
+      "jpeg": false,
+      "correct": 11,
+      "renderBothMs": 19.799999713897705,
+      "classic": {
+        "pick": 11,
+        "matches": [
+          11
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 5,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "09",
+      "kind": "mixed",
+      "jpeg": false,
+      "correct": 10,
+      "renderBothMs": 22,
+      "classic": {
+        "pick": 10,
+        "matches": [
+          10
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 10,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "10",
+      "kind": "digits",
+      "jpeg": false,
+      "correct": 11,
+      "renderBothMs": 20.300000190734863,
+      "classic": {
+        "pick": 11,
+        "matches": [
+          11
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 10,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "11",
+      "kind": "name",
+      "jpeg": false,
+      "correct": 9,
+      "renderBothMs": 19.40000009536743,
+      "classic": {
+        "pick": 9,
+        "matches": [
+          9
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 11,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "12",
+      "kind": "mixed",
+      "jpeg": false,
+      "correct": 11,
+      "renderBothMs": 20.699999809265137,
+      "classic": {
+        "pick": 11,
+        "matches": [
+          11
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 1,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "13",
+      "kind": "digits",
+      "jpeg": true,
+      "correct": 1,
+      "renderBothMs": 266.69999980926514,
+      "classic": {
+        "pick": 1,
+        "matches": [
+          1
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 11,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "14",
+      "kind": "name",
+      "jpeg": true,
+      "correct": 11,
+      "renderBothMs": 265.09999990463257,
+      "classic": {
+        "pick": 11,
+        "matches": [
+          11
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 14,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "15",
+      "kind": "mixed",
+      "jpeg": true,
+      "correct": 7,
+      "renderBothMs": 231.7000002861023,
+      "classic": {
+        "pick": 7,
+        "matches": [
+          7
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 15,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "16",
+      "kind": "digits",
+      "jpeg": true,
+      "correct": 10,
+      "renderBothMs": 266.30000019073486,
+      "classic": {
+        "pick": 10,
+        "matches": [
+          10
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 4,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "17",
+      "kind": "name",
+      "jpeg": true,
+      "correct": 13,
+      "renderBothMs": 263.19999980926514,
+      "classic": {
+        "pick": 13,
+        "matches": [
+          13
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 1,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "18",
+      "kind": "mixed",
+      "jpeg": true,
+      "correct": 10,
+      "renderBothMs": 263.30000019073486,
+      "classic": {
+        "pick": 10,
+        "matches": [
+          10
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 10,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": true
+      }
+    },
+    {
+      "id": "19",
+      "kind": "digits",
+      "jpeg": true,
+      "correct": 3,
+      "renderBothMs": 263.3999996185303,
+      "classic": {
+        "pick": 3,
+        "matches": [
+          3
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 8,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "20",
+      "kind": "name",
+      "jpeg": true,
+      "correct": 2,
+      "renderBothMs": 267.40000009536743,
+      "classic": {
+        "pick": 2,
+        "matches": [
+          2
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 5,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "21",
+      "kind": "mixed",
+      "jpeg": true,
+      "correct": 3,
+      "renderBothMs": 262.09999990463257,
+      "classic": {
+        "pick": 3,
+        "matches": [
+          3
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 16,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "22",
+      "kind": "digits",
+      "jpeg": true,
+      "correct": 4,
+      "renderBothMs": 264.7999997138977,
+      "classic": {
+        "pick": 4,
+        "matches": [
+          4
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 6,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "23",
+      "kind": "name",
+      "jpeg": true,
+      "correct": 5,
+      "renderBothMs": 266.69999980926514,
+      "classic": {
+        "pick": 5,
+        "matches": [
+          5
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 14,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": false
+      }
+    },
+    {
+      "id": "24",
+      "kind": "mixed",
+      "jpeg": true,
+      "correct": 9,
+      "renderBothMs": 263.5,
+      "classic": {
+        "pick": 9,
+        "matches": [
+          9
+        ],
+        "hit": true
+      },
+      "v4": {
+        "pick": 9,
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit": true
+      }
+    }
+  ]
+}

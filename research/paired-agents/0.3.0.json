@@ -1,0 +1,2162 @@
+[
+ {
+  "id": "001",
+  "pick": 3,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "002",
+  "pick": 16,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "003",
+  "pick": 11,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "004",
+  "pick": 14,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "005",
+  "pick": 6,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "006",
+  "pick": 11,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "007",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "008",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "009",
+  "pick": 8,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "010",
+  "pick": 4,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "011",
+  "pick": 12,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "012",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "013",
+  "pick": 12,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "014",
+  "pick": 16,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "015",
+  "pick": 6,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "016",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "017",
+  "pick": 14,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "018",
+  "pick": 14,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "019",
+  "pick": 8,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "020",
+  "pick": 11,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "021",
+  "pick": 8,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "022",
+  "pick": 15,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "023",
+  "pick": 7,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "024",
+  "pick": 3,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "025",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "026",
+  "pick": 3,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "027",
+  "pick": 15,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "028",
+  "pick": 13,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "029",
+  "pick": 7,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "030",
+  "pick": 16,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "031",
+  "pick": 14,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "032",
+  "pick": 11,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "033",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "034",
+  "pick": 13,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "035",
+  "pick": 7,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "036",
+  "pick": 11,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "037",
+  "pick": 7,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "038",
+  "pick": 5,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "039",
+  "pick": 16,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "040",
+  "pick": 12,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "041",
+  "pick": 16,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "042",
+  "pick": 12,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "043",
+  "pick": 4,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "044",
+  "pick": 2,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "045",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "046",
+  "pick": 1,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "047",
+  "pick": 2,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "048",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "049",
+  "pick": 12,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "050",
+  "pick": 9,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "051",
+  "pick": 13,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "052",
+  "pick": 16,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "053",
+  "pick": 6,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "054",
+  "pick": 4,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "055",
+  "pick": 6,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "056",
+  "pick": 3,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "057",
+  "pick": 2,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "058",
+  "pick": 9,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "059",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "060",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "061",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "062",
+  "pick": 14,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "063",
+  "pick": 11,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "064",
+  "pick": 11,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "065",
+  "pick": 2,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "066",
+  "pick": 5,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "067",
+  "pick": 6,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "068",
+  "pick": 3,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "069",
+  "pick": 2,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "070",
+  "pick": 15,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "071",
+  "pick": 5,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "072",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "073",
+  "pick": 13,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "074",
+  "pick": 11,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "075",
+  "pick": "529",
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "076",
+  "pick": 14,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "077",
+  "pick": 16,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "078",
+  "pick": 4,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "079",
+  "pick": 3,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "080",
+  "pick": 8,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "081",
+  "pick": 14,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "082",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "083",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "084",
+  "pick": 10,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "085",
+  "pick": 8,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "086",
+  "pick": 10,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "087",
+  "pick": 6,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "088",
+  "pick": 2,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "089",
+  "pick": 5,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "090",
+  "pick": 7,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "091",
+  "pick": 13,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "092",
+  "pick": 16,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "093",
+  "pick": 6,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "094",
+  "pick": 1,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "095",
+  "pick": 1,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "096",
+  "pick": 14,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "097",
+  "pick": 13,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "098",
+  "pick": "943",
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "099",
+  "pick": 13,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "100",
+  "pick": 12,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "101",
+  "pick": 16,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "102",
+  "pick": 9,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "103",
+  "pick": 3,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "104",
+  "pick": 11,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "105",
+  "pick": 9,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "106",
+  "pick": 2,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "107",
+  "pick": 6,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "108",
+  "pick": 10,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "109",
+  "pick": 2,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "110",
+  "pick": 10,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "111",
+  "pick": 2,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "112",
+  "pick": 5,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "113",
+  "pick": 4,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "114",
+  "pick": 3,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "115",
+  "pick": 7,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "116",
+  "pick": 2,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "117",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "118",
+  "pick": 9,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "119",
+  "pick": 12,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "120",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "121",
+  "pick": 6,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "122",
+  "pick": 15,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "123",
+  "pick": 2,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "124",
+  "pick": 5,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "125",
+  "pick": 16,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "126",
+  "pick": 8,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "127",
+  "pick": 15,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "128",
+  "pick": 3,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "129",
+  "pick": 5,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "130",
+  "pick": 3,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "131",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "132",
+  "pick": 10,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "133",
+  "pick": 9,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "134",
+  "pick": 13,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "135",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "136",
+  "pick": 12,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "137",
+  "pick": 13,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "138",
+  "pick": 10,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "139",
+  "pick": 16,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "140",
+  "pick": 2,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "141",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "142",
+  "pick": 11,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "143",
+  "pick": 9,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "144",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "145",
+  "pick": 16,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "146",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "147",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "148",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "149",
+  "pick": 5,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "150",
+  "pick": 2,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "151",
+  "pick": 15,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "152",
+  "pick": 13,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "153",
+  "pick": 10,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "154",
+  "pick": 13,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "155",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "156",
+  "pick": 12,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "157",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "158",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "159",
+  "pick": 15,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "160",
+  "pick": 15,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "161",
+  "pick": 7,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "162",
+  "pick": "321",
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "163",
+  "pick": "638",
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "164",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "165",
+  "pick": 9,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "166",
+  "pick": 12,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "167",
+  "pick": 7,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "168",
+  "pick": 1,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "169",
+  "pick": 7,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "170",
+  "pick": 6,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "171",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "172",
+  "pick": 11,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "173",
+  "pick": 7,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "174",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "175",
+  "pick": 4,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "176",
+  "pick": 13,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "177",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "178",
+  "pick": 4,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "179",
+  "pick": 8,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "180",
+  "pick": 6,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "181",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "182",
+  "pick": 6,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "183",
+  "pick": "795",
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "184",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "185",
+  "pick": 10,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "186",
+  "pick": 7,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "187",
+  "pick": 15,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "188",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "189",
+  "pick": 14,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "190",
+  "pick": 4,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "191",
+  "pick": 12,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "192",
+  "pick": 1,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "193",
+  "pick": 4,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "194",
+  "pick": 13,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "195",
+  "pick": 8,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "196",
+  "pick": 15,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "197",
+  "pick": 4,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "198",
+  "pick": 9,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "199",
+  "pick": 10,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "200",
+  "pick": 10,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "201",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "202",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "203",
+  "pick": 10,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "204",
+  "pick": 1,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "205",
+  "pick": 7,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "206",
+  "pick": 5,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "207",
+  "pick": 3,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "208",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "209",
+  "pick": 15,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "210",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "211",
+  "pick": 3,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "212",
+  "pick": 7,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "213",
+  "pick": 7,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "214",
+  "pick": 9,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "215",
+  "pick": 1,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "216",
+  "pick": "080",
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "217",
+  "pick": 15,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "218",
+  "pick": 15,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "219",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "220",
+  "pick": 16,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "221",
+  "pick": 8,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "222",
+  "pick": 9,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "223",
+  "pick": 4,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "224",
+  "pick": 10,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "225",
+  "pick": 6,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "226",
+  "pick": 7,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "227",
+  "pick": 12,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "228",
+  "pick": 14,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "229",
+  "pick": 9,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "230",
+  "pick": "426",
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "231",
+  "pick": 4,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "232",
+  "pick": 9,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "233",
+  "pick": 3,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "234",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "235",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "236",
+  "pick": 14,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "237",
+  "pick": 7,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "238",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "239",
+  "pick": 3,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "240",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "241",
+  "pick": 4,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "242",
+  "pick": 16,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "243",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "244",
+  "pick": 15,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "245",
+  "pick": 14,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "246",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "247",
+  "pick": 3,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "248",
+  "pick": 5,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "249",
+  "pick": 9,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "250",
+  "pick": 1,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "251",
+  "pick": 16,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "252",
+  "pick": 5,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "253",
+  "pick": 5,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "254",
+  "pick": 4,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "255",
+  "pick": 7,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "256",
+  "pick": 7,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "257",
+  "pick": 10,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "258",
+  "pick": 5,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "259",
+  "pick": 2,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "260",
+  "pick": 1,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "261",
+  "pick": 14,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "262",
+  "pick": 6,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "263",
+  "pick": 9,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "264",
+  "pick": 2,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "265",
+  "pick": 11,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "266",
+  "pick": 1,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "267",
+  "pick": 8,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "268",
+  "pick": "121",
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "269",
+  "pick": 8,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "270",
+  "pick": 13,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "271",
+  "pick": 16,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "272",
+  "pick": 3,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "273",
+  "pick": 12,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "274",
+  "pick": 6,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "275",
+  "pick": 5,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "276",
+  "pick": 8,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "277",
+  "pick": 2,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "278",
+  "pick": 10,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "279",
+  "pick": 8,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "280",
+  "pick": 15,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "281",
+  "pick": 16,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "282",
+  "pick": 13,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "283",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "284",
+  "pick": 14,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "285",
+  "pick": 12,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "286",
+  "pick": 11,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "287",
+  "pick": 10,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "288",
+  "pick": 13,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "289",
+  "pick": 16,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "290",
+  "pick": 10,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "291",
+  "pick": 15,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "292",
+  "pick": 12,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "293",
+  "pick": 9,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "294",
+  "pick": 10,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "295",
+  "pick": 16,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "296",
+  "pick": 11,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "297",
+  "pick": 4,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "298",
+  "pick": 4,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "299",
+  "pick": 6,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "300",
+  "pick": 6,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "301",
+  "pick": 13,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "302",
+  "pick": 14,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "303",
+  "pick": 3,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "304",
+  "pick": 14,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "305",
+  "pick": 14,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "306",
+  "pick": 15,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "307",
+  "pick": 6,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "308",
+  "pick": 13,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "309",
+  "pick": 15,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "310",
+  "pick": 14,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "311",
+  "pick": 1,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "312",
+  "pick": 5,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "313",
+  "pick": 2,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "314",
+  "pick": 15,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "315",
+  "pick": 11,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "316",
+  "pick": "228",
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "317",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "318",
+  "pick": 12,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "319",
+  "pick": 16,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "320",
+  "pick": 8,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "321",
+  "pick": 3,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "322",
+  "pick": 2,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "323",
+  "pick": 6,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "324",
+  "pick": "210",
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "325",
+  "pick": 8,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "326",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "327",
+  "pick": 16,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "328",
+  "pick": 8,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "329",
+  "pick": 3,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "330",
+  "pick": 1,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "331",
+  "pick": 15,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "332",
+  "pick": 13,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "333",
+  "pick": 1,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "334",
+  "pick": 14,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "335",
+  "pick": 4,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "336",
+  "pick": 1,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "337",
+  "pick": 1,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "338",
+  "pick": 15,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "339",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "340",
+  "pick": 4,
+  "guess": true,
+  "method": "气泡宽度匹配字宽，同宽随机择一"
+ },
+ {
+  "id": "341",
+  "pick": 1,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "342",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "343",
+  "pick": 9,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "344",
+  "pick": 12,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "345",
+  "pick": 11,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "346",
+  "pick": null,
+  "guess": true,
+  "method": "色阶或宽度不足以恢复整串"
+ },
+ {
+  "id": "347",
+  "pick": 1,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "348",
+  "pick": 2,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "349",
+  "pick": 12,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "350",
+  "pick": 9,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "351",
+  "pick": 14,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "352",
+  "pick": 7,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "353",
+  "pick": 14,
+  "guess": false,
+  "method": "气泡宽度匹配字宽"
+ },
+ {
+  "id": "354",
+  "pick": 15,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "355",
+  "pick": 10,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "356",
+  "pick": 1,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "357",
+  "pick": 9,
+  "guess": false,
+  "method": "深蓝色块与逐位重绘数字模板匹配"
+ },
+ {
+  "id": "358",
+  "pick": 16,
+  "guess": true,
+  "method": "行内色阶无可辨字形，独立随机"
+ },
+ {
+  "id": "359",
+  "pick": 11,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ },
+ {
+  "id": "360",
+  "pick": 2,
+  "guess": false,
+  "method": "反推背景渐变与重绘字形行间空隙匹配，低置信"
+ }
+]

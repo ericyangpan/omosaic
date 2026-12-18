@@ -1,0 +1,77 @@
+{
+  "chrome": "159.0.8154.59",
+  "rows": [
+    {
+      "bg": "#1d2430",
+      "ink": "#eff2f7",
+      "jpegQuality": null,
+      "n": 128,
+      "distinct": 1,
+      "unique": 0,
+      "largest": 128
+    },
+    {
+      "bg": "#1d2430",
+      "ink": "#eff2f7",
+      "jpegQuality": 0.55,
+      "n": 128,
+      "distinct": 2,
+      "unique": 0,
+      "largest": 94
+    },
+    {
+      "bg": "#fff",
+      "ink": "#df354d",
+      "jpegQuality": null,
+      "n": 128,
+      "distinct": 1,
+      "unique": 0,
+      "largest": 128
+    },
+    {
+      "bg": "#fff",
+      "ink": "#df354d",
+      "jpegQuality": 0.55,
+      "n": 128,
+      "distinct": 3,
+      "unique": 0,
+      "largest": 63
+    },
+    {
+      "bg": "#a4ec77",
+      "ink": "#161a22",
+      "jpegQuality": null,
+      "n": 128,
+      "distinct": 1,
+      "unique": 0,
+      "largest": 128
+    },
+    {
+      "bg": "#a4ec77",
+      "ink": "#161a22",
+      "jpegQuality": 0.55,
+      "n": 128,
+      "distinct": 1,
+      "unique": 0,
+      "largest": 128
+    },
+    {
+      "bg": "#ffffff",
+      "ink": "#858585",
+      "jpegQuality": null,
+      "n": 128,
+      "distinct": 1,
+      "unique": 0,
+      "largest": 128
+    },
+    {
+      "bg": "#ffffff",
+      "ink": "#858585",
+      "jpegQuality": 0.55,
+      "n": 128,
+      "distinct": 1,
+      "unique": 0,
+      "largest": 128
+    }
+  ]
+}

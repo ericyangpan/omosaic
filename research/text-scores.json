@@ -1,0 +1,362 @@
+{
+  "original": {
+    "n": 40,
+    "split": 0,
+    "different": 0,
+    "auto": {
+      "hits": 2,
+      "guesses": 40,
+      "guessedHits": 2,
+      "narrowed": 0,
+      "unique": 0,
+      "classes": 40
+    },
+    "text": {
+      "hits": 4,
+      "guesses": 40,
+      "guessedHits": 4,
+      "narrowed": 0,
+      "unique": 0,
+      "classes": 40
+    },
+    "onlyAuto": 2,
+    "onlyText": 4,
+    "pairedExactP": 0.6875
+  },
+  "chat": {
+    "n": 40,
+    "split": 20,
+    "different": 20,
+    "auto": {
+      "hits": 4,
+      "guesses": 40,
+      "guessedHits": 4,
+      "narrowed": 3,
+      "unique": 0,
+      "classes": 43
+    },
+    "text": {
+      "hits": 1,
+      "guesses": 40,
+      "guessedHits": 1,
+      "narrowed": 3,
+      "unique": 0,
+      "classes": 43
+    },
+    "onlyAuto": 4,
+    "onlyText": 1,
+    "pairedExactP": 0.375
+  },
+  "twoLines": {
+    "n": 40,
+    "split": 20,
+    "different": 20,
+    "auto": {
+      "hits": 3,
+      "guesses": 37,
+      "guessedHits": 3,
+      "narrowed": 3,
+      "unique": 0,
+      "classes": 43
+    },
+    "text": {
+      "hits": 1,
+      "guesses": 40,
+      "guessedHits": 1,
+      "narrowed": 2,
+      "unique": 0,
+      "classes": 42
+    },
+    "onlyAuto": 3,
+    "onlyText": 1,
+    "pairedExactP": 0.625
+  },
+  "color": {
+    "n": 40,
+    "split": 21,
+    "different": 21,
+    "auto": {
+      "hits": 6,
+      "guesses": 40,
+      "guessedHits": 6,
+      "narrowed": 1,
+      "unique": 0,
+      "classes": 41
+    },
+    "text": {
+      "hits": 4,
+      "guesses": 40,
+      "guessedHits": 4,
+      "narrowed": 1,
+      "unique": 0,
+      "classes": 41
+    },
+    "onlyAuto": 5,
+    "onlyText": 3,
+    "pairedExactP": 0.7265625
+  },
+  "variable": {
+    "n": 40,
+    "split": 20,
+    "different": 20,
+    "auto": {
+      "hits": 1,
+      "guesses": 40,
+      "guessedHits": 1,
+      "narrowed": 0,
+      "unique": 0,
+      "classes": 40
+    },
+    "text": {
+      "hits": 7,
+      "guesses": 30,
+      "guessedHits": 2,
+      "narrowed": 10,
+      "unique": 3,
+      "classes": 145
+    },
+    "onlyAuto": 1,
+    "onlyText": 7,
+    "pairedExactP": 0.0703125
+  },
+  "fixed": {
+    "n": 120,
+    "split": 61,
+    "different": 61,
+    "auto": {
+      "hits": 13,
+      "guesses": 117,
+      "guessedHits": 13,
+      "narrowed": 7,
+      "unique": 0,
+      "classes": 127
+    },
+    "text": {
+      "hits": 6,
+      "guesses": 120,
+      "guessedHits": 6,
+      "narrowed": 6,
+      "unique": 0,
+      "classes": 126
+    },
+    "onlyAuto": 12,
+    "onlyText": 5,
+    "pairedExactP": 0.143463134765625
+  },
+  "cross": {
+    "n": 160,
+    "split": 81,
+    "different": 81,
+    "auto": {
+      "hits": 14,
+      "guesses": 157,
+      "guessedHits": 14,
+      "narrowed": 7,
+      "unique": 0,
+      "classes": 167
+    },
+    "text": {
+      "hits": 13,
+      "guesses": 150,
+      "guessedHits": 8,
+      "narrowed": 16,
+      "unique": 3,
+      "classes": 271
+    },
+    "onlyAuto": 13,
+    "onlyText": 12,
+    "pairedExactP": 1
+  },
+  "activated": {
+    "n": 81,
+    "split": 81,
+    "different": 81,
+    "auto": {
+      "hits": 5,
+      "guesses": 78,
+      "guessedHits": 5,
+      "narrowed": 4,
+      "unique": 0,
+      "classes": 85
+    },
+    "text": {
+      "hits": 8,
+      "guesses": 71,
+      "guessedHits": 3,
+      "narrowed": 13,
+      "unique": 3,
+      "classes": 189
+    },
+    "onlyAuto": 4,
+    "onlyText": 7,
+    "pairedExactP": 0.548828125
+  },
+  "unchanged": {
+    "n": 79,
+    "split": 0,
+    "different": 0,
+    "auto": {
+      "hits": 9,
+      "guesses": 79,
+      "guessedHits": 9,
+      "narrowed": 3,
+      "unique": 0,
+      "classes": 82
+    },
+    "text": {
+      "hits": 5,
+      "guesses": 79,
+      "guessedHits": 5,
+      "narrowed": 3,
+      "unique": 0,
+      "classes": 82
+    },
+    "onlyAuto": 9,
+    "onlyText": 5,
+    "pairedExactP": 0.4239501953125
+  },
+  "all": {
+    "n": 200,
+    "split": 81,
+    "different": 81,
+    "auto": {
+      "hits": 16,
+      "guesses": 197,
+      "guessedHits": 16,
+      "narrowed": 7,
+      "unique": 0,
+      "classes": 207
+    },
+    "text": {
+      "hits": 17,
+      "guesses": 190,
+      "guessedHits": 12,
+      "narrowed": 16,
+      "unique": 3,
+      "classes": 311
+    },
+    "onlyAuto": 15,
+    "onlyText": 16,
+    "pairedExactP": 1
+  },
+  "lossless": {
+    "n": 40,
+    "split": 40,
+    "different": 40,
+    "auto": {
+      "hits": 2,
+      "guesses": 40,
+      "guessedHits": 2,
+      "narrowed": 0,
+      "unique": 0,
+      "classes": 40
+    },
+    "text": {
+      "hits": 6,
+      "guesses": 30,
+      "guessedHits": 1,
+      "narrowed": 10,
+      "unique": 3,
+      "classes": 145
+    },
+    "onlyAuto": 2,
+    "onlyText": 6,
+    "pairedExactP": 0.2890625
+  },
+  "jpeg0.85": {
+    "n": 40,
+    "split": 40,
+    "different": 40,
+    "auto": {
+      "hits": 3,
+      "guesses": 37,
+      "guessedHits": 3,
+      "narrowed": 3,
+      "unique": 0,
+      "classes": 43
+    },
+    "text": {
+      "hits": 2,
+      "guesses": 40,
+      "guessedHits": 2,
+      "narrowed": 3,
+      "unique": 0,
+      "classes": 43
+    },
+    "onlyAuto": 2,
+    "onlyText": 1,
+    "pairedExactP": 1
+  },
+  "jpeg0.55": {
+    "n": 40,
+    "split": 1,
+    "different": 1,
+    "auto": {
+      "hits": 6,
+      "guesses": 40,
+      "guessedHits": 6,
+      "narrowed": 1,
+      "unique": 0,
+      "classes": 41
+    },
+    "text": {
+      "hits": 1,
+      "guesses": 40,
+      "guessedHits": 1,
+      "narrowed": 0,
+      "unique": 0,
+      "classes": 40
+    },
+    "onlyAuto": 6,
+    "onlyText": 1,
+    "pairedExactP": 0.125
+  },
+  "jpeg0.35": {
+    "n": 40,
+    "split": 0,
+    "different": 0,
+    "auto": {
+      "hits": 3,
+      "guesses": 40,
+      "guessedHits": 3,
+      "narrowed": 3,
+      "unique": 0,
+      "classes": 43
+    },
+    "text": {
+      "hits": 4,
+      "guesses": 40,
+      "guessedHits": 4,
+      "narrowed": 3,
+      "unique": 0,
+      "classes": 43
+    },
+    "onlyAuto": 3,
+    "onlyText": 4,
+    "pairedExactP": 1
+  },
+  "variableLossless": {
+    "n": 10,
+    "split": 10,
+    "different": 10,
+    "auto": {
+      "hits": 0,
+      "guesses": 10,
+      "guessedHits": 0,
+      "narrowed": 0,
+      "unique": 0,
+      "classes": 10
+    },
+    "text": {
+      "hits": 5,
+      "guesses": 0,
+      "guessedHits": 0,
+      "narrowed": 10,
+      "unique": 3,
+      "classes": 115
+    },
+    "onlyAuto": 0,
+    "onlyText": 5,
+    "pairedExactP": 0.0625
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "classic": {
+    "all": {
+      "open": 60,
+      "restored": 60,
+      "abstained": 0,
+      "choice": 300,
+      "correct": 300,
+      "guessed": 0,
+      "guess_hits": 0,
+      "changed": 300
+    },
+    "fixed": {
+      "open": 10,
+      "restored": 10,
+      "abstained": 0,
+      "choice": 50,
+      "correct": 50,
+      "guessed": 0,
+      "guess_hits": 0,
+      "changed": 50
+    },
+    "regular": {
+      "open": 50,
+      "restored": 50,
+      "abstained": 0,
+      "choice": 250,
+      "correct": 250,
+      "guessed": 0,
+      "guess_hits": 0,
+      "changed": 250
+    },
+    "vertical": {
+      "open": 10,
+      "restored": 10,
+      "abstained": 0,
+      "choice": 50,
+      "correct": 50,
+      "guessed": 0,
+      "guess_hits": 0,
+      "changed": 50
+    },
+    "variable": {
+      "open": 10,
+      "restored": 10,
+      "abstained": 0,
+      "choice": 50,
+      "correct": 50,
+      "guessed": 0,
+      "guess_hits": 0,
+      "changed": 50
+    },
+    "large": {
+      "open": 10,
+      "restored": 10,
+      "abstained": 0,
+      "choice": 50,
+      "correct": 50,
+      "guessed": 0,
+      "guess_hits": 0,
+      "changed": 50
+    },
+    "jpeg70": {
+      "open": 10,
+      "restored": 10,
+      "abstained": 0,
+      "choice": 50,
+      "correct": 50,
+      "guessed": 0,
+      "guess_hits": 0,
+      "changed": 50
+    },
+    "horizontal": {
+      "open": 10,
+      "restored": 10,
+      "abstained": 0,
+      "choice": 50,
+      "correct": 50,
+      "guessed": 0,
+      "guess_hits": 0,
+      "changed": 50
+    }
+  },
+  "0.4.0": {
+    "all": {
+      "open": 60,
+      "restored": 0,
+      "abstained": 60,
+      "choice": 300,
+      "correct": 7,
+      "guessed": 300,
+      "guess_hits": 7,
+      "changed": 33
+    },
+    "fixed": {
+      "open": 10,
+      "restored": 0,
+      "abstained": 10,
+      "choice": 50,
+      "correct": 0,
+      "guessed": 50,
+      "guess_hits": 0,
+      "changed": 0
+    },
+    "regular": {
+      "open": 50,
+      "restored": 0,
+      "abstained": 50,
+      "choice": 250,
+      "correct": 6,
+      "guessed": 250,
+      "guess_hits": 6,
+      "changed": 33
+    },
+    "vertical": {
+      "open": 10,
+      "restored": 0,
+      "abstained": 10,
+      "choice": 50,
+      "correct": 1,
+      "guessed": 50,
+      "guess_hits": 1,
+      "changed": 0
+    },
+    "variable": {
+      "open": 10,
+      "restored": 0,
+      "abstained": 10,
+      "choice": 50,
+      "correct": 2,
+      "guessed": 50,
+      "guess_hits": 2,
+      "changed": 33
+    },
+    "large": {
+      "open": 10,
+      "restored": 0,
+      "abstained": 10,
+      "choice": 50,
+      "correct": 1,
+      "guessed": 50,
+      "guess_hits": 1,
+      "changed": 0
+    },
+    "jpeg70": {
+      "open": 10,
+      "restored": 0,
+      "abstained": 10,
+      "choice": 50,
+      "correct": 2,
+      "guessed": 50,
+      "guess_hits": 2,
+      "changed": 0
+    },
+    "horizontal": {
+      "open": 10,
+      "restored": 0,
+      "abstained": 10,
+      "choice": 50,
+      "correct": 1,
+      "guessed": 50,
+      "guess_hits": 1,
+      "changed": 0
+    }
+  }
+}

@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "001",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "002",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "003",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "004",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "005",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "006",
+    "pick": 1,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 10 项，等可能抽取"
+  },
+  {
+    "id": "007",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "008",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "009",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "010",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "011",
+    "pick": 10,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "012",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "013",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "014",
+    "pick": 10,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "015",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "016",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "017",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "018",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "019",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "020",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "021",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "022",
+    "pick": 1,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 2 项，等可能抽取"
+  },
+  {
+    "id": "023",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "024",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "025",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "026",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "027",
+    "pick": 11,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 11 项，等可能抽取"
+  },
+  {
+    "id": "028",
+    "pick": 15,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 6 项，等可能抽取"
+  },
+  {
+    "id": "029",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "030",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "031",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "032",
+    "pick": 15,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 3 项，等可能抽取"
+  },
+  {
+    "id": "033",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "034",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "035",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "036",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "037",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "038",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "039",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "040",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "041",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "042",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "043",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "044",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "045",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "046",
+    "pick": 15,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 6 项，等可能抽取"
+  },
+  {
+    "id": "047",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "048",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "049",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "050",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "051",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "052",
+    "pick": 6,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 9 项，等可能抽取"
+  },
+  {
+    "id": "053",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "054",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "055",
+    "pick": 16,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 6 项，等可能抽取"
+  },
+  {
+    "id": "056",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "057",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "058",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "059",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "060",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "061",
+    "pick": null,
+    "guess": false,
+    "method": "仅能辨认气泡宽度档位，无法还原字母"
+  },
+  {
+    "id": "062",
+    "pick": 14,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 6 项，等可能抽取"
+  },
+  {
+    "id": "063",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "064",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "065",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "066",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "067",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "068",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "069",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "070",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "071",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "072",
+    "pick": null,
+    "guess": false,
+    "method": "仅能辨认气泡宽度档位，无法还原字母"
+  },
+  {
+    "id": "073",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "074",
+    "pick": 4,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 6 项，等可能抽取"
+  },
+  {
+    "id": "075",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "076",
+    "pick": 1,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 8 项，等可能抽取"
+  },
+  {
+    "id": "077",
+    "pick": 3,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 6 项，等可能抽取"
+  },
+  {
+    "id": "078",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "079",
+    "pick": 9,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 8 项，等可能抽取"
+  },
+  {
+    "id": "080",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "081",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "082",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "083",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "084",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "085",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "086",
+    "pick": 2,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 3 项，等可能抽取"
+  },
+  {
+    "id": "087",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "088",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "089",
+    "pick": 15,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 9 项，等可能抽取"
+  },
+  {
+    "id": "090",
+    "pick": 10,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 7 项，等可能抽取"
+  },
+  {
+    "id": "091",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "092",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "093",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "094",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "095",
+    "pick": 7,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "096",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "097",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "098",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "099",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "100",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "101",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "102",
+    "pick": 6,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 4 项，等可能抽取"
+  },
+  {
+    "id": "103",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "104",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "105",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "106",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "107",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "108",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "109",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "110",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "111",
+    "pick": 10,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "112",
+    "pick": 14,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 8 项，等可能抽取"
+  },
+  {
+    "id": "113",
+    "pick": 5,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 6 项，等可能抽取"
+  },
+  {
+    "id": "114",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "115",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "116",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "117",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "118",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "119",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "120",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "121",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "122",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "123",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "124",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "125",
+    "pick": 10,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "126",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "127",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "128",
+    "pick": 10,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "129",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "130",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "131",
+    "pick": null,
+    "guess": false,
+    "method": "仅能辨认气泡宽度档位，无法还原字母"
+  },
+  {
+    "id": "132",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "133",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "134",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "135",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "136",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "137",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "138",
+    "pick": 3,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 3 项，等可能抽取"
+  },
+  {
+    "id": "139",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "140",
+    "pick": 7,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "141",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "142",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "143",
+    "pick": 16,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 11 项，等可能抽取"
+  },
+  {
+    "id": "144",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "145",
+    "pick": 10,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "146",
+    "pick": null,
+    "guess": false,
+    "method": "仅能辨认气泡宽度档位，无法还原字母"
+  },
+  {
+    "id": "147",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "148",
+    "pick": null,
+    "guess": false,
+    "method": "仅能辨认气泡宽度档位，无法还原字母"
+  },
+  {
+    "id": "149",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "150",
+    "pick": 6,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 9 项，等可能抽取"
+  },
+  {
+    "id": "151",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "152",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "153",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "154",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "155",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "156",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "157",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "158",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "159",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "160",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "161",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "162",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "163",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "164",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "165",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "166",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "167",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "168",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "169",
+    "pick": 2,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 6 项，等可能抽取"
+  },
+  {
+    "id": "170",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "171",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "172",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "173",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "174",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "175",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "176",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "177",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "178",
+    "pick": 10,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "179",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "180",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "181",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "182",
+    "pick": 9,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 4 项，等可能抽取"
+  },
+  {
+    "id": "183",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "184",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "185",
+    "pick": 10,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "186",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "187",
+    "pick": 7,
+    "guess": false,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 1 项"
+  },
+  {
+    "id": "188",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "189",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "190",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "191",
+    "pick": 7,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "192",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "193",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "194",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "195",
+    "pick": 3,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 7 项，等可能抽取"
+  },
+  {
+    "id": "196",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "197",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "198",
+    "pick": 7,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "199",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "200",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "201",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "202",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "203",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "204",
+    "pick": 15,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 6 项，等可能抽取"
+  },
+  {
+    "id": "205",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "206",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "207",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "208",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "209",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "210",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "211",
+    "pick": 11,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 8 项，等可能抽取"
+  },
+  {
+    "id": "212",
+    "pick": 7,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 7 项，等可能抽取"
+  },
+  {
+    "id": "213",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "214",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "215",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "216",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "217",
+    "pick": 10,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "218",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "219",
+    "pick": null,
+    "guess": false,
+    "method": "仅能辨认气泡宽度档位，无法还原字母"
+  },
+  {
+    "id": "220",
+    "pick": 12,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 5 项，等可能抽取"
+  },
+  {
+    "id": "221",
+    "pick": 2,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 7 项，等可能抽取"
+  },
+  {
+    "id": "222",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "223",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "224",
+    "pick": 1,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 2 项，等可能抽取"
+  },
+  {
+    "id": "225",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "226",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "227",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "228",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "229",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "230",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "231",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "232",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "233",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "234",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "235",
+    "pick": null,
+    "guess": false,
+    "method": "仅能辨认气泡宽度档位，无法还原字母"
+  },
+  {
+    "id": "236",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "237",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "238",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "239",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "240",
+    "pick": null,
+    "guess": false,
+    "method": "仅能辨认气泡宽度档位，无法还原字母"
+  },
+  {
+    "id": "241",
+    "pick": 15,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 8 项，等可能抽取"
+  },
+  {
+    "id": "242",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "243",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "244",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "245",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "246",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "247",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "248",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "249",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "250",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "251",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "252",
+    "pick": 1,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 8 项，等可能抽取"
+  },
+  {
+    "id": "253",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "254",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "255",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "256",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "257",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "258",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "259",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "260",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "261",
+    "pick": 15,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 7 项，等可能抽取"
+  },
+  {
+    "id": "262",
+    "pick": 2,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 7 项，等可能抽取"
+  },
+  {
+    "id": "263",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "264",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "265",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "266",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "267",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "268",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "269",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "270",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "271",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "272",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "273",
+    "pick": 9,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 6 项，等可能抽取"
+  },
+  {
+    "id": "274",
+    "pick": 10,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "275",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "276",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "277",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "278",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "279",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "280",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "281",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "282",
+    "pick": 4,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 3 项，等可能抽取"
+  },
+  {
+    "id": "283",
+    "pick": null,
+    "guess": false,
+    "method": "仅能辨认气泡宽度档位，无法还原字母"
+  },
+  {
+    "id": "284",
+    "pick": 16,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 3 项，等可能抽取"
+  },
+  {
+    "id": "285",
+    "pick": 13,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 4 项，等可能抽取"
+  },
+  {
+    "id": "286",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "287",
+    "pick": 10,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 2 项，等可能抽取"
+  },
+  {
+    "id": "288",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "289",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "290",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "291",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "292",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "293",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "294",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "295",
+    "pick": 9,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 5 项，等可能抽取"
+  },
+  {
+    "id": "296",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "297",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "298",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "299",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "300",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "301",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "302",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "303",
+    "pick": 11,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 7 项，等可能抽取"
+  },
+  {
+    "id": "304",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "305",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "306",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "307",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "308",
+    "pick": 10,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 3 项，等可能抽取"
+  },
+  {
+    "id": "309",
+    "pick": 1,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 8 项，等可能抽取"
+  },
+  {
+    "id": "310",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "311",
+    "pick": 10,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "312",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "313",
+    "pick": 16,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "314",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "315",
+    "pick": 1,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 7 项，等可能抽取"
+  },
+  {
+    "id": "316",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "317",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "318",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "319",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "320",
+    "pick": 7,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "321",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "322",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "323",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "324",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "325",
+    "pick": 5,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "326",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "327",
+    "pick": 9,
+    "guess": true,
+    "method": "气泡边缘 x=176，Arial 字宽筛选后余 5 项，等可能抽取"
+  },
+  {
+    "id": "328",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "329",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "330",
+    "pick": 1,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "331",
+    "pick": 11,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "332",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "333",
+    "pick": 15,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 6 项，等可能抽取"
+  },
+  {
+    "id": "334",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "335",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "336",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "337",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "338",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "339",
+    "pick": null,
+    "guess": false,
+    "method": "仅能辨认气泡宽度档位，无法还原字母"
+  },
+  {
+    "id": "340",
+    "pick": 5,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 8 项，等可能抽取"
+  },
+  {
+    "id": "341",
+    "pick": 4,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "342",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "343",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "344",
+    "pick": 8,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "345",
+    "pick": 7,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "346",
+    "pick": null,
+    "guess": false,
+    "method": "色阶和空间分布未显示可辨认字形"
+  },
+  {
+    "id": "347",
+    "pick": 9,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "348",
+    "pick": 13,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "349",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "350",
+    "pick": 15,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "351",
+    "pick": 3,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "352",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "353",
+    "pick": 6,
+    "guess": true,
+    "method": "气泡边缘 x=144，Arial 字宽筛选后余 3 项，等可能抽取"
+  },
+  {
+    "id": "354",
+    "pick": 2,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "355",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "356",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "357",
+    "pick": 14,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "358",
+    "pick": 6,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "359",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  },
+  {
+    "id": "360",
+    "pick": 12,
+    "guess": true,
+    "method": "字形重绘与色块残差无可靠对应，独立随机"
+  }
+]
