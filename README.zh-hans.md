@@ -11,13 +11,15 @@
 </p>
 
 <p align="center"><a href="README.md">English</a> · <b>简体中文</b></p>
-<p align="center"><a href="#快速上手">快速上手</a> · <a href="packages/javascript/README.zh-hans.md">JavaScript</a> · <a href="packages/python/README.zh-hans.md">Python</a> · <a href="compare/README.zh-hans.md">盲测报告</a> · <a href="llms.zh-hans.txt">Agent 文档</a> · <a href="#许可协议">许可协议</a></p>
+<p align="center"><a href="https://omosaic.yangpan.com/">在线体验</a> · <a href="#快速上手">快速上手</a> · <a href="packages/javascript/README.zh-hans.md">JavaScript</a> · <a href="packages/python/README.zh-hans.md">Python</a> · <a href="compare/README.zh-hans.md">盲测报告</a> · <a href="llms.zh-hans.txt">Agent 文档</a> · <a href="#许可协议">许可协议</a></p>
 
 传统马赛克按格子取平均色，笔画密集的地方往往更深。OMosaic 为每个选区独立生成图案，还可以识别渐变和聊天气泡之间的底色边界。
 
 ![同一段聊天，左侧为传统马赛克，右侧为 OMosaic](docs/assets/editor-zh-hans.png)
 
 ## 快速上手
+
+打开[在线演示](https://omosaic.yangpan.com/)即可试用。图片在浏览器内处理，Agent 盲测使用图片附件。本机版还支持临时链接。
 
 在项目目录用 Python 3.9 或更高版本运行以下命令，无需安装依赖。
 
@@ -40,7 +42,7 @@ OMosaic 是面向聊天记录、表单、票据等静态截图的文字打码库
 | 自动取色（库默认） | `palette='auto'` | v5 整框取色。每个选区只生成一套色板，可能透露整体色差。 |
 | 固定配色 | `palette={base, ink}` | 使用与原文无关的预设颜色，整框覆盖。选区位置、尺寸和上下文仍可见。 |
 
-[登机牌渐变示例](http://127.0.0.1:8731/index.html#ticket-scene)中，「换个原文」会切换航线、城市、姓名和编号。0.4.0 先检查选区外沿的上下、左右两对边。识别到渐变时，仅用选区最外一圈的颜色估计背景，方块明暗由种子和相对高度控制。请留出干净的边缘，尤其是 JPEG 图片。
+[登机牌渐变示例](https://omosaic.yangpan.com/#ticket-scene)中，「换个原文」会切换航线、城市、姓名和编号。0.4.0 先检查选区外沿的上下、左右两对边。识别到渐变时，仅用选区最外一圈的颜色估计背景，方块明暗由种子和相对高度控制。请留出干净的边缘，尤其是 JPEG 图片。
 
 未检测到渐变时，算法寻找平坦色块的横向和纵向分界。分界两侧各需至少 10 像素深的平坦色块，连续长度至少为 16 像素且不短于当前跨度的 1/8。内部分界的横坐标按 32 像素对齐，纵坐标按 8 像素对齐。相邻合成色在交界的方块内按面积混合。较窄的背景可能被合并。无法分区、单轴超过 32 段或总计超过 64 块时按整个选区取色。
 
@@ -139,9 +141,9 @@ const result = mosaic(image, {
 
 ## 批量盲测
 
-首页的[算法对比](http://127.0.0.1:8731/#summary)展示 Sealpixel 与 OMosaic 的跨气泡处理效果。[完整图库](http://127.0.0.1:8731/#gallery)和[逐题查看](http://127.0.0.1:8731/#inspect)按需加载，请通过本地 HTTP 服务使用。可直接分享[跨气泡示例](http://127.0.0.1:8731/#gallery-span)或[第 083 题](http://127.0.0.1:8731/#case-083)。
+首页的[算法对比](https://omosaic.yangpan.com/#summary)展示 Sealpixel 与 OMosaic 的跨气泡处理效果。[完整图库](https://omosaic.yangpan.com/#gallery)和[逐题查看](https://omosaic.yangpan.com/#inspect)按需加载。可直接分享[跨气泡示例](https://omosaic.yangpan.com/#gallery-span)或[第 083 题](https://omosaic.yangpan.com/#case-083)。
 
-[首页盲测结果](http://127.0.0.1:8731/#benchmark)来自[五组独立 Agent 实验](./compare/README.zh-hans.md)。默认统计全部 360 题。OMosaic 在 300 道十六选一中命中 26 道，其中 24 道标记为猜测，60 道无候选题全部弃答。CSV 包含全体、常规字号和六个场景的分组成绩。各组有重叠，不能直接相加。
+[首页盲测结果](https://omosaic.yangpan.com/#benchmark)来自[五组独立 Agent 实验](./compare/README.zh-hans.md)。默认统计全部 360 题。OMosaic 在 300 道十六选一中命中 26 道，其中 24 道标记为猜测，60 道无候选题全部弃答。CSV 包含全体、常规字号和六个场景的分组成绩。各组有重叠，不能直接相加。
 
 [传统马赛克与 OMosaic 0.4.0 独立 Agent 盲测](./research/classic-04.zh-hans.md)使用相同的 360 张模拟截图。含超大字时，传统组在 60 道无候选题中全部还原，合成组全部弃答。十六选一分别命中 300/300 和 7/300，合成组的 7 次命中均标为猜测。这组历史测试的题目和候选参考信息与首页五组实验不同，成绩不能直接比较。另见[汇总评分](./research/classic-04/scores.json)和[两组答卷与复验数据](./research/classic-04/)。
 

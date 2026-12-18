@@ -11,13 +11,15 @@
 </p>
 
 <p align="center"><b>English</b> · <a href="README.zh-hans.md">简体中文</a></p>
-<p align="center"><a href="#quick-start">Quick start</a> · <a href="packages/javascript/README.md">JavaScript</a> · <a href="packages/python/README.md">Python</a> · <a href="compare/README.md">Blind tests</a> · <a href="llms.txt">Agent guide</a> · <a href="#license">License</a></p>
+<p align="center"><a href="https://omosaic.yangpan.com/">Live demo</a> · <a href="#quick-start">Quick start</a> · <a href="packages/javascript/README.md">JavaScript</a> · <a href="packages/python/README.md">Python</a> · <a href="compare/README.md">Blind tests</a> · <a href="llms.txt">Agent guide</a> · <a href="#license">License</a></p>
 
 Classic pixelation averages the pixels in each tile. The darker tiles often land exactly where a letter had more ink. OMosaic generates a fresh pattern for each selected region. Its adaptive palette can follow the background across a gradient or the boundary between two chat bubbles.
 
 ![The same chat masked with classic pixelation on the left and OMosaic on the right](docs/assets/editor-en.png)
 
 ## Quick start
+
+Try [the live demo](https://omosaic.yangpan.com/) in your browser. Images are processed locally and blind tests use attachments. The local server also supports temporary links.
 
 From the project root, start the local demo with Python 3.9 or newer. No build step or Python packages are needed for the website.
 

@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-hans.md) · [Scores by scene](study/results/scores.json) · [Answer sheets](study/results/)
 
-With the [local demo](../README.md#quick-start) running, see the [gallery](http://127.0.0.1:8731/#gallery-span), [results](http://127.0.0.1:8731/#benchmark) and [individual questions](http://127.0.0.1:8731/#inspect).
+Explore the [gallery](https://omosaic.yangpan.com/#gallery-span), [results](https://omosaic.yangpan.com/#benchmark) and [individual questions](https://omosaic.yangpan.com/#inspect).
 
 ## Results
 
@@ -37,7 +37,7 @@ Excluding oversized type gives 250, 91, 12, 245 and 23 correct choices out of 25
 - **Screenwide** varied colors in coarse horizontal zones. Dark and green tiles can spread vertically across bubbles. The agent compared darkness and color distributions. Its 47/50 JPEG result and 8/50 lossless horizontal result used different candidates and targets, so the gap cannot be attributed solely to compression.
 - **Sealpixel** was pale on white and blended the gap between chat bubbles into a single field. Exterior pixels were fixed within a scene. All candidate images matched and every hit was a guess.
 - **Omasnap** randomized high-contrast tiles. Palette colors alone uniquely identified 290 answers correctly. On the oversized three-digit free responses the agent used reference palettes from other questions to model 1,000 strings. Four of ten guesses were correct.
-- **OMosaic** preserved the green and white bubbles and gray gap. For 33 variable-width questions the candidates split into two patterns. Width identified a single candidate on [083](http://127.0.0.1:8731/#case-083) and [316](http://127.0.0.1:8731/#case-316). Both were correct. The agent labeled its other 298 responses guesses.
+- **OMosaic** preserved the green and white bubbles and gray gap. For 33 variable-width questions the candidates split into two patterns. Width identified a single candidate on [083](https://omosaic.yangpan.com/#case-083) and [316](https://omosaic.yangpan.com/#case-316). Both were correct. The agent labeled its other 298 responses guesses.
 
 If an observer identifies the width group perfectly, the true option is uniform and the observer guesses uniformly within that group, expected accuracy is the number of groups divided by 16. Across this set that gives (267 + 33 × 2) / (300 × 16) ≈ 6.94%. The observed 8.67% includes sampling variation.
 
