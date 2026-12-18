@@ -1,0 +1,23 @@
+# Local environments and generated artifacts
+.DS_Store
+.env
+.env.*
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.pytest_cache/
+coverage/
+*.tgz
+*.log
+test-results/
+playwright-report/
+
+# Native rebuilds and private trial packs belong outside the checkout.
+*.so
+*.dylib
+*.npy
+packs.json
+pack-*/

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omosaic"
+version = "0.4.0"
+license = "MIT"
+license-files = ["LICENSE"]
+description = "Screenshot text redaction with synthetic and classic pixelation for Pillow and NumPy"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["Pillow>=9.1", "numpy>=1.23"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
