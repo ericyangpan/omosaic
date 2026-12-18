@@ -322,7 +322,7 @@
   <p data-zh="「换个原文」默认同时更换示例文字和合成图案。开启「锁定图案」后，换原文时保留图案种子，自动取色仍可能变化。「换个图案」随时可以单独更换图案。两种操作都支持撤销和重做。">New text changes both the sample text and the pattern. Lock pattern keeps the seed, though sampled colors may still change. Shuffle changes just the pattern. You can undo and redo either action.</p>
   <p data-zh="分区可能透露排版和颜色。框选时需覆盖完整文字，避免沿笔画逐字打码。人脸、照片、二维码等图像隐私不在保护范围内。">Backgrounds can reveal layout and color clues. Cover complete fields. Avoid tracing individual strokes. OMosaic does not address image privacy for faces, photos or QR codes.</p>
   <h3 data-zh="独立验证">Independent tests</h3><p data-zh="分别生成两份提示词，发给两个全新的 Agent 会话，别提供原图或编辑页。用原图核对答案，区分准确命中、部分命中和猜测。示例的被遮内容每次载入都会随机生成。">Send the two prompts to separate fresh agent sessions. Keep the source image and editor private. Compare each answer with the original and distinguish full matches, partial matches and guesses. Each new sample uses randomized text.</p>
-  <p data-zh="本机链接会把所选打码 PNG 临时存入本机服务内存，持有链接且能访问该服务的程序可读取图片。把链接交给联网 Agent 可能使图片离开设备。">A local link stores the selected masked PNG in server memory. Any program with the link and access to this server can read it. An online agent may send the image off your device.</p>
+  <p id="localLinkHelp" data-zh="本机链接会把所选打码 PNG 临时存入本机服务内存，持有链接且能访问该服务的程序可读取图片。把链接交给联网 Agent 可能使图片离开设备。">A local link stores the selected masked PNG in server memory. Any program with the link and access to this server can read it. An online agent may send the image off your device.</p>
 </dialog>
 <dialog id="rect" aria-labelledby="rectTitle">
   <div class="bar"><h2 id="rectTitle" data-zh="添加选区">Add region</h2><button class="icon close" aria-label="Close" data-zh-aria-label="关闭"><i data-i="close"></i></button></div>

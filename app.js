@@ -523,6 +523,8 @@ $('#coords').onsubmit=e=>{
 };
 
 const local = location.protocol==='http:' && ['127.0.0.1','localhost'].includes(location.hostname);
+$('#linkTab').parentElement.hidden=!local;
+$('#localLinkHelp').hidden=!local;
 const method=i=>i?t('Synthetic','合成'):t('Classic','传统');
 function png(index){
   render();

@@ -1,0 +1,23 @@
+/*
+  Content-Security-Policy: default-src 'self'; img-src 'self' blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff
+  Cross-Origin-Resource-Policy: same-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=86400
+
+/compare/web/cases/*
+  Cache-Control: public, max-age=86400
+
+/compare/web/proof/*
+  Cache-Control: public, max-age=86400
+
+/compare/web/demos/*
+  Cache-Control: public, max-age=86400
+
+/packages/javascript/omosaic.d.ts
+  Content-Type: text/plain; charset=utf-8
+
+/packages/python/dist/*
+  Content-Type: application/octet-stream
+  Content-Disposition: attachment

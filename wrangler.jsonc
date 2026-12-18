@@ -1,0 +1,17 @@
+{
+  "name": "omosaic",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "omosaic.yangpan.com", "custom_domain": true }
+  ],
+  "build": { "command": "python3 -B build_site.py" },
+  "assets": {
+    "directory": "./build/site",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "none"
+  }
+}
