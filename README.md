@@ -119,7 +119,7 @@ The release check verifies the standalone license notices and compares the publi
 
 Browser tests default to `http://127.0.0.1:8731/`. Set `OMOSAIC_URL` to a different local server URL including its trailing slash if needed.
 
-The [test vectors](tests/v5-vectors.json) include decoded input and output digests. With Chrome, Playwright and the local server running, run `node tests/landing.cjs`, `node tests/mobile.cjs`, `node tests/language.cjs` and `node tests/recovery.cjs`. Further tests cover [fixed palettes](tests/fixed-palette.cjs), [source colors](tests/original-colors.cjs) and [pattern history](tests/reroll.cjs). See the [study verification instructions](compare/README.md#verification) for the archived images.
+The [test vectors](tests/v5-vectors.json) include decoded input and output digests. With Chrome, Playwright and the local server running, run `node tests/landing.cjs`, `node tests/mobile.cjs`, `node tests/language.cjs` and `node tests/recovery.cjs`. Run `node tests/responsive.cjs` to check touch targets, rotation, gallery zoom and the question picker in both languages. Set `WEBKIT_PATH` to the Playwright WebKit executable to run this test in WebKit. Further tests cover [fixed palettes](tests/fixed-palette.cjs), [source colors](tests/original-colors.cjs) and [pattern history](tests/reroll.cjs). See the [study verification instructions](compare/README.md#verification) for the archived images.
 
 ## License
 

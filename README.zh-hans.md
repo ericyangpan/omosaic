@@ -137,7 +137,7 @@ const result = mosaic(image, {
 
 本机服务运行时可用 `node tests/reroll.cjs` 检查调色板缓存与失效、图案锁定、旧题和答案、上传图片隔离及刷新行为。
 
-运行 `node tests/language.cjs` 检查双语切换，用 `node tests/recovery.cjs` 检查加载失败后的重试。运行 `node tests/mobile.cjs` 验证触控、竖屏编辑、手机图库默认聚焦、原题翻页和开发文档的按需加载。浏览器测试默认使用 `http://127.0.0.1:8731/`，也可用 `OMOSAIC_URL` 指定以斜杠结尾的本地服务地址。
+运行 `node tests/language.cjs` 检查双语切换，用 `node tests/recovery.cjs` 检查加载失败后的重试。运行 `node tests/mobile.cjs` 验证触控、竖屏编辑、手机图库默认聚焦、原题翻页和开发文档的按需加载。运行 `node tests/responsive.cjs` 检查中英文界面的触控区域、屏幕旋转、图库缩放和题目选择。将 `WEBKIT_PATH` 设为 Playwright 的 WebKit 可执行文件路径，可在 WebKit 中运行此测试。浏览器测试默认使用 `http://127.0.0.1:8731/`，也可用 `OMOSAIC_URL` 指定以斜杠结尾的本地服务地址。
 
 ## 批量盲测
 
