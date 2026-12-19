@@ -34,6 +34,7 @@ const { chromium }=require('playwright'),assert=require('node:assert/strict');
     assert(!requested.some(url=>/cases\/|results\.json/.test(url)));
     await page.click('nav [href="#inspect"]');await page.waitForSelector('#trial canvas');
     await page.click('#galleryShuffle');
+    await page.waitForSelector('#examples canvas');
     assert.equal(await editor(),initial);
     await page.locator('#inspect').scrollIntoViewIfNeeded();
     assert.equal(await page.locator('#trial canvas').count(),6);
@@ -65,7 +66,10 @@ const { chromium }=require('playwright'),assert=require('node:assert/strict');
       }),'Intro and example should align at '+size+'px');
       assert.equal(await page.locator('.grid canvas').count(),12);
     }
+    // Switching between cropped and full views must reuse the loaded gallery.
+    const requestsBeforeResize=requested.length;
     for(const v of [1360,1236,988,768,320,390])await check(v);
+    assert(!requested.slice(requestsBeforeResize).some(url=>url.includes('/demos/')));
     const proofImages=()=>page.locator('.proof img').evaluateAll(images=>images.map(img=>img.src));
     const before=await proofImages();
     await page.click('#changeText');
@@ -85,7 +89,7 @@ const { chromium }=require('playwright'),assert=require('node:assert/strict');
     assert.equal(await page.locator('.openScore em').nth(3).innerText(),'4/60 · 弃答 50 题');
     assert.equal(await page.locator('#summary .intro a[href="#case-083"]').count(),1);
     assert.equal(await page.locator('#exampleScore a').count(),2);
-    await page.goto(base+'index.html#case-083');
+    await page.goto(base+'#case-083');
     const shown=id=>page.waitForSelector('#trial[data-question="'+id+'"]');
     await shown('083');
     await page.click('#next');await shown('084');

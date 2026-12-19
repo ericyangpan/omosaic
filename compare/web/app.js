@@ -145,12 +145,19 @@ function reflectFocus(){
   $('focus').setAttribute('aria-pressed',String(focused));
   $('focus').querySelector('b').textContent=focused?t('Full image','查看全图'):t('Focus','聚焦选区');
 }
+let galleryImages;
+function drawGallery(){
+  if(galleryImages)grid('examples',galleryImages[0],galleryImages[1],crops[mode]);
+  else if(!galleryStarted)grid('examples',null);
+}
 async function demo(){
   mark($('scenes'),mode);
   $('observation').textContent=observations[mode];
+  galleryImages=null;
   const images=await loadGrid('examples',['demos/'+mode+'-full.png','demos/'+mode+'-'+$('step').value+'-'+pattern+'.png'],demo);
   if(!images)return;
-  grid('examples',images[0],images[1],crops[mode]);
+  galleryImages=images;
+  drawGallery();
 }
 let scale=1,focusX=.5,focusY=.5;
 const view=$('view');
@@ -522,14 +529,13 @@ function init(){
     if(focusChosen)return;
     focused=narrow.matches;
     reflectFocus();
-    if(galleryStarted)demo();
-    else grid('examples',null);
+    drawGallery();
   });
   $('focus').onclick=()=>{
     focusChosen=true;
     focused=!focused;
     reflectFocus();
-    demo();
+    drawGallery();
   };
   $('step').onchange=demo;
   $('galleryShuffle').onclick=()=>{pattern=(pattern+1)%3;demo()};
