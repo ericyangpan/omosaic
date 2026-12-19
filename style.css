@@ -247,8 +247,12 @@ footer .brand img{width:24px}
 #regionList .bar,#linkList .bar{margin-top:15px}
 #regionList span,#linkList span{margin-right:auto;font-variant-numeric:tabular-nums}
 #regionList button,#linkList button{min-height:34px;padding-inline:10px}
-@media(min-width:1700px){
-  #landscape{width:calc(50% + 135px)}
+#landscape .wideEdges{display:none}
+@media(min-width:1280px){
+  .hero .wrap{min-height:min(20.8vw,300px);padding-block:26px}
+  .hero h1{font-size:min(3.55vw,52px)}
+  #landscape{left:calc(50% - 104px);width:784px}
+  #landscape .wideEdges{display:block}
 }
 @media(max-width:1030px){
   .wrap{width:94%}nav{gap:20px}

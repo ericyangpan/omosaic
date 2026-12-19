@@ -88,4 +88,21 @@
     path.setAttribute('d',d);
     svg.append(path);
   }
+  // Keep stray tiles clear of the copy and dissolve the far shore on wide displays.
+  const edge=document.createElementNS(svg.namespaceURI,'path');
+  let cutouts='M0 0H24V40H32V56H0Z';
+  for(let y=0;y<h;y+=4){
+    const end=206+y*.15+5*Math.sin(y*.14);
+    for(let x=188;x<w;x+=4){
+      if(rnd()<.5+(x-end)/24){
+        cutouts+='M'+x+' '+y+'h4v4h-4z';
+        // Reverse the winding to leave a smaller square inside the cutout.
+        if(x>end+8&&x<236&&rnd()<.24)cutouts+='M'+x+' '+y+'v3h3v-3z';
+      }
+    }
+  }
+  edge.setAttribute('class','wideEdges');
+  edge.setAttribute('fill','#fff');
+  edge.setAttribute('d',cutouts);
+  svg.append(edge);
 })();
