@@ -11,17 +11,39 @@ async function checkLayout(browser,locale){
     await page.setViewportSize({width,height});
     await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))));
   };
-  await page.goto(base);
+  await page.goto(base+'#digits');
+  const repo='https://github.com/ericyangpan/omosaic';
+  assert.equal(await page.getAttribute('header .repo','href'),repo);
+  assert.equal(await page.getAttribute('#docs a[target="_blank"]','href'),repo);
+  assert.deepEqual(await page.locator('.repoLinks a').evaluateAll(links=>links.map(a=>a.href)),
+    [repo,repo+'/blob/main/LICENSE',repo+'/issues']);
+  for(const width of [320,390,760,761,1050,1051,1440]){
+    await resize(width,844);
+    assert(await page.isVisible('header .repo'));
+    assert.equal(await page.isVisible('header .get'),width>1050);
+    assert(await page.locator('header .bar').evaluate(e=>e.scrollWidth<=e.clientWidth+1));
+  }
+  await resize(390,844);
+  const activeSample=()=>page.getAttribute('[data-sample][aria-pressed=true]','data-sample');
+  assert.equal(await activeSample(),'digits');
+  await page.tap('[data-sample=ticket]');
+  assert.equal(new URL(page.url()).hash,'#ticket');
+  await page.reload();
+  assert.equal(await activeSample(),'ticket');
+  await page.goto(base+'#chat');
+  await page.waitForSelector('[data-sample=chat][aria-pressed=true]');
   await page.tap('#openEditor');
-  for(const [w,h] of [[320,568],[375,667],[480,320],[521,320],[560,320],[561,320],[568,320],[640,360],[641,360],[667,375],[711,375],[844,390]]){
+  for(const [w,h] of [[320,568],[375,667],[460,320],[480,320],[521,320],[560,320],[561,320],[568,230],[568,320],[640,360],[641,360],[667,260],[667,375],[711,375],[844,280],[844,390]]){
     await resize(w,h);
     const problems=await page.evaluate(()=>{
       const issues=[];
       for(const e of document.querySelectorAll('#mobileEditor .tools,#mobileEditor .tools>.row,#mobileEditor .mobileView,#mobileEditor .summary')){
         if(e.scrollWidth>e.clientWidth+1)issues.push(e.className+' overflow');
       }
-      for(const el of document.querySelectorAll('#mobileEditor .tools button,#editDone,#bigger')){
+      if(document.querySelector('#mobileEditor .area').clientHeight<120)issues.push('canvas too short');
+      for(const el of document.querySelectorAll('#mobileEditor :is(.tools,.caption,.mobileView,.zoom) button,#editDone')){
         const r=el.getBoundingClientRect();
+        if(!r.width||getComputedStyle(el).visibility==='hidden')continue;
         if(r.left<0||r.right>innerWidth||r.bottom>innerHeight||r.height<44||r.width<44)issues.push(el.id+' bounds');
         if(!el.disabled&&!el.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)))issues.push(el.id+' blocked');
       }
@@ -50,6 +72,13 @@ async function checkLayout(browser,locale){
   await page.tap('#editDone');
 
   await resize(390,844);
+  await page.setInputFiles('#file',require('node:path').join(__dirname,'../compare/web/demos/chat-full.png'));
+  await page.tap('#editDone');
+  assert.equal(new URL(page.url()).hash,'#playground');
+  await page.goto(base+'#ticket');
+  await page.waitForURL(base+'#playground');
+  assert.equal(await page.locator('[data-sample][aria-pressed=true]').count(),0);
+  assert.match(await page.innerText('#count'),/^0/);
   await page.locator('#gallery').evaluate(e=>e.scrollIntoView());
   await page.tap('#examples .card:first-child:not(:disabled)');
   const view=page.locator('#view');
@@ -81,6 +110,21 @@ async function checkLayout(browser,locale){
     });
     assert(fits,locale+' picker at '+w);
     assert.equal(await page.inputValue('#pick'),'083');
+  }
+  await page.waitForSelector('#trial[data-question="083"] canvas');
+  const trial=page.locator('#trial');
+  await trial.evaluate(el=>el.scrollIntoView({block:'center'}));
+  const initialY=(await trial.boundingBox()).y;
+  for(let i=0;i<2;i++){
+    // Tap the visible sticky control without scrolling it into view first.
+    const language=await page.getAttribute('html','lang');
+    const r=await page.locator('#language').boundingBox();
+    await page.touchscreen.tap(r.x+r.width/2,r.y+r.height/2);
+    await resize(411,740);
+    assert.notEqual(await page.getAttribute('html','lang'),language);
+    assert.equal(await trial.getAttribute('data-question'),'083');
+    assert(Math.abs((await trial.boundingBox()).y-initialY)<3,'question moved after language change');
+    assert.equal(await page.getAttribute('nav [aria-current]','href'),'#inspect');
   }
   assert.deepEqual(errors,[]);
   await page.close();
