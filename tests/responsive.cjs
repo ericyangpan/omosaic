@@ -1,10 +1,10 @@
 // Exercise real touch targets and view state across phone and tablet breakpoints.
 const {chromium,webkit}=require('playwright');
 const assert=require('node:assert/strict');
+const networkDiagnostics=require('./network.cjs');
 const base=process.env.OMOSAIC_URL||'http://127.0.0.1:8731/';
 
-async function checkLayout(browser,locale){
-  const page=await browser.newPage({locale,viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+async function checkLayout(page,locale){
   const errors=[];
   page.on('pageerror',e=>errors.push(e.message));
   const resize=async(width,height)=>{
@@ -127,13 +127,18 @@ async function checkLayout(browser,locale){
     assert.equal(await page.getAttribute('nav [aria-current]','href'),'#inspect');
   }
   assert.deepEqual(errors,[]);
-  await page.close();
 }
 
 (async()=>{
   const browser=process.env.WEBKIT_PATH?await webkit.launch({executablePath:process.env.WEBKIT_PATH}):await chromium.launch({channel:'chrome'});
   try{
-    for(const locale of ['en-US','zh-CN'])await checkLayout(browser,locale);
+    for(const locale of ['en-US','zh-CN']){
+      const page=await browser.newPage({locale,viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+      const diagnose=networkDiagnostics(page);
+      try{await checkLayout(page,locale)}
+      catch(error){await diagnose(error);throw error}
+      finally{await page.close()}
+    }
     console.log('Touch targets, rotation, gallery focus and question picker passed.');
   }finally{await browser.close()}
 })();

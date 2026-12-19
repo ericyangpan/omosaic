@@ -1,8 +1,11 @@
 const { chromium }=require('playwright'),assert=require('node:assert/strict');
+const networkDiagnostics=require('../../tests/network.cjs');
 (async()=>{
   const browser=await chromium.launch({channel:'chrome',headless:true});
+  let diagnose;
   try{
     const page=await browser.newPage({locale:'zh-CN',viewport:{width:1360,height:960}});
+    diagnose=networkDiagnostics(page);
     const errors=[];
     page.on('pageerror',e=>errors.push(e.message));
     page.on('response',r=>{if(!r.ok()&&r.status()!==304)errors.push(r.url())});
@@ -138,12 +141,12 @@ const { chromium }=require('playwright'),assert=require('node:assert/strict');
     assert.equal(await page.innerText('#evidence'),'');
     await page.click('#trial .loading button');await shown('084');
     const pending=page.waitForRequest('**/cases/085.png');
+    const aborted=page.waitForEvent('requestfailed',{predicate:r=>r.url().endsWith('/085.png')});
     let release;
     const hold=new Promise(resolve=>{release=resolve});
     await page.route('**/cases/085.png',async route=>{await hold;await route.abort()},{times:1});
     await page.click('#next');await pending;
     await page.click('#prev');await shown('084');
-    const aborted=page.waitForEvent('requestfailed',{predicate:r=>r.url().endsWith('/085.png')});
     release();await aborted;
     assert.equal(await page.getAttribute('#trial','data-question'),'084');
     await page.click('#prev');await shown('083');
@@ -250,5 +253,8 @@ const { chromium }=require('playwright'),assert=require('node:assert/strict');
     }
     console.log('Errors',errors);assert.deepEqual(errors,[]);
     console.log('Five scenes, sizes, variants, filters, dialogs, paging and responsive layout passed.');
-  } finally {await browser.close()}
+  }catch(error){
+    await diagnose?.(error);
+    throw error;
+  }finally{await browser.close()}
 })();
