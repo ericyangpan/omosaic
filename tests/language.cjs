@@ -16,6 +16,19 @@ const base=process.env.OMOSAIC_URL||'http://127.0.0.1:8731/';
       await p.goto(base);
       assert.equal(await p.getAttribute('html','lang'),lang,locale);
       assert.equal(await p.innerText('#sample button:first-child'),lang==='en'?'Chat':'聊天记录');
+      if(locale==='zh-CN'||locale==='en-US'){
+        // The copy can wrap differently, but the landscape must keep square pixels.
+        for(const width of [320,375,560,561,760,761,820,1030,1031,1100,1279,1280,1440,1896,2560,390]){
+          await p.setViewportSize({width,height:844});
+          const {sx,sy,ratio}=await p.locator('#landscape').evaluate(svg=>{
+            const {a,b,c,d}=svg.getScreenCTM();
+            const box=svg.getBoundingClientRect(),view=svg.viewBox.baseVal;
+            return {sx:Math.hypot(a,b),sy:Math.hypot(c,d),ratio:box.width*view.height/(box.height*view.width)};
+          });
+          assert(sx>0&&Math.abs(sx-sy)<0.001&&Math.abs(1-ratio)<0.001,
+            `${locale} at ${width}px: landscape scales ${sx} × ${sy}, viewport ratio drift ${ratio-1}`);
+        }
+      }
       if(locale==='fr-FR'){
         await p.evaluate(()=>{
           Object.defineProperty(navigator,'languages',{value:['zh-CN','en-US']});
