@@ -354,21 +354,49 @@ async function question(sync=false){
   $('options').innerHTML=(q.options||[]).map(v=>'<code class="'+(v===q.answer?'right':'')+'">'+v+'</code>').join('');
   $('evidence').textContent=q.options?t('Distinct patterns for the 16 candidates. Fewer patterns make the options harder to distinguish. One pattern counts toward the last column above. ','本题换成 16 个候选后，出现了多少种不同图案？越少越难区分，只有 1 种就计入上表最后一列。　')+q.picks.map((p,i)=>algos[i+1][1]+' '+p[2]+t('',' 种')).join('　·　'):t('The agent may write the full text without choices or skip the question.','无候选题由 Agent 直接写出完整原文，也可以弃答。');
 }
-// Keep the current question and its two neighbours. Failed preloads are retryable.
-const recent=new Map();
-let prefetchTimer;
+// Keep decoded images separate from requests that can still be cancelled.
+const recent=new Map(),pendingCases=new Map();
+let prefetchTimer,lastSelection=-Infinity;
+async function fetchCase(path,signal,low,delay){
+  // Let a burst of selections settle without delaying an isolated click.
+  if(delay)await new Promise(resolve=>setTimeout(resolve,60));
+  if(signal.aborted)throw signal.reason;
+  const response=await fetch(base+path,{signal,priority:low?'low':'high'});
+  if(!response.ok)throw Error('HTTP '+response.status+' '+path);
+  const url=URL.createObjectURL(await response.blob());
+  try{
+    const img=new Image();
+    img.src=url;
+    await img.decode();
+    if(signal.aborted)throw signal.reason;
+    recent.set(path,img);
+    if(recent.size>3)recent.delete(recent.keys().next().value);
+    return img;
+  }finally{URL.revokeObjectURL(url)}
+}
 function caseImage(path,low=false){
-  const existing=recent.get(path);
-  if(existing){
-    recent.delete(path);recent.set(path,existing);
-    return existing;
+  const now=performance.now(),rapid=now-lastSelection<100;
+  if(!low){
+    lastSelection=now;
+    for(const [key,entry] of pendingCases){
+      if(key===path)continue;
+      pendingCases.delete(key);
+      entry.controller.abort();
+    }
   }
-  const request=image(path,low).catch(error=>{
-    if(recent.get(path)===request)recent.delete(path);
-    throw error;
+  const cached=recent.get(path);
+  if(cached){
+    recent.delete(path);
+    recent.set(path,cached);
+    return Promise.resolve(cached);
+  }
+  const existing=pendingCases.get(path);
+  if(existing)return existing.request;
+  const controller=new AbortController();
+  const request=fetchCase(path,controller.signal,low,!low&&rapid).finally(()=>{
+    if(pendingCases.get(path)?.controller===controller)pendingCases.delete(path);
   });
-  recent.set(path,request);
-  if(recent.size>3)recent.delete(recent.keys().next().value);
+  pendingCases.set(path,{controller,request});
   return request;
 }
 function exportScores(){

@@ -19,7 +19,7 @@ const base=process.env.OMOSAIC_URL||'http://127.0.0.1:8731/';
     const seal=await failFirst('**/proof/sealpixel-0.png');
     const pattern=await failFirst('**/proof/omosaic-1.png');
     const report=await failFirst('**/compare/web/results.json');
-    await page.route('**/compare/web/summary.js',route=>route.abort());
+    await page.route(/\/(?:compare\/web\/|assets\/[a-f0-9]+-)summary\.js$/,route=>route.abort());
     await page.goto(base+'#summary');
     await page.tap('#proofHint button');
     await page.waitForFunction(()=>document.querySelector('#proofSeal').naturalWidth>0);
@@ -53,6 +53,33 @@ const base=process.env.OMOSAIC_URL||'http://127.0.0.1:8731/';
     await page.waitForSelector('#trial[data-question="083"]');
     assert.equal(await page.locator('#rows tr').count(),5);
     assert.equal(report(),3);
+    // Keep one request pending until the reader changes questions.
+    await page.evaluate(()=>{
+      const original=window.fetch;
+      window.fetch=(url,options)=>{
+        if(!String(url).endsWith('/cases/120.png'))return original(url,options);
+        window.pendingQuestion=options.signal;
+        return new Promise((resolve,reject)=>{
+          options.signal.addEventListener('abort',()=>reject(options.signal.reason),{once:true});
+        });
+      };
+    });
+    await page.selectOption('#pick','120');
+    await page.waitForFunction(()=>window.pendingQuestion);
+    await page.selectOption('#pick','083');
+    await page.waitForSelector('#trial[data-question="083"]');
+    assert(await page.evaluate(()=>window.pendingQuestion.aborted),'Obsolete request still active');
+    const cases=[];
+    page.on('request',r=>{if(r.url().includes('/cases/'))cases.push(r.url().split('/').pop())});
+    await page.evaluate(()=>{
+      const pick=document.querySelector('#pick');
+      for(const id of ['028','038','048','058','068']){
+        pick.value=id;
+        pick.dispatchEvent(new Event('change'));
+      }
+    });
+    await page.waitForSelector('#trial[data-question="068"]');
+    assert.deepEqual(cases,['068.png']);
     assert.deepEqual(errors,[]);
     console.log('Proof image retries, gallery isolation, score fallback and direct question loading passed.');
   }finally{await browser.close()}
