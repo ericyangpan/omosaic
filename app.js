@@ -281,8 +281,8 @@ $('#editDone').onclick=finishEditor;
 $('#openEditor').onclick=()=>startEditor();
 editor.oncancel=e=>{e.preventDefault();finishEditor()};
 mobile.addEventListener('change',()=>{
-  if(!mobile.matches)finishEditor();
-  changeZoom(1);
+  // An open editor owns the zoom and focal point until the user finishes.
+  if(!editor.open)changeZoom(1);
 });
 const initialSample=['ticket','ticket-scene','chat','digits'].includes(location.hash.slice(1))?location.hash.slice(1):'chat';
 let sampleKind,currentValues;

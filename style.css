@@ -351,7 +351,12 @@ pre .comment{color:#a7b9d6}
   #lockPattern,#reroll,.intro #load{padding-inline:4px;gap:3px;font-size:12px}
 }
 nav a[aria-current]{color:var(--blue);font-weight:600}
-@media(min-width:761px){nav a[aria-current]{text-decoration:underline;text-underline-offset:9px;text-decoration-thickness:2px}}
+@media(min-width:761px){
+  nav a[aria-current]{text-decoration:underline;text-underline-offset:9px;text-decoration-thickness:2px}
+  #playground .tools>.row:first-child{display:grid;grid-auto-flow:column;grid-auto-columns:max-content}
+  #playground .options label{white-space:nowrap}
+  #playground .options input{min-width:48px}
+}
 
 /* A touch preview scrolls with the page. Only the modal canvas captures drags. */
 #openEditor,#pan span{display:none}
@@ -366,16 +371,17 @@ nav a[aria-current]{color:var(--blue);font-weight:600}
 }
 html:has(#mobileEditor[open]){overflow:hidden;overscroll-behavior:none}
 #mobileEditor{
+  container:editor / inline-size;
   inset:0;margin:0;width:100%;max-width:none;height:100dvh;max-height:none;
   border-radius:0;box-shadow:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
   overflow:hidden;overscroll-behavior:none
 }
 #mobileEditor[open]{display:flex;flex-direction:column}
 .editHead{padding:7px 12px;gap:6px;font-size:13px;color:var(--sub)}
-#editDone{min-height:38px;font-size:14px}
+#editDone{min-height:44px;font-size:14px}
 #mobileEditor .studio{display:flex;flex-direction:column;flex:1;min-height:0;border:0;border-radius:0;box-shadow:none}
 #mobileEditor .mobileView{display:flex;width:calc(100% - 24px);margin:0 auto 4px}
-#mobileEditor .mobileView button{flex:1;min-height:36px}
+#mobileEditor .mobileView button{flex:1;min-height:44px;padding-inline:8px}
 #mobileEditor [data-view=both],#mobileEditor #openEditor{display:none}
 #mobileEditor .previews{display:grid;grid-template-columns:1fr;grid-template-rows:1fr;flex:1;min-height:0}
 #mobileEditor .previews section{grid-area:1/1;display:flex;flex-direction:column;min-height:0;border:0}
@@ -384,40 +390,45 @@ html:has(#mobileEditor[open]){overflow:hidden;overscroll-behavior:none}
 #mobileEditor .area{flex:1;min-height:0;height:auto;padding:10px;touch-action:none;overflow:auto}
 #mobileEditor .summary{padding:4px 10px;font-size:12px}
 #mobileEditor .summary .row{gap:2px}
-#mobileEditor .zoom button{min-width:38px;min-height:38px}
+#mobileEditor .zoom button{min-width:44px;min-height:44px}
 #mobileEditor .tools{order:1;padding:4px 10px 8px;gap:4px;flex-direction:column-reverse;align-items:stretch;border:0;border-top:1px solid var(--line)}
 #mobileEditor .tools>.row{justify-content:space-between}
-#mobileEditor .tools button{min-height:42px}
-#mobileEditor .tools .icon{min-width:40px}
+#mobileEditor .tools>.row:first-child{display:grid;grid-template-columns:max-content max-content repeat(3,44px)}
+#mobileEditor .tools button{min-height:44px;min-width:44px}
 #mobileEditor .tools .rule{display:none}
-#mobileEditor .options input{flex:1;min-width:40px}
+#mobileEditor .options label{white-space:nowrap}
+#mobileEditor .options input{flex:1;min-width:48px;width:48px}
 #mobileEditor #pan{gap:4px;padding:0 8px}
 #mobileEditor #pan span{display:inline}
 #mobileEditor #toast{bottom:154px}
-@media(max-width:360px){
-  #mobileEditor #dimensions,#mobileEditor #pan i{display:none}
-  #mobileEditor .tools .icon{min-width:36px}
+@container editor (max-width:370px){
+  #mobileEditor #dimensions,#mobileEditor #pan span{display:none}
+  #mobileEditor #selectMode{padding-inline:4px}
+  #mobileEditor .tools{padding-inline:6px}
+  #mobileEditor .tools>.row:first-child{gap:2px}
 }
 @media(max-height:510px) and (orientation:landscape){
   #mobileEditor .editHead{padding:4px 10px}
-  #mobileEditor .mobileView{position:absolute;top:3px;left:10px;width:170px;margin:0}
-  #editHint{margin-left:188px}
-  #mobileEditor .tools{flex-direction:row;align-items:center;gap:16px;padding-block:3px}
-  #mobileEditor .tools .options{flex:1}
+  #mobileEditor .mobileView{position:absolute;top:1px;left:10px;width:180px;margin:0}
+  #editHint{margin-left:196px}
+  /* Let either group take a full row when the controls cannot fit side by side. */
+  #mobileEditor .tools{flex-flow:row wrap-reverse;align-items:center;gap:0 16px;padding-block:3px}
+  #mobileEditor .tools>.row{flex:1 0 min-content}
+  #mobileEditor .tools .options{display:grid;grid-template-columns:max-content minmax(48px,1fr) max-content max-content}
+  #mobileEditor .options input{width:100%}
   #mobileEditor .summary{padding-block:0}
   #mobileEditor .caption{padding-block:2px}
-  #mobileEditor .zoom button{min-height:32px}
-}
-@media(max-height:510px) and (orientation:landscape) and (max-width:640px){
-  #mobileEditor .tools{gap:6px;padding-inline:6px}
-  #mobileEditor #pan span,#mobileEditor #peek span{display:none}
-  #mobileEditor #peek,#mobileEditor #pan{min-width:40px}
-  #mobileEditor #peek i{display:inline-flex}
-}
-@media(max-height:510px) and (orientation:landscape) and (max-width:520px){
-  #mobileEditor .tools{flex-direction:column-reverse;gap:0}
-  #mobileEditor .tools .options{flex:auto}
-  #mobileEditor #editHint{visibility:hidden;font-size:0}
+  @container editor (max-width:710px){
+    #mobileEditor .tools{column-gap:8px;padding-inline:6px}
+    #mobileEditor #pan span,#mobileEditor #peek span{display:none}
+    #mobileEditor #peek i{display:inline-flex}
+  }
+  @container editor (max-width:560px){
+    #mobileEditor #selectMode i{display:none}
+    #mobileEditor .tools .options{grid-template-columns:minmax(48px,1fr) max-content max-content;gap:4px}
+    #mobileEditor .options label{position:absolute;clip-path:inset(50%);width:0;height:0}
+    #mobileEditor #editHint{visibility:hidden;font-size:0}
+  }
 }
 
 .headerActions{gap:12px}
@@ -468,4 +479,18 @@ html:lang(en) .hero h1 span{display:block}
   html:lang(en) #sample button{font-size:11px}
   html:lang(en) #load i,html:lang(en) #create i,html:lang(en) .save i{display:none}
   html:lang(en) #challenge .bar{gap:3px}
+}
+
+/* Expand touch targets without scaling the icons or changing desktop controls. */
+@media(pointer:coarse){
+  :is(#language,header .get,#sample button,.intro .actions button,.studio button,.blind button,.snippet button,dialog .close,#help){min-height:44px}
+  .studio :is(.icon,#precise,#shuffle,.save),dialog .close{min-width:44px}
+  #block{height:44px}
+  #playground #openEditor,#playground #count{min-height:44px}
+  #playground .tools{padding-block:5px}
+  #playground .caption{padding-block:3px}
+  #mobileEditor .caption button{min-height:44px}
+}
+@media(max-width:360px){
+  #recordDialog .bar button{padding-inline:9px}
 }
