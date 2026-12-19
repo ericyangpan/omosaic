@@ -141,6 +141,8 @@ const result = mosaic(image, {
 
 运行 `node tests/language.cjs` 检查双语切换，用 `node tests/recovery.cjs` 检查加载失败后的重试。运行 `node tests/mobile.cjs` 验证触控、竖屏编辑、手机图库默认聚焦、原题翻页和开发文档的按需加载。运行 `node tests/responsive.cjs` 检查中英文界面的触控区域、屏幕旋转、图库缩放和题目选择。将 `WEBKIT_PATH` 设为 Playwright 的 WebKit 可执行文件路径，可在 WebKit 中运行此测试。浏览器测试默认使用 `http://127.0.0.1:8731/`，也可用 `OMOSAIC_URL` 指定以斜杠结尾的本地服务地址。
 
+验证发布包时，运行 `wrangler dev --local --host localhost --port 8745`，再在另一个终端运行 `node tests/cache.cjs`。此测试检查带版本号的资源是否启用了长期缓存，以及连续切题时是否重复下载站点图标。
+
 ## 批量盲测
 
 首页的[算法对比](https://omosaic.yangpan.com/#summary)展示 Sealpixel 与 OMosaic 的跨气泡处理效果。[完整图库](https://omosaic.yangpan.com/#gallery)和[逐题查看](https://omosaic.yangpan.com/#inspect)按需加载。可直接分享[跨气泡示例](https://omosaic.yangpan.com/#gallery-span)或[第 083 题](https://omosaic.yangpan.com/#case-083)。
