@@ -147,7 +147,7 @@ dialog .bar{font-size:19px;margin-bottom:14px}
 .scale button{padding:0;min-height:34px;width:34px;font-size:18px}
 .scale #zoomFit{width:53px;font-size:13px}
 button:disabled{opacity:.5;cursor:default}
-#view{max-height:62dvh;width:min(100%,calc(62dvh * var(--ratio)));margin:auto;overflow:auto;overscroll-behavior:contain;border-radius:8px}
+#view{--limit:62dvh;aspect-ratio:var(--ratio);width:min(100%,calc(var(--limit) * var(--ratio)));margin:auto;overflow:auto;overscroll-behavior:contain;border-radius:8px}
 #view canvas{cursor:auto;width:calc(100% * var(--scale,1));height:auto}
 #switch{flex-wrap:wrap;justify-content:center;margin-top:14px;gap:6px}
 #info{max-width:680px}
@@ -281,9 +281,29 @@ dialog{padding:12px}#switch button{font-size:12px;padding:0 8px}
     padding:8px 0;background:var(--bg);box-shadow:0 1px 0 var(--line)
   }
   #inspect #trial{margin-top:10px}
-  #inspect .pager button{height:42px;width:42px}
-  #inspect #pick{height:42px}
+  #inspect .pager button{height:44px;width:44px}
+  #inspect #pick{height:44px}
   #inspect .card{scroll-margin-block-start:64px}
+}
+@media(max-width:410px){
+  .comparison #inspect .pager{gap:4px}
+  .comparison #position{flex-basis:48px;margin-right:0;font-size:11px}
+  .comparison #pick{font-size:12px;padding-inline:5px 21px;background-position:right 3px center}
+}
+@media(pointer:coarse){
+  .comparison :is(.pager button,.scale button,.close){min-width:44px;min-height:44px}
+  .comparison :is(#switch button,#caseType button,.galleryTools button,#focus,.reportActions button,.proof button){min-height:44px}
+  .comparison .proof figcaption{height:44px}
+  .comparison :is(#filter,#caseKind,#step){height:44px}
+  .comparison #zoom .bar{gap:4px}
+  .comparison #which{min-width:0;overflow-wrap:anywhere}
+}
+@media(max-height:510px) and (orientation:landscape){
+  .comparison #zoom{padding:8px}
+  .comparison #zoom .bar{margin-bottom:6px}
+  .comparison #switch{margin-top:6px;gap:4px}
+  .comparison #switch button{padding-inline:6px;font-size:12px}
+  .comparison #view{--limit:min(62dvh,94dvh - 118px)}
 }
 
 html:lang(en) .comparison #position::before{content:none}

@@ -39,6 +39,7 @@ const get=async url=>{const r=await fetch(base+url);if(!r.ok)throw Error(url);re
 async function image(url,low=false){const img=new Image();if(low)img.fetchPriority='low';img.src=base+url;await img.decode();return img}
 const data=typeof comparisonSummary==='undefined'?{widthHits:[]}:comparisonSummary;
 const narrow=matchMedia('(max-width:760px)');
+const compactPicker=matchMedia('(max-width:410px)');
 let crops,mode='chat',pattern=0,focused=narrow.matches,current=[],zoomIndex=0;
 let focusChosen=false;
 let caseType='all';
@@ -100,7 +101,7 @@ function grid(id,src,patch,region,q){
       current=canvases;
       zoom(i);
       $('zoom').showModal();
-      resizeView(tile!==canvas&&matchMedia('(max-width:640px)').matches?1.5:1);
+      resizeView(1);
     };
     return card;
   });
@@ -151,25 +152,40 @@ async function demo(){
   if(!images)return;
   grid('examples',images[0],images[1],crops[mode]);
 }
-let scale=1;
+let scale=1,focusX=.5,focusY=.5;
+const view=$('view');
+function centerView(){
+  view.scrollLeft=focusX*view.scrollWidth-view.clientWidth/2;
+  view.scrollTop=focusY*view.scrollHeight-view.clientHeight/2;
+}
+view.addEventListener('scroll',()=>{
+  if(!$('zoom').open)return;
+  focusX=(view.scrollLeft+view.clientWidth/2)/view.scrollWidth;
+  focusY=(view.scrollTop+view.clientHeight/2)/view.scrollHeight;
+});
+new ResizeObserver(()=>{
+  if($('zoom').open)centerView();
+}).observe(view);
 function resizeView(value){
   scale=Math.max(1,Math.min(4,value));
-  const view=$('view');
+  if(scale===1)focusX=focusY=.5;
   view.style.setProperty('--scale',scale);
   $('zoomFit').textContent=scale*100+'%';
   $('zoomOut').disabled=scale===1;
   $('zoomIn').disabled=scale===4;
-  view.scrollLeft=(view.scrollWidth-view.clientWidth)/2;
-  view.scrollTop=(view.scrollHeight-view.clientHeight)/2;
+  centerView();
 }
 function zoom(i){
   zoomIndex=(i+6)%6;
   $('which').textContent=algos[zoomIndex][1];
   mark($('switch'),zoomIndex);
-  const canvas=current[zoomIndex],copy=canvas.cloneNode();
+  const canvas=current[zoomIndex];
+  // Redraw in place so comparing methods never replaces the panned viewport.
+  const copy=view.firstElementChild||view.appendChild(document.createElement('canvas'));
+  if(copy.width!==canvas.width)copy.width=canvas.width;
+  if(copy.height!==canvas.height)copy.height=canvas.height;
   copy.getContext('2d').drawImage(canvas,0,0);
-  $('view').style.setProperty('--ratio',canvas.width/canvas.height);
-  $('view').replaceChildren(copy);
+  view.style.setProperty('--ratio',canvas.width/canvas.height);
 }
 function rate(n,d){return +(100*n/d).toFixed(2)+'%'}
 // The 704 × 192 selection relative to the cropped proof images in gallery.py.
@@ -278,6 +294,13 @@ function results(k,preferredId=$('pick').value,sync=false){
 function questionsFor(k){
   return data.questions.filter(q=>k==='all'||q.kind===k||(k==='regular'&&q.kind!=='large'));
 }
+function questionLabel(q){
+  const kind=compactPicker.matches?kinds[q.kind].replace(/ bubble$/,''):kinds[q.kind];
+  return t('Q'+q.id+' · ','第 '+q.id+' 题 · ')+kind;
+}
+compactPicker.addEventListener('change',()=>{
+  for(const option of $('pick').options)option.text=questionLabel(data.questions[Number(option.value)-1]);
+});
 function groupQuestions(preferredId=$('pick').value,sync=true){
   const group=questionsFor($('caseKind').value);
   const counts={all:group.length,choice:group.filter(q=>q.options).length};
@@ -285,7 +308,7 @@ function groupQuestions(preferredId=$('pick').value,sync=true){
   for(const btn of $('caseType').children)btn.querySelector('span').textContent=counts[btn.dataset.name];
   mark($('caseType'),caseType);
   const choices=group.filter(q=>caseType==='all'||caseType===(q.options?'choice':'open'));
-  $('pick').replaceChildren(...choices.map(q=>new Option(t('Q'+q.id+' · ','第 '+q.id+' 题 · ')+kinds[q.kind],q.id)));
+  $('pick').replaceChildren(...choices.map(q=>new Option(questionLabel(q),q.id)));
   if(choices.some(q=>q.id===preferredId))$('pick').value=preferredId;
   return question(sync);
 }
