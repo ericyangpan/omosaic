@@ -163,6 +163,13 @@ nav{display:flex;gap:34px}
 nav a{font-weight:500;color:#40516a}
 nav a:hover{color:var(--blue)}
 .get{font-size:13px;min-height:36px}
+.headerActions .repo{font-size:13px;min-height:44px;padding:0 10px;gap:6px}
+@media(max-width:1050px){
+  header .get{display:none}
+}
+@media(min-width:1051px){
+  .headerActions .repo{border:0;box-shadow:none;padding-inline:6px}
+}
 .btn.primary,.blue{background:var(--blue);color:white;border-color:transparent}
 .btn.primary:hover{background:#194ae0}
 .hero{display:grid;grid-template-columns:100%;isolation:isolate;overflow:hidden;background:#fff;border-bottom:1px solid var(--line)}
@@ -246,6 +253,12 @@ details p{margin:12px 0}
 footer{margin-top:34px;border-top:1px solid var(--line);padding:26px 0}
 footer .brand{font-size:18px}
 footer .brand img{width:24px}
+.repoLinks{gap:20px;flex-wrap:wrap;justify-content:center}
+.repoLinks a{line-height:44px}
+@media(max-width:640px){
+  footer{flex-wrap:wrap}
+  .repoLinks{order:1;width:100%;gap:0 16px;font-size:13px}
+}
 #regionList .bar,#linkList .bar{margin-top:15px}
 #regionList span,#linkList span{margin-right:auto;font-variant-numeric:tabular-nums}
 #regionList button,#linkList button{min-height:34px;padding-inline:10px}

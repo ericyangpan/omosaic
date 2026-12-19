@@ -21,9 +21,11 @@
 
 打开[在线演示](https://omosaic.yangpan.com/)即可试用。图片在浏览器内处理，Agent 盲测使用图片附件。本机版还支持临时链接。
 
-在项目目录用 Python 3.9 或更高版本运行以下命令，无需安装依赖。
+克隆仓库后，用 Python 3.9 或更高版本启动本机演示，无需安装依赖。
 
 ```sh
+git clone https://github.com/ericyangpan/omosaic.git
+cd omosaic
 python3 -B server.py
 ```
 

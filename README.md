@@ -21,9 +21,11 @@ Classic pixelation averages the pixels in each tile. The darker tiles often land
 
 Try [the live demo](https://omosaic.yangpan.com/) in your browser. Images are processed locally and blind tests use attachments. The local server also supports temporary links.
 
-From the project root, start the local demo with Python 3.9 or newer. No build step or Python packages are needed for the website.
+Clone the repository and start the local demo with Python 3.9 or newer. No build step or Python packages are needed for the website.
 
 ```sh
+git clone https://github.com/ericyangpan/omosaic.git
+cd omosaic
 python3 -B server.py
 ```
 

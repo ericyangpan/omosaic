@@ -26,6 +26,7 @@
       <span lang="zh-Hans">中文</span>
     </button>
     <a class="btn get" href="packages/javascript/omosaic.js" download data-zh="下载 JS 库"><i data-i="download"></i>Download JS</a>
+    <a class="btn repo" href="https://github.com/ericyangpan/omosaic" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19L19 5M6 5h13v13"/></svg></a>
   </div>
 </div></header>
 <main>
@@ -261,7 +262,7 @@
   </div>
   <section id="docs" class="feature chapter">
     <div class="sectionTitle"><h2 data-zh="接入 OMosaic">Use OMosaic</h2><a id="agentDocs" href="llms.txt" data-zh="Agent 文档">Agent guide <i data-i="arrow"></i></a></div>
-    <p data-zh="下载">Download <a href="packages/javascript/omosaic.js" download data-zh="JavaScript 库">JavaScript</a> · <a href="packages/javascript/omosaic.d.ts" download data-zh="TypeScript 类型声明">TypeScript types</a> · <a href="packages/python/dist/omosaic-0.4.0-py3-none-any.whl" download data-zh="Python 安装包">Python wheel</a></p>
+    <p data-zh="下载">Download <a href="packages/javascript/omosaic.js" download data-zh="JavaScript 库">JavaScript</a> · <a href="packages/javascript/omosaic.d.ts" download data-zh="TypeScript 类型声明">TypeScript types</a> · <a href="packages/python/dist/omosaic-0.4.0-py3-none-any.whl" download data-zh="Python 安装包">Python wheel</a> · <a href="https://github.com/ericyangpan/omosaic" target="_blank" rel="noopener noreferrer" data-zh="GitHub 源码">Source on GitHub</a></p>
     <p id="pythonInstall" hidden data-zh="使用 Python 3.9+，在下载目录运行">With Python 3.9+ run this in your download folder  <code>python3 -m pip install ./omosaic-0.4.0-py3-none-any.whl</code></p>
     <div class="snippet">
       <div class="bar"><div class="row" role="group" aria-label="Code environment" data-zh-aria-label="代码环境">
@@ -279,7 +280,15 @@
     <details><summary data-zh="适合遮盖哪些内容？">What can I cover?</summary><p data-zh="OMosaic 面向聊天记录、表单等截图中的文字。请框住整行敏感文字并留出边缘。工具不会识别文字或补盖框外笔画，也不评估人脸、照片、二维码等图像信息能否还原。">OMosaic is designed for text in screenshots of chats, forms and similar content. Select the full field with a margin. The tool does not detect text or cover stray strokes outside the rectangle. Faces, photos and QR codes are outside the scope of testing.</p></details>
     <details><summary data-zh="怎样避免颜色泄漏？">How do I avoid color leakage?</summary><p data-zh="「区分底色」会保留部分布局和颜色线索，「自动取色」会使用整框颜色。敏感内容建议选择与原文无关的固定配色，并检查框外的压缩痕迹和上下文。">Adaptive preserves some layout and color cues. Auto samples colors across the region. For sensitive text, choose fixed colors independent of the text and check the surrounding image for compression artifacts and other clues.</p></details>
   </section>
-  <footer class="bar"><a href="#top" class="brand"><img src="logo.svg" alt="">OMosaic</a><a href="#top" data-zh="返回顶部 ↑">Back to top ↑</a></footer>
+  <footer class="bar">
+    <a href="#top" class="brand"><img src="logo.svg" alt="">OMosaic</a>
+    <div class="row repoLinks">
+      <a href="https://github.com/ericyangpan/omosaic" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://github.com/ericyangpan/omosaic/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" data-zh="MIT 许可证">MIT License</a>
+      <a href="https://github.com/ericyangpan/omosaic/issues" target="_blank" rel="noopener noreferrer" data-zh="反馈问题">Report an issue</a>
+    </div>
+    <a href="#top" data-zh="返回顶部 ↑">Back to top ↑</a>
+  </footer>
   </div>
 </main>
 <dialog id="mobileEditor" aria-label="Full-screen editor" data-zh-aria-label="全屏编辑图片">
