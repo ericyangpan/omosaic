@@ -55,6 +55,12 @@ function cropBounds([x,y,w,h]){
   const width=Math.min(1100,Math.max(w+92,(h+68)*1.88)),height=Math.round(width/1.88);
   return [Math.max(0,Math.min(Math.round(x+(w-width)/2),1100-width)),Math.max(0,Math.min(Math.round(y+(h-height)/2),640-height)),Math.ceil(width),height];
 }
+function answerCaption(q,i){
+  const [value,guess]=q.picks[i-1]||[q.answer,false];
+  const ok=value===q.answer;
+  const result=value==null?t('Skipped','弃答'):(guess?t('Guess · ','猜测 · '):'')+(ok?t('Hit','命中'):t('Miss','未中'));
+  return '<b>'+(value??'—')+'</b>'+(i?'<small class="'+(value==null?'':ok?'hit':'miss')+'">'+result+'</small>':t('Answer','正确答案'));
+}
 function grid(id,src,patch,region,q){
   const isDemo=id==='examples';
   const canvases=[];
@@ -62,13 +68,7 @@ function grid(id,src,patch,region,q){
     const card=document.createElement('button');
     card.className='card';card.dataset.key=key;
     const label=i===5?' <small>0.4.0</small>':'';
-    let caption=note;
-    if(q){
-      const [value,guess]=q.picks[i-1]||[q.answer,false];
-      const ok=value===q.answer;
-      const result=value==null?t('Skipped','弃答'):(guess?t('Guess · ','猜测 · '):'')+(ok?t('Hit','命中'):t('Miss','未中'));
-      caption='<b>'+(value??'—')+'</b>'+(i?'<small class="'+(value==null?'':ok?'hit':'miss')+'">'+result+'</small>':t('Answer','正确答案'));
-    }
+    const caption=q?answerCaption(q,i):note;
     card.innerHTML='<span class="bar">'+name+label+icon('expand')+'</span><span class="frame"></span><span class="caption">'+caption+'</span>';
     const frame=card.querySelector('.frame');
     if(!src){
@@ -317,15 +317,23 @@ async function question(sync=false){
   $('position').textContent=(list.selectedIndex+1)+' / '+list.length;
   const q=data.questions[Number(list.value)-1];
   if(sync)history.replaceState(null,'','#case-'+q.id);
-  delete $('trial').dataset.question;
-  $('options').replaceChildren();
-  $('evidence').textContent='';
   $('question').textContent=kinds[q.kind]+'　·　'+q.block+' px　·　'+(q.options?t('1 of 16','十六选一'):t('Free response','无候选'))+(['fixed','variable'].includes(q.kind)?t(' · Green bubble','　·　看绿色气泡'):'');
   clearTimeout(prefetchTimer);
-  const images=await loadGrid('trial',['cases/'+q.id+'.png'],()=>question());
-  if(!images)return;
-  grid('trial',images[0],null,null,q);
-  $('trial').dataset.question=q.id;
+  if($('trial').dataset.question===q.id){
+    // Keep the rendered images in place when only labels or filters change.
+    $('trial').querySelectorAll('.card').forEach((card,i)=>{
+      card.querySelector('.bar').firstChild.data=algos[i][1];
+      card.querySelector('.caption').innerHTML=answerCaption(q,i);
+    });
+  }else{
+    delete $('trial').dataset.question;
+    $('options').replaceChildren();
+    $('evidence').textContent='';
+    const images=await loadGrid('trial',['cases/'+q.id+'.png'],()=>question());
+    if(!images)return;
+    grid('trial',images[0],null,null,q);
+    $('trial').dataset.question=q.id;
+  }
   if(!navigator.connection?.saveData&&!/2g/.test(navigator.connection?.effectiveType)){
     prefetchTimer=setTimeout(()=>{
       const rect=$('trial').getBoundingClientRect();
