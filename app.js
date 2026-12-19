@@ -284,8 +284,15 @@ mobile.addEventListener('change',()=>{
   // An open editor owns the zoom and focal point until the user finishes.
   if(!editor.open)changeZoom(1);
 });
-const initialSample=['ticket','ticket-scene','chat','digits'].includes(location.hash.slice(1))?location.hash.slice(1):'chat';
-let sampleKind,currentValues;
+function linkedSample(){
+  const id=location.hash.slice(1);
+  return ['ticket','ticket-scene','chat','digits'].includes(id)?id:null;
+}
+function setEditorLink(id){
+  if(location.hash==='#'+id)return;
+  window.history.replaceState(null,'','#'+id);
+}
+let sampleKind,currentValues,sampleId;
 function updateTip(){
   $('#tip').textContent=sampleKind?t('Drag on either image to mask the same area in both. Hold Space to see the original.','拖动框选，两侧同步打码。按住空格查看原图。'):t('Drag on either image to select a region.','在任一图片上拖动框选要打码的区域。');
 }
@@ -307,13 +314,25 @@ function load(canvas,rects,kind=null,values=null){
   $('#block').oninput();reflect();
 }
 function sample(kind){
+  sampleId=kind;
   const scene=kind==='ticket-scene';
   if(scene)kind='ticket';
   const {canvas,masks,values}=sampleImage(kind);
   if(scene)masks.push({x:18,y:62,w:585,h:160});
   load(canvas,masks,kind,values);
 }
-all('[data-sample]').forEach(btn=>btn.onclick=()=>sample(btn.dataset.sample));
+all('[data-sample]').forEach(btn=>btn.onclick=()=>{
+  sample(btn.dataset.sample);
+  setEditorLink(sampleId);
+});
+window.addEventListener('hashchange',()=>{
+  const id=linkedSample();
+  if(!id)return;
+  // History navigation must never replace an uploaded image.
+  if(!sampleKind)setEditorLink('playground');
+  else if(id!==sampleId)sample(id);
+  $('#playground').scrollIntoView();
+});
 const patternLocked=()=>$('#lockPattern').getAttribute('aria-pressed')==='true';
 $('#lockPattern').onclick=()=>{
   const locked=!patternLocked();
@@ -352,6 +371,7 @@ async function openFile(file){
     const ctx=canvas.getContext('2d',{alpha:false,willReadFrequently:true});
     ctx.fillStyle='white';ctx.fillRect(0,0,w,h);ctx.drawImage(img,0,0);
     load(canvas,[]);
+    if(linkedSample())setEditorLink('playground');
     startEditor();
   }catch{toast(t('Could not read the image. Try PNG or JPEG.','无法读取图片，请换用 PNG 或 JPEG 文件'));}
   finally{URL.revokeObjectURL(url);}
@@ -839,11 +859,21 @@ document.addEventListener('omosaic-language',()=>{
     render();
   }else syncCode();
 });
-sample(initialSample);
-new ResizeObserver(resizePreview).observe(areas[0]);
-new ResizeObserver(()=>{
-  document.documentElement.style.setProperty('--header-height',$('header').offsetHeight+'px');
-}).observe($('header'));
+sample(linkedSample()||'chat');
+// Apply layout changes outside ResizeObserver's notification cycle.
+function watchSize(element,update){
+  let frame;
+  new ResizeObserver(()=>{
+    if(frame)return;
+    frame=requestAnimationFrame(()=>{frame=null;update()});
+  }).observe(element);
+}
+watchSize(areas[0],resizePreview);
+watchSize($('header'),()=>{
+  const height=$('header').offsetHeight+'px';
+  const style=document.documentElement.style;
+  if(style.getPropertyValue('--header-height')!==height)style.setProperty('--header-height',height);
+});
 
 const sections=all('header nav a').map(link=>[link,$(link.hash)]);
 let activeLink;
@@ -857,5 +887,5 @@ function markSection(){
   activeLink=next;
 }
 window.addEventListener('scroll',markSection,{passive:true});
-new ResizeObserver(markSection).observe(document.body);
+watchSize(document.body,markSection);
 })();
